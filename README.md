@@ -1,6 +1,6 @@
 # Julianne Holanda, portfolio
 
-Live site: [English](https://juholanda.github.io/en/) · [Português](https://juholanda.github.io/)
+Live site: [English](https://juholanda.github.io/en/) · [Português](https://juholanda.github.io/pt/)
 
 Portfolio of a Senior UX/UI Designer for digital products and design systems. It has three UX/UI case studies, a design system section, work experience and logo projects.
 
@@ -16,14 +16,18 @@ The site is a single static page per language, with no framework and no dependen
 | `fonte/src/app.js` | Navigation, language switch, page transitions and motion |
 | `fonte/src/ds.js`, `ds.css` | Interactive design system section of the ÚNIKA case |
 | `fonte/monta.py` | Joins the source files into the published pages |
-| `index.html`, `en/index.html` | Published pages. Generated, so edit the source instead |
+| `index.html` | Published page that follows the browser language |
+| `en/index.html`, `pt/index.html` | Published pages with a fixed language |
 
-To rebuild both pages:
+The three published pages are generated, so edit the source instead.
+
+To rebuild them:
 
 ```bash
 cd fonte
 PUB=1 OUT=../index.html python3 monta.py
 PUB=1 EN=1 OUT=../en/index.html python3 monta.py
+PUB=1 PT=1 OUT=../pt/index.html python3 monta.py
 ```
 
 ## Accessibility

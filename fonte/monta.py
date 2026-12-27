@@ -1,4 +1,4 @@
-# monta o site. python3 monta.py = versao da pagina do Claude; PUB=1 = versao para a internet; PUB=1 EN=1 = a mesma, em /en, que ja abre em ingles
+# monta o site. python3 monta.py = versao da pagina do Claude; PUB=1 = versao para a internet; PUB=1 EN=1 e PUB=1 PT=1 = as mesmas, em /en e /pt, com o idioma fixo (a raiz segue o idioma do navegador)
 import json,os,re
 r=lambda f:open(os.environ.get('SRC','src')+'/'+f).read()
 c,a,d=r('style.css')+r('ds.css'),r('app.js').replace('/*DS*/',r('ds.js'),1),r('dados.js')
@@ -17,13 +17,15 @@ if os.environ.get('PUB'):
         h=h.replace('<html lang="pt-BR">','<html lang="en" data-l="en">',1)
         h=re.sub(r'<title>[^<]*</title>',f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Senior UX/UI Designer for digital products and design systems. At Axians Portugal since 2021, working remotely from Brazil. Case studies and experience.">',h,count=1)
         h=re.sub(r'''(["'])img/''',r'\1../img/',h)
+    if os.environ.get('PT'):
+        U+='pt/';I='../';h=h.replace('<html lang="pt-BR">','<html lang="pt-BR" data-l="pt">',1);h=re.sub(r'''(["'])img/''',r'\1../img/',h)
     # os dois idiomas sao links de verdade, e data-pub avisa o codigo que o endereco pode acompanhar a troca
-    h=h.replace('href="?lang=pt"','href="/"').replace('href="?lang=en"','href="/en/"');h=re.sub(r'<html ','<html data-pub="1" ',h,count=1)
+    h=h.replace('href="?lang=pt"','href="/pt/"').replace('href="?lang=en"','href="/en/"');h=re.sub(r'<html ','<html data-pub="1" ',h,count=1)
     R='https://juholanda.github.io/'
     J=json.dumps({'@context':'https://schema.org','@type':'ProfilePage','url':U,'inLanguage':'en' if os.environ.get('EN') else 'pt-BR','mainEntity':{'@type':'Person','name':'Julianne Holanda','jobTitle':'UX/UI Design Specialist','worksFor':{'@type':'Organization','name':'Axians'},'alumniOf':{'@type':'CollegeOrUniversity','name':'Universidade Federal do Ceará'},'knowsAbout':['UX design','UI design','Product design','Design systems','UX research'],'sameAs':['https://www.linkedin.com/in/julianneholanda','https://www.behance.net/julianne_holanda']}},ensure_ascii=False,separators=(',',':'))
-    M=f'''<link rel="canonical" href="{U}"><link rel="alternate" hreflang="pt-BR" href="{R}"><link rel="alternate" hreflang="en" href="{R}en/"><link rel="alternate" hreflang="x-default" href="{R}">
+    M=f'''<link rel="canonical" href="{U}"><link rel="alternate" hreflang="pt-BR" href="{R}pt/"><link rel="alternate" hreflang="en" href="{R}en/"><link rel="alternate" hreflang="x-default" href="{R}">
 <script type="application/ld+json">{J}</script>
-<meta name="robots" content="noindex">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" href="{I}icone.svg" type="image/svg+xml"><link rel="icon" href="{I}icone-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{I}icone-180.png">
 <meta property="og:type" content="website"><meta property="og:url" content="{U}"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}"><meta property="og:image" content="https://juholanda.github.io/{Q}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{A}"><meta property="og:locale" content="{C}"><meta property="og:site_name" content="Julianne Holanda"><meta name="twitter:card" content="summary_large_image">
 </head>'''
