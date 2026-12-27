@@ -57,7 +57,7 @@ const size=()=>{const q=Math.min(devicePixelRatio,1.5)*.7;cv.width=innerWidth*q;
 const paint=t=>{if(!ok)return;const e=calm?1:k(.045);cur.forEach((c,i)=>c.forEach((_,j)=>c[j]=mix(c[j],goal[i][j],e)));li=li.map((v,i)=>mix(v,lg[i],e));gl.uniform2f(U.r,cv.width,cv.height);gl.uniform2f(U.m,sx,1-sy);gl.uniform1f(U.t,t+20);gl.uniform4f(U.l,li[0]+(sx-.5)*.1,li[1],li[2],li[3]);['a','b','c','d'].forEach((n,i)=>gl.uniform3fv(U[n],cur[i]));gl.drawArrays(gl.TRIANGLES,0,3)};
 
 /* palco 3D */
-const rig=$('.rig'),RG=[['unika','tel-inicio'],['unika','tel-imovel'],['naveg','naveg-inicio'],['naveg','naveg-mapa']],DU=[['unika',['Site de imóveis com painel para a equipe','Property website with a team panel']],['naveg',['Aplicativo para vegetarianos e veganos','App for vegetarians and vegans']]];
+const rig=$('.rig'),RG=[['unika','tel-inicio'],['unika','tel-imovel'],['naveg','naveg-inicio'],['naveg','naveg-mapa']],DU=[['unika',['Site de imóveis com painel para a equipe','Real estate website with an admin panel']],['naveg',['Aplicativo para vegetarianos e veganos','App for vegetarians and vegans']]];
 rig.innerHTML=RG.map(r=>phone(r[1]).slice(0,-6)+`<a class="hit" href="#${r[0]}" tabindex="-1" aria-hidden="true"></a></div>`).join('');
 $('.duos').innerHTML=DU.map(d=>`<a class="duo" href="#${d[0]}"><b>${W.find(w=>w.id===d[0]).n}</b><span></span><span class="see"><span></span></span></a>`).join('');
 const duos=$$('.duo');let hg=-1;const hv=[0,0];

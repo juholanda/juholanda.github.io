@@ -8,7 +8,7 @@ const CX=[['#0e0d0b','Ônix','Onyx','onyx',['Aberturas das páginas e avisos','P
 ['#7a5c24','Ouro profundo','Deep gold','gold-deep',['Botão principal, links e textos sobre fundo claro','Primary button, links and text on light backgrounds'],'#f7f9fc',['fundo claro','light background']],
 ['#b8934b','Ouro','Gold','gold',['Linhas, ícones e textos sobre fundo escuro','Lines, icons and text on dark backgrounds'],'#0e0d0b',['fundo ônix','onyx background']],
 ['#d9c28f','Champanhe','Champagne','champagne',['Destaques sobre fundo escuro','Highlights on dark backgrounds'],'#0e0d0b',['fundo ônix','onyx background']],
-['#f7f9fc','Fundo claro','Light background','cream',['Fundo das páginas do site e do painel','Page background on the website and the panel'],'#18212f',['texto escuro','dark text']]];
+['#f7f9fc','Fundo claro','Light background','cream',['Fundo das páginas do site e do painel','Page background on the website and the admin panel'],'#18212f',['texto escuro','dark text']]];
 const NT=[[['Fundo','Background'],'#f6f1e7','#f7f9fc'],[['Divisória','Divider'],'#efe7d8','#e7ecf3'],[['Borda','Border'],'#d9cbb0','#c8d1de'],[['Campo','Field'],'#968a73','#7e8a9c'],[['Apoio','Helper'],'#6b655a','#566275'],[['Rótulo','Label'],'#3a362f','#334054'],[['Texto','Text'],'#1c1a17','#18212f']];
 const ES=[['Publicado','#2f6b4f','#e0f1e8'],['Rascunho','#9a5a12','#fdf0d9'],['Perdido','#a23b32','#fbe7e5'],['Novo lead','#2f5a8a','#e0eaf7']];
 const ET=[['Novo','#2e6fb7'],['Em atendimento','#c9641b'],['Visita marcada','#008f94'],['Proposta','#b07d10'],['Análise de crédito','#7a4fa8'],['Fechou negócio','#2c8a57']];
