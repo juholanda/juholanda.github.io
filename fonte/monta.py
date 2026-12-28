@@ -21,10 +21,10 @@ if os.environ.get('PUB'):
     h=re.sub(r'<meta name="claude:search"[^>]*>\n','',h)
     U='https://juholanda.github.io/'
     T='Julianne Holanda, Senior UX/UI Designer';D='Projeto produtos digitais e experiências escaláveis, conectando necessidades dos usuários, objetivos de negócio, Design Systems e tecnologia.'
-    I,Q,A,C='','capa.jpg','Julianne Holanda, Senior UX/UI Designer, ao lado de três celulares com telas dos projetos NaVeg e ÚNIKA','pt_BR'
+    I,Q,A,C='','capa.jpg','Julianne Holanda, Senior UX/UI Designer, ao lado de três celulares com telas dos projetos ÚNIKA e FB Online App','pt_BR'
     if os.environ.get('EN'):
         U+='en/';I,Q,C='../','capa-en.jpg','en_US'
-        T='Julianne Holanda, Senior UX/UI Designer';D='I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.';A='Julianne Holanda, Senior UX/UI Designer, next to three phones showing screens from the NaVeg and ÚNIKA projects'
+        T='Julianne Holanda, Senior UX/UI Designer';D='I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.';A='Julianne Holanda, Senior UX/UI Designer, next to three phones showing screens from the ÚNIKA and FB Online App projects'
         h=ingles(h).replace('<html lang="pt-BR">','<html lang="en" data-l="en">',1)
         h=re.sub(r'<title>[^<]*</title>',f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Senior UX/UI Designer. I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.">',h,count=1)
         h=re.sub(r'''(["'])img/''',r'\1../img/',h)
