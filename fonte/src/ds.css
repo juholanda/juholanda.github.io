@@ -6,9 +6,9 @@
 & .li{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}}
 
 /* troca entre site e painel */
-#caso .ds .tro{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:5px;border-radius:99px;background:#ffffff17;box-shadow:inset 0 0 0 1px #ffffff2b;
-& button{position:relative;z-index:1;min-height:44px;padding:0 24px;border:0;background:none;border-radius:99px;font-weight:500;font-size:var(--fs-1);color:var(--dim);transition:color var(--t-2);white-space:nowrap}& button[aria-pressed=true]{color:#0b0b0d}
-& i{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:99px;background:#fff;transition:translate var(--t-4) var(--spring)}&[data-u=agora] i{translate:100%}}
+#caso .ds .tro{position:relative;display:grid;grid-template-columns:1fr 1fr;padding:5px;border-radius:99px;background:rgb(var(--w)/.09);box-shadow:inset 0 0 0 1px rgb(var(--w)/.169);
+& button{position:relative;z-index:1;min-height:44px;padding:0 24px;border:0;background:none;border-radius:99px;font-weight:500;font-size:var(--fs-1);color:var(--dim);transition:color var(--t-2);white-space:nowrap}& button[aria-pressed=true]{color:var(--inv)}
+& i{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:99px;background:rgb(var(--w));transition:translate var(--t-4) var(--spring)}&[data-u=agora] i{translate:100%}}
 
 /* mesa de componentes */
 #caso .ds .mesa{--cream:#f7f9fc;--sand:#e7ecf3;--stone:#c8d1de;--ss:#7e8a9c;--mu:#566275;--is:#334054;--ink:#18212f;container-type:inline-size;display:block;padding:clamp(16px,2.6vw,36px);border-radius:var(--r-l);background:var(--cream) radial-gradient(circle at 1px 1px,var(--stone) 1px,#0000 1.4px) 0 0/22px 22px;color:var(--ink);font:400 14px/1.55 Manrope,system-ui,sans-serif;letter-spacing:0;
@@ -38,7 +38,7 @@
 @keyframes gira{to{rotate:360deg}}
 
 /* cores */
-#caso .ds .cxs{container-type:inline-size;display:flex;height:clamp(340px,29vw,460px);border-radius:var(--r-l);overflow:hidden;box-shadow:0 0 0 1px #ffffff24}
+#caso .ds .cxs{container-type:inline-size;display:flex;height:clamp(340px,29vw,460px);border-radius:var(--r-l);overflow:hidden;box-shadow:0 0 0 1px rgb(var(--w)/.141)}
 #caso .ds .cx{position:relative;flex:1 1 0;min-width:0;border:0;padding:0;background:var(--c);color:var(--t);text-align:left;overflow:hidden;transition:flex-grow .7s var(--soft);
 &[aria-expanded=true]{flex-grow:4.4}&:focus-visible{outline:3px solid var(--t);outline-offset:-8px;border-radius:0}
 & .nv{position:absolute;left:50%;bottom:24px;writing-mode:vertical-rl;rotate:180deg;translate:-50%;font-size:var(--fs-1);font-weight:500;white-space:nowrap;transition:opacity .25s .25s}
@@ -96,7 +96,7 @@
 #caso .ds .cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start;& .uf>b{font-size:14px}& .uf+.uf{margin-top:20px}& .ph0{color:#566275}& .uin{cursor:default}& .uf.di .uin{background:#e7ecf3;opacity:.7}& .uf small{font-size:14px}& .so2 span{flex:none;height:40px;min-width:56px;padding:0 14px;border-radius:99px;border:1px solid #c8d1de;background:#fff;display:grid;place-items:center}& .so2 .on{background:var(--gd);border-color:var(--gd);color:#fff}& .uet li{display:flex;align-items:center;gap:10px}}
 #caso .ds .tks{border-radius:var(--r-l);overflow:hidden;background:#f7f9fc;color:#18212f;font:400 1rem/1.45 Manrope,system-ui,sans-serif;& [role=row]{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,3fr) minmax(0,6fr);gap:4px 24px;align-items:center;padding:16px clamp(18px,2.4vw,34px);border-top:1px solid #c8d1de}& .hd{border:0;color:#566275;font-size:1rem;padding-block:14px}& span{display:flex;align-items:center;gap:10px}& i{width:26px;height:26px;border-radius:8px;flex:none}& code{overflow-wrap:anywhere}}
 #caso .ds .cad{display:grid;gap:18px;& >li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,8fr);gap:0 38px;padding:clamp(20px,2.2vw,32px)!important;border-radius:var(--r-l);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)!important}& >li>div{position:relative;display:grid;gap:12px;align-content:center;min-width:0}& >li>div+div::before{content:"";position:absolute;left:-24px;top:50%;width:9px;height:9px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:translateY(-50%) rotate(45deg)}
-& small{color:var(--dim);font-size:var(--fs-1);line-height:var(--lh-4)}& .k1 span{display:flex;align-items:center;gap:12px;color:#fff}& .k1 i{width:34px;height:34px;border-radius:9px;flex:none;box-shadow:inset 0 0 0 1px #ffffff40}& .k1 i.q{border-top:2px solid var(--accent);border-left:2px solid var(--accent);border-radius:12px 0 0 0;box-shadow:none}& .k1 code{overflow-wrap:anywhere}& .mesa.so{padding:22px;border-radius:14px}& .k2>b{font-size:var(--fs-2)!important;color:#fff}& .uf>b{font-size:14px!important;line-height:1.4!important}& .k3 img{width:100%;height:auto;border-radius:14px;display:block}& .k3 span{font-size:var(--fs-2);line-height:var(--lh-4);color:var(--dim)}}
+& small{color:var(--dim);font-size:var(--fs-1);line-height:var(--lh-4)}& .k1 span{display:flex;align-items:center;gap:12px;color:rgb(var(--w))}& .k1 i{width:34px;height:34px;border-radius:9px;flex:none;box-shadow:inset 0 0 0 1px rgb(var(--w)/.251)}& .k1 i.q{border-top:2px solid var(--accent);border-left:2px solid var(--accent);border-radius:12px 0 0 0;box-shadow:none}& .k1 code{overflow-wrap:anywhere}& .mesa.so{padding:22px;border-radius:14px}& .k2>b{font-size:var(--fs-2)!important;color:rgb(var(--w))}& .uf>b{font-size:14px!important;line-height:1.4!important}& .k3 img{width:100%;height:auto;border-radius:14px;display:block}& .k3 span{font-size:var(--fs-2);line-height:var(--lh-4);color:var(--dim)}}
 @media(max-width:900px){#caso .ds .cmp{grid-template-columns:minmax(0,1fr)}#caso .ds .cad>li{grid-template-columns:minmax(0,1fr);gap:40px}#caso .ds .cad>li>div+div::before{left:12px;top:-24px;transform:rotate(135deg)}#caso .ds .tks [role=row]{grid-template-columns:minmax(0,1fr)}#caso .ds .tks .hd{display:none}}
 
 /* quadros: paleta em rampas, tamanhos do botao, etiquetas */
