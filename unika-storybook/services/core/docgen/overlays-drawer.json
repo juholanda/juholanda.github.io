@@ -1,0 +1,298 @@
+{
+  "components": {
+    "overlays-drawer": {
+      "id": "overlays-drawer",
+      "path": "./src/stories/overlays/drawer.stories.tsx",
+      "name": "Drawer",
+      "description": "Gaveta lateral: para ver ou editar um item sem perder a lista de trás. No celular, \"bottom\" fica perto do polegar.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Drawer",
+        "exportName": "Drawer",
+        "filePath": "src/components/ui/modal.tsx",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom\" | \"left\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "Vira uma gaveta presa a esse lado (ver Drawer).",
+            "defaultValue": {
+              "value": "\"right\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "Vira uma gaveta presa a esse lado (ver Drawer).",
+          "type": {
+            "required": false,
+            "raw": "\"bottom\" | \"left\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "bottom",
+              "left",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom\" | \"left\" | \"right\""
+            },
+            "defaultValue": {
+              "summary": "\"right\""
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

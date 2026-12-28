@@ -1,0 +1,21 @@
+{
+  "components": {
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "./src/stories/navigation/breadcrumbs.stories.tsx",
+      "import": "import { Breadcrumbs } from '@/components/ui/breadcrumbs';",
+      "stories": {
+        "navigation-breadcrumbs--example": {
+          "id": "navigation-breadcrumbs--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  return <Breadcrumbs items={[{ label: t(\"Home\", \"Início\"), href: \"/\" }, { label: t(\"Homes for sale\", \"Imóveis à venda\"), href: \"/imoveis/venda\" }, { label: \"Meireles\" }]} />;\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  return <Breadcrumbs items={[{ label: t(\"Home\", \"Início\"), href: \"/\" }, { label: t(\"Homes for sale\", \"Imóveis à venda\"), href: \"/imoveis/venda\" }, { label: \"Meireles\" }]} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

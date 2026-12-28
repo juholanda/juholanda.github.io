@@ -1,0 +1,37 @@
+{
+  "components": {
+    "patterns-property-search": {
+      "id": "patterns-property-search",
+      "name": "Propertysearch",
+      "path": "./src/stories/patterns/property-search.stories.tsx",
+      "import": "import { PropertyCard, PropertyCardSkeleton } from '@/features/properties/property-card';\nimport { SearchBar } from '@/features/properties/search-bar';",
+      "stories": {
+        "patterns-property-search--search": {
+          "id": "patterns-property-search--search",
+          "name": "Search",
+          "snippet": "const Search = () => (\n  <div className=\"min-h-[28rem] rounded-sm bg-onyx p-6 md:p-10\">\n    <SearchBar onSearch={() => {}} />\n  </div>\n);",
+          "template": [
+            "const Search = () => (\n  <div className=\"min-h-[28rem] rounded-sm bg-onyx p-6 md:p-10\">\n    <SearchBar onSearch={() => {}} />\n  </div>\n);"
+          ]
+        },
+        "patterns-property-search--cards": {
+          "id": "patterns-property-search--cards",
+          "name": "Cards",
+          "snippet": "const Cards = () => (\n  <div className=\"grid grid-cols-2 gap-4 lg:grid-cols-4\">\n    {sampleProperties.map((p) => <PropertyCard key={p.id} property={p} />)}\n  </div>\n);",
+          "template": [
+            "const Cards = () => (\n  <div className=\"grid grid-cols-2 gap-4 lg:grid-cols-4\">\n    {sampleProperties.map((p) => <PropertyCard key={p.id} property={p} />)}\n  </div>\n);"
+          ]
+        },
+        "patterns-property-search--cards-loading": {
+          "id": "patterns-property-search--cards-loading",
+          "name": "Cards loading",
+          "snippet": "const CardsLoading = () => (\n  <div className=\"grid grid-cols-2 gap-4 lg:grid-cols-4\">\n    {[1, 2, 3, 4].map((n) => <PropertyCardSkeleton key={n} />)}\n  </div>\n);",
+          "template": [
+            "const CardsLoading = () => (\n  <div className=\"grid grid-cols-2 gap-4 lg:grid-cols-4\">\n    {[1, 2, 3, 4].map((n) => <PropertyCardSkeleton key={n} />)}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

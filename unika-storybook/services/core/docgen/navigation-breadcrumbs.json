@@ -1,0 +1,131 @@
+{
+  "components": {
+    "navigation-breadcrumbs": {
+      "id": "navigation-breadcrumbs",
+      "path": "./src/stories/navigation/breadcrumbs.stories.tsx",
+      "name": "Breadcrumbs",
+      "description": "Breadcrumbs com dados estruturados (BreadcrumbList) para SEO.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumbs",
+        "exportName": "Breadcrumbs",
+        "filePath": "src/components/ui/breadcrumbs.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "Crumb[]",
+              "element": {
+                "name": "Crumb"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/breadcrumbs.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"light\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/breadcrumbs.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/breadcrumbs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Crumb[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Crumb"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Crumb[]"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"light\" | \"dark\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\""
+            },
+            "defaultValue": {
+              "summary": "\"light\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

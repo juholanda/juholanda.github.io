@@ -1,0 +1,292 @@
+{
+  "components": {
+    "layout-accordion": {
+      "id": "layout-accordion",
+      "path": "./src/stories/layout/accordion.stories.tsx",
+      "name": "Accordion",
+      "description": "Sanfona sobre <details> nativo: funciona sem JavaScript e a busca do navegador encontra o texto fechado.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Accordion",
+        "exportName": "Accordion",
+        "filePath": "src/components/ui/accordion.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "AccordionItem[]",
+              "element": {
+                "name": "AccordionItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/accordion.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/accordion.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"md\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/accordion.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/accordion.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "Disclosure": {
+          "name": "Disclosure",
+          "path": "./src/components/ui/accordion.tsx",
+          "description": "Botão pequeno que mostra um detalhe opcional logo abaixo.",
+          "import": "import { Disclosure } from '@/components/ui/accordion';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "Disclosure",
+            "exportName": "Disclosure",
+            "filePath": "src/components/ui/accordion.tsx",
+            "props": {
+              "label": {
+                "name": "label",
+                "required": true,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/accordion.tsx"
+                  }
+                ]
+              },
+              "icon": {
+                "name": "icon",
+                "required": false,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/accordion.tsx"
+                  }
+                ]
+              },
+              "children": {
+                "name": "children",
+                "required": true,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/accordion.tsx"
+                  }
+                ]
+              },
+              "className": {
+                "name": "className",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/accordion.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "label": {
+              "name": "label",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "icon": {
+              "name": "icon",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "children": {
+              "name": "children",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "className": {
+              "name": "className",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "AccordionItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AccordionItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AccordionItem[]"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

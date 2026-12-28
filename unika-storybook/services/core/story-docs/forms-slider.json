@@ -1,0 +1,83 @@
+{
+  "components": {
+    "forms-slider": {
+      "id": "forms-slider",
+      "name": "Slider",
+      "path": "./src/stories/forms/slider.stories.tsx",
+      "import": "import { Slider } from '@/components/ui/slider';",
+      "stories": {
+        "forms-slider--playground": {
+          "id": "forms-slider--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => {\n  const [value, setValue] = useState(30);\n  return <Slider\n    label=\"Loan term, in years\"\n    min={5}\n    max={35}\n    step={1}\n    hideLabel={false}\n    className=\"max-w-sm\"\n    value={value}\n    onChange={setValue}\n  />;\n};",
+          "template": [
+            "const Playground = () => {\n  const [value, setValue] = useState(30);\n  return <Slider",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Loan term, in years\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={35}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"max-w-sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "label",
+                "min",
+                "max",
+                "step",
+                "hideLabel",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    value={value}\n    onChange={setValue}\n  />;\n};"
+          ]
+        },
+        "forms-slider--example": {
+          "id": "forms-slider--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const [years, setYears] = useState(30);\n  const [zoom, setZoom] = useState(1.4);\n  return (\n    <div className=\"flex max-w-sm flex-col gap-6\">\n      <Slider label={t(\"Loan term\", \"Prazo do financiamento\")} min={5} max={35} value={years} onChange={setYears} format={(v) => `${v} ${t(\"years\", \"anos\")}`} />\n      <Slider label={t(\"Photo zoom\", \"Aproximar a foto\")} min={1} max={3} step={0.05} value={zoom} onChange={setZoom} format={(v) => `${Math.round(v * 100)}%`} />\n    </div>\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const [years, setYears] = useState(30);\n  const [zoom, setZoom] = useState(1.4);\n  return (\n    <div className=\"flex max-w-sm flex-col gap-6\">\n      <Slider label={t(\"Loan term\", \"Prazo do financiamento\")} min={5} max={35} value={years} onChange={setYears} format={(v) => `${v} ${t(\"years\", \"anos\")}`} />\n      <Slider label={t(\"Photo zoom\", \"Aproximar a foto\")} min={1} max={3} step={0.05} value={zoom} onChange={setZoom} format={(v) => `${Math.round(v * 100)}%`} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

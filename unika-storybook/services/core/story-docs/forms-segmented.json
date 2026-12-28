@@ -1,0 +1,29 @@
+{
+  "components": {
+    "forms-segmented": {
+      "id": "forms-segmented",
+      "name": "Segmented",
+      "path": "./src/stories/forms/segmented.stories.tsx",
+      "import": "import { Segmented } from '@/components/ui/segmented';\nimport { ToggleGroup } from '@/components/ui/toggle-group';",
+      "stories": {
+        "forms-segmented--mode": {
+          "id": "forms-segmented--mode",
+          "name": "Mode",
+          "snippet": "const Mode = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<\"venda\" | \"aluguel\">(\"venda\");\n  const options = [{ value: \"venda\" as const, label: t(\"Buy\", \"Comprar\") }, { value: \"aluguel\" as const, label: t(\"Rent\", \"Alugar\") }];\n  return (\n    <div className=\"grid max-w-3xl gap-6 md:grid-cols-2\">\n      <div className=\"py-6\"><Segmented label={t(\"Purpose\", \"Finalidade\")} value={value} onChange={setValue} options={options} /></div>\n      <div className=\"rounded-sm bg-onyx p-6\"><Segmented tone=\"dark\" label={t(\"Purpose, on dark\", \"Finalidade, no escuro\")} value={value} onChange={setValue} options={options} /></div>\n    </div>\n  );\n};",
+          "template": [
+            "const Mode = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<\"venda\" | \"aluguel\">(\"venda\");\n  const options = [{ value: \"venda\" as const, label: t(\"Buy\", \"Comprar\") }, { value: \"aluguel\" as const, label: t(\"Rent\", \"Alugar\") }];\n  return (\n    <div className=\"grid max-w-3xl gap-6 md:grid-cols-2\">\n      <div className=\"py-6\"><Segmented label={t(\"Purpose\", \"Finalidade\")} value={value} onChange={setValue} options={options} /></div>\n      <div className=\"rounded-sm bg-onyx p-6\"><Segmented tone=\"dark\" label={t(\"Purpose, on dark\", \"Finalidade, no escuro\")} value={value} onChange={setValue} options={options} /></div>\n    </div>\n  );\n};"
+          ]
+        },
+        "forms-segmented--toggle": {
+          "id": "forms-segmented--toggle",
+          "name": "Toggle",
+          "snippet": "const Toggle = function Render() {\n  const t = useT();\n  const [value, setValue] = useState(\"all\");\n  return <ToggleGroup label={t(\"Filter by status\", \"Filtrar por situação\")} value={value} onChange={setValue} options={[{ value: \"all\", label: t(\"All\", \"Todos\"), count: 24 }, { value: \"live\", label: t(\"Live\", \"No site\"), count: 18 }, { value: \"draft\", label: t(\"Drafts\", \"Rascunhos\"), count: 6 }]} />;\n};",
+          "template": [
+            "const Toggle = function Render() {\n  const t = useT();\n  const [value, setValue] = useState(\"all\");\n  return <ToggleGroup label={t(\"Filter by status\", \"Filtrar por situação\")} value={value} onChange={setValue} options={[{ value: \"all\", label: t(\"All\", \"Todos\"), count: 24 }, { value: \"live\", label: t(\"Live\", \"No site\"), count: 18 }, { value: \"draft\", label: t(\"Drafts\", \"Rascunhos\"), count: 6 }]} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

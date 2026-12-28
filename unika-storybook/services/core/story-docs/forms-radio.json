@@ -1,0 +1,93 @@
+{
+  "components": {
+    "forms-radio": {
+      "id": "forms-radio",
+      "name": "RadioGroup",
+      "path": "./src/stories/forms/radio.stories.tsx",
+      "import": "import { RadioGroup } from '@/components/ui/radio-group';",
+      "stories": {
+        "forms-radio--playground": {
+          "id": "forms-radio--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => {\n  const [value, setValue] = useState(\"sale\");\n  return <RadioGroup\n    label=\"Purpose\"\n    layout=\"list\"\n    error=\"\"\n    options={[{ value: \"sale\", label: \"Sale\" }, { value: \"rent\", label: \"Rent\" }]}\n    value={value}\n    onChange={setValue}\n  />;\n};",
+          "template": [
+            "const Playground = () => {\n  const [value, setValue] = useState(\"sale\");\n  return <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Purpose\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[{ value: \"sale\", label: \"Sale\" }, { value: \"rent\", label: \"Rent\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "label",
+                "layout",
+                "error",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    value={value}\n    onChange={setValue}\n  />;\n};"
+          ]
+        },
+        "forms-radio--list": {
+          "id": "forms-radio--list",
+          "name": "List",
+          "snippet": "const List = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(\"whatsapp\");\n  return (\n    <RadioGroup\n      label={t(\"How should we contact you?\", \"Como prefere que a gente fale com você?\")}\n      value={value}\n      onChange={setValue}\n      options={[\n        { value: \"whatsapp\", label: \"WhatsApp\" },\n        { value: \"call\", label: t(\"Phone call\", \"Ligação\") },\n        { value: \"email\", label: \"E-mail\" },\n        { value: \"visit\", label: t(\"In person (closed today)\", \"Pessoalmente (fechado hoje)\"), disabled: true },\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const List = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(\"whatsapp\");\n  return (\n    <RadioGroup\n      label={t(\"How should we contact you?\", \"Como prefere que a gente fale com você?\")}\n      value={value}\n      onChange={setValue}\n      options={[\n        { value: \"whatsapp\", label: \"WhatsApp\" },\n        { value: \"call\", label: t(\"Phone call\", \"Ligação\") },\n        { value: \"email\", label: \"E-mail\" },\n        { value: \"visit\", label: t(\"In person (closed today)\", \"Pessoalmente (fechado hoje)\"), disabled: true },\n      ]}\n    />\n  );\n};"
+          ]
+        },
+        "forms-radio--inline": {
+          "id": "forms-radio--inline",
+          "name": "Inline",
+          "snippet": "const Inline = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(\"sale\");\n  return <RadioGroup layout=\"inline\" label={t(\"Purpose\", \"Finalidade\")} value={value} onChange={setValue} options={[{ value: \"sale\", label: t(\"Sale\", \"Venda\") }, { value: \"rent\", label: t(\"Rent\", \"Aluguel\") }]} />;\n};",
+          "template": [
+            "const Inline = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(\"sale\");\n  return <RadioGroup layout=\"inline\" label={t(\"Purpose\", \"Finalidade\")} value={value} onChange={setValue} options={[{ value: \"sale\", label: t(\"Sale\", \"Venda\") }, { value: \"rent\", label: t(\"Rent\", \"Aluguel\") }]} />;\n};"
+          ]
+        },
+        "forms-radio--cards": {
+          "id": "forms-radio--cards",
+          "name": "Cards",
+          "snippet": "const Cards = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(\"ready\");\n  return (\n    <RadioGroup\n      className=\"max-w-2xl\"\n      layout=\"cards\"\n      label={t(\"Financing\", \"Financiamento\")}\n      description={t(\"It depends on when the building will be ready.\", \"Depende de quando o imóvel fica pronto.\")}\n      value={value}\n      onChange={setValue}\n      options={[\n        { value: \"ready\", label: t(\"After delivery\", \"Com o imóvel pronto\"), hint: t(\"The bank finances the finished home\", \"O banco financia o imóvel pronto\"), meta: t(\"35 years\", \"35 anos\") },\n        { value: \"building\", label: t(\"During construction\", \"Ainda na obra\"), hint: t(\"You sign with the bank before it is built\", \"Você assina com o banco antes de ficar pronto\"), meta: t(\"35 years\", \"35 anos\") },\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const Cards = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(\"ready\");\n  return (\n    <RadioGroup\n      className=\"max-w-2xl\"\n      layout=\"cards\"\n      label={t(\"Financing\", \"Financiamento\")}\n      description={t(\"It depends on when the building will be ready.\", \"Depende de quando o imóvel fica pronto.\")}\n      value={value}\n      onChange={setValue}\n      options={[\n        { value: \"ready\", label: t(\"After delivery\", \"Com o imóvel pronto\"), hint: t(\"The bank finances the finished home\", \"O banco financia o imóvel pronto\"), meta: t(\"35 years\", \"35 anos\") },\n        { value: \"building\", label: t(\"During construction\", \"Ainda na obra\"), hint: t(\"You sign with the bank before it is built\", \"Você assina com o banco antes de ficar pronto\"), meta: t(\"35 years\", \"35 anos\") },\n      ]}\n    />\n  );\n};"
+          ]
+        },
+        "forms-radio--with-error": {
+          "id": "forms-radio--with-error",
+          "name": "Error",
+          "snippet": "const WithError = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(null);\n  return (\n    <RadioGroup\n      label={t(\"Do you already have a home to sell?\", \"Você já tem um imóvel para vender?\")}\n      value={value}\n      onChange={setValue}\n      error={value ? undefined : t(\"Choose one option.\", \"Escolha uma opção.\")}\n      options={[{ value: \"yes\", label: t(\"Yes\", \"Sim\") }, { value: \"no\", label: t(\"No\", \"Não\") }]}\n    />\n  );\n};",
+          "template": [
+            "const WithError = function Render() {\n  const t = useT();\n  const [value, setValue] = useState<string | null>(null);\n  return (\n    <RadioGroup\n      label={t(\"Do you already have a home to sell?\", \"Você já tem um imóvel para vender?\")}\n      value={value}\n      onChange={setValue}\n      error={value ? undefined : t(\"Choose one option.\", \"Escolha uma opção.\")}\n      options={[{ value: \"yes\", label: t(\"Yes\", \"Sim\") }, { value: \"no\", label: t(\"No\", \"Não\") }]}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

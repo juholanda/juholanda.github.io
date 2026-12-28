@@ -1,0 +1,281 @@
+{
+  "components": {
+    "actions-action-menu": {
+      "id": "actions-action-menu",
+      "path": "./src/stories/actions/action-menu.stories.tsx",
+      "name": "ActionMenu",
+      "description": "Botão com texto que abre uma lista de ações com nome (Menu do Headless UI).\nAceita uma lista simples ou grupos com título.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ActionMenu",
+        "exportName": "ActionMenu",
+        "filePath": "src/components/ui/action-menu.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Mais\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/action-menu.tsx"
+              }
+            ]
+          },
+          "ariaLabel": {
+            "name": "ariaLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Nome completo para leitor de tela, quando há vários menus iguais na tela.",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/action-menu.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": false,
+            "type": {
+              "name": "ActionMenuItem[]",
+              "element": {
+                "name": "ActionMenuItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/action-menu.tsx"
+              }
+            ]
+          },
+          "groups": {
+            "name": "groups",
+            "required": false,
+            "type": {
+              "name": "ActionMenuGroup[]",
+              "element": {
+                "name": "ActionMenuGroup"
+              }
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "[{ items: items ?? [] }]"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/action-menu.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"start\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"end\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/action-menu.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\" | \"md\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                },
+                {
+                  "value": "\"md\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"md\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/action-menu.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/action-menu.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Mais\""
+            }
+          }
+        },
+        "ariaLabel": {
+          "name": "ariaLabel",
+          "description": "Nome completo para leitor de tela, quando há vários menus iguais na tela.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ActionMenuItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ActionMenuItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActionMenuItem[]"
+            }
+          }
+        },
+        "groups": {
+          "name": "groups",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "ActionMenuGroup[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ActionMenuGroup"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ActionMenuGroup[]"
+            },
+            "defaultValue": {
+              "summary": "array",
+              "detail": "[{ items: items ?? [] }]"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"start\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "start",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"start\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "\"end\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"sm\" | \"md\"",
+            "name": "enum",
+            "value": [
+              "sm",
+              "md"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\" | \"md\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

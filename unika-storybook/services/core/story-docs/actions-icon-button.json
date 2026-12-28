@@ -1,0 +1,82 @@
+{
+  "components": {
+    "actions-icon-button": {
+      "id": "actions-icon-button",
+      "name": "IconButton",
+      "path": "./src/stories/actions/icon-button.stories.tsx",
+      "import": "import { Copy, Heart, Pencil, Trash2 } from 'lucide-react';\nimport { IconButton } from '@/components/ui/icon-button';\nimport { Row } from '../kit';\nimport { Tooltip } from '@/components/ui/tooltip';",
+      "stories": {
+        "actions-icon-button--playground": {
+          "id": "actions-icon-button--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <IconButton\n    label=\"Edit\"\n    size=\"md\"\n    variant=\"outline\"\n    round={false}\n    disabled={false}\n  >\n    <Pencil size={18} aria-hidden=\"true\" />\n  </IconButton>\n);",
+          "template": [
+            "const Playground = () => (\n  <IconButton",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Edit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"outline\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "round",
+              "text": "\n    round={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "size",
+                "variant",
+                "round",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Pencil size={18} aria-hidden=\"true\" />",
+              "space": "\n    "
+            },
+            "\n  </IconButton>\n);"
+          ]
+        },
+        "actions-icon-button--variants": {
+          "id": "actions-icon-button--variants",
+          "name": "Variants",
+          "snippet": "const Variants = function Render() {\n  const t = useT();\n  const edit = <Pencil size={18} aria-hidden=\"true\" />;\n  return (\n    <div>\n      <Row label={t(\"Quiet\", \"Discreto\")}>\n        <IconButton label={t(\"Edit, small\", \"Editar, pequeno\")} size=\"sm\">{edit}</IconButton>\n        <IconButton label={t(\"Edit, medium\", \"Editar, médio\")}>{edit}</IconButton>\n        <IconButton label={t(\"Edit, large\", \"Editar, grande\")} size=\"lg\">{edit}</IconButton>\n      </Row>\n      <Row label={t(\"Outline\", \"Contorno\")}>\n        <IconButton variant=\"outline\" label={t(\"Copy\", \"Copiar\")}><Copy size={18} aria-hidden=\"true\" /></IconButton>\n        <IconButton variant=\"outline\" round label={t(\"Save to favorites\", \"Salvar nos favoritos\")}><Heart size={18} aria-hidden=\"true\" /></IconButton>\n        <IconButton variant=\"outline\" disabled label={t(\"Delete, unavailable\", \"Excluir, indisponível\")}><Trash2 size={18} aria-hidden=\"true\" /></IconButton>\n      </Row>\n      <Row label={t(\"With tooltip\", \"Com dica\")}>\n        <Tooltip content={t(\"Copy listing link\", \"Copiar link do imóvel\")}><IconButton variant=\"outline\" label={t(\"Copy link\", \"Copiar link\")}><Copy size={18} aria-hidden=\"true\" /></IconButton></Tooltip>\n      </Row>\n    </div>\n  );\n};",
+          "template": [
+            "const Variants = function Render() {\n  const t = useT();\n  const edit = <Pencil size={18} aria-hidden=\"true\" />;\n  return (\n    <div>\n      <Row label={t(\"Quiet\", \"Discreto\")}>\n        <IconButton label={t(\"Edit, small\", \"Editar, pequeno\")} size=\"sm\">{edit}</IconButton>\n        <IconButton label={t(\"Edit, medium\", \"Editar, médio\")}>{edit}</IconButton>\n        <IconButton label={t(\"Edit, large\", \"Editar, grande\")} size=\"lg\">{edit}</IconButton>\n      </Row>\n      <Row label={t(\"Outline\", \"Contorno\")}>\n        <IconButton variant=\"outline\" label={t(\"Copy\", \"Copiar\")}><Copy size={18} aria-hidden=\"true\" /></IconButton>\n        <IconButton variant=\"outline\" round label={t(\"Save to favorites\", \"Salvar nos favoritos\")}><Heart size={18} aria-hidden=\"true\" /></IconButton>\n        <IconButton variant=\"outline\" disabled label={t(\"Delete, unavailable\", \"Excluir, indisponível\")}><Trash2 size={18} aria-hidden=\"true\" /></IconButton>\n      </Row>\n      <Row label={t(\"With tooltip\", \"Com dica\")}>\n        <Tooltip content={t(\"Copy listing link\", \"Copiar link do imóvel\")}><IconButton variant=\"outline\" label={t(\"Copy link\", \"Copiar link\")}><Copy size={18} aria-hidden=\"true\" /></IconButton></Tooltip>\n      </Row>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

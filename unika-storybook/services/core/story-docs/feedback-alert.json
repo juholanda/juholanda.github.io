@@ -1,0 +1,61 @@
+{
+  "components": {
+    "feedback-alert": {
+      "id": "feedback-alert",
+      "name": "Alert",
+      "path": "./src/stories/feedback/alert.stories.tsx",
+      "import": "import { Alert } from '@/components/ui/alert';\nimport { Button } from '@/components/ui/button';",
+      "stories": {
+        "feedback-alert--playground": {
+          "id": "feedback-alert--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Alert tone=\"warning\" title=\"\">\n    To appear on the site, add a photo.\n  </Alert>\n);",
+          "template": [
+            "const Playground = () => (\n  <Alert",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    To appear on the site, add a photo.",
+              "space": "\n    "
+            },
+            "\n  </Alert>\n);"
+          ]
+        },
+        "feedback-alert--tones": {
+          "id": "feedback-alert--tones",
+          "name": "Tones",
+          "snippet": "const Tones = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-2xl flex-col gap-4\">\n      <Alert tone=\"info\" title={t(\"The site changes in a few minutes\", \"O site muda em alguns minutos\")}>{t(\"You can keep working.\", \"Pode continuar trabalhando.\")}</Alert>\n      <Alert tone=\"success\">{t(\"All done. Nobody is waiting now.\", \"Tudo em dia. Nenhum contato esperando agora.\")}</Alert>\n      <Alert tone=\"warning\" action={<Button size=\"xs\" variant=\"outline\">{t(\"Complete profile\", \"Completar perfil\")}</Button>}>{t(\"To appear on the site, add a photo.\", \"Para aparecer no site, falta a foto.\")}</Alert>\n      <Alert tone=\"danger\" title={t(\"Could not send\", \"Não foi possível enviar\")}>{t(\"Check your connection and try again.\", \"Confira sua conexão e tente de novo.\")}</Alert>\n    </div>\n  );\n};",
+          "template": [
+            "const Tones = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-2xl flex-col gap-4\">\n      <Alert tone=\"info\" title={t(\"The site changes in a few minutes\", \"O site muda em alguns minutos\")}>{t(\"You can keep working.\", \"Pode continuar trabalhando.\")}</Alert>\n      <Alert tone=\"success\">{t(\"All done. Nobody is waiting now.\", \"Tudo em dia. Nenhum contato esperando agora.\")}</Alert>\n      <Alert tone=\"warning\" action={<Button size=\"xs\" variant=\"outline\">{t(\"Complete profile\", \"Completar perfil\")}</Button>}>{t(\"To appear on the site, add a photo.\", \"Para aparecer no site, falta a foto.\")}</Alert>\n      <Alert tone=\"danger\" title={t(\"Could not send\", \"Não foi possível enviar\")}>{t(\"Check your connection and try again.\", \"Confira sua conexão e tente de novo.\")}</Alert>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

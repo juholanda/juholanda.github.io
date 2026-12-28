@@ -1,0 +1,90 @@
+{
+  "components": {
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "name": "Checkbox",
+      "path": "./src/stories/forms/checkbox.stories.tsx",
+      "import": "import { Checkbox } from '@/components/ui/checkbox';\nimport { Row } from '../kit';\nimport { TextLink } from '@/components/ui/text-link';",
+      "stories": {
+        "forms-checkbox--playground": {
+          "id": "forms-checkbox--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Checkbox label=\"Balcony\" hint=\"\" error=\"\" boxed={false} disabled={false} />\n);",
+          "template": [
+            "const Playground = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Balcony\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": " hint=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "boxed",
+              "text": " boxed={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "hint",
+                "error",
+                "boxed",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-checkbox--states": {
+          "id": "forms-checkbox--states",
+          "name": "States",
+          "snippet": "const States = function Render() {\n  const t = useT();\n  return (\n    <div>\n      <Row label={t(\"Default\", \"Normal\")}><Checkbox label={t(\"Balcony\", \"Varanda\")} /></Row>\n      <Row label={t(\"Checked\", \"Marcada\")}><Checkbox defaultChecked label={t(\"Balcony\", \"Varanda\")} /></Row>\n      <Row label={t(\"Partly checked\", \"Marcada em parte\")}><Checkbox indeterminate label={t(\"All neighborhoods\", \"Todos os bairros\")} /></Row>\n      <Row label={t(\"Disabled\", \"Desabilitada\")}><Checkbox disabled label={t(\"Pool\", \"Piscina\")} /><Checkbox disabled defaultChecked label={t(\"Elevator\", \"Elevador\")} /></Row>\n      <Row label={t(\"Error\", \"Erro\")}>\n        <Checkbox\n          error={t(\"You need to accept the policy to continue.\", \"É preciso aceitar a política para continuar.\")}\n          label={<>{t(\"I agree with the\", \"Concordo com a\")} <TextLink href=\"#privacy\">{t(\"privacy policy\", \"política de privacidade\")}</TextLink></>}\n        />\n      </Row>\n    </div>\n  );\n};",
+          "template": [
+            "const States = function Render() {\n  const t = useT();\n  return (\n    <div>\n      <Row label={t(\"Default\", \"Normal\")}><Checkbox label={t(\"Balcony\", \"Varanda\")} /></Row>\n      <Row label={t(\"Checked\", \"Marcada\")}><Checkbox defaultChecked label={t(\"Balcony\", \"Varanda\")} /></Row>\n      <Row label={t(\"Partly checked\", \"Marcada em parte\")}><Checkbox indeterminate label={t(\"All neighborhoods\", \"Todos os bairros\")} /></Row>\n      <Row label={t(\"Disabled\", \"Desabilitada\")}><Checkbox disabled label={t(\"Pool\", \"Piscina\")} /><Checkbox disabled defaultChecked label={t(\"Elevator\", \"Elevador\")} /></Row>\n      <Row label={t(\"Error\", \"Erro\")}>\n        <Checkbox\n          error={t(\"You need to accept the policy to continue.\", \"É preciso aceitar a política para continuar.\")}\n          label={<>{t(\"I agree with the\", \"Concordo com a\")} <TextLink href=\"#privacy\">{t(\"privacy policy\", \"política de privacidade\")}</TextLink></>}\n        />\n      </Row>\n    </div>\n  );\n};"
+          ]
+        },
+        "forms-checkbox--group": {
+          "id": "forms-checkbox--group",
+          "name": "Group",
+          "snippet": "const Group = function Render() {\n  const t = useT();\n  const all = [\"elevator\", \"pool\", \"gym\"];\n  const [on, setOn] = useState([\"pool\"]);\n  const names: Record<string, string> = { elevator: t(\"Elevator\", \"Elevador\"), pool: t(\"Pool\", \"Piscina\"), gym: t(\"Gym\", \"Academia\") };\n  return (\n    <fieldset className=\"flex flex-col gap-3\">\n      <legend className=\"mb-3 text-xs font-semibold text-ink-soft\">{t(\"What the building has\", \"O que o prédio tem\")}</legend>\n      <Checkbox className=\"font-medium\" label={t(\"Select all\", \"Marcar tudo\")} checked={on.length === all.length} indeterminate={on.length > 0 && on.length < all.length} onChange={(e) => setOn(e.target.checked ? all : [])} />\n      <div className=\"flex flex-col gap-3 pl-8\">\n        {all.map((k) => <Checkbox key={k} label={names[k]} checked={on.includes(k)} onChange={() => setOn((v) => (v.includes(k) ? v.filter((x) => x !== k) : [...v, k]))} />)}\n      </div>\n    </fieldset>\n  );\n};",
+          "template": [
+            "const Group = function Render() {\n  const t = useT();\n  const all = [\"elevator\", \"pool\", \"gym\"];\n  const [on, setOn] = useState([\"pool\"]);\n  const names: Record<string, string> = { elevator: t(\"Elevator\", \"Elevador\"), pool: t(\"Pool\", \"Piscina\"), gym: t(\"Gym\", \"Academia\") };\n  return (\n    <fieldset className=\"flex flex-col gap-3\">\n      <legend className=\"mb-3 text-xs font-semibold text-ink-soft\">{t(\"What the building has\", \"O que o prédio tem\")}</legend>\n      <Checkbox className=\"font-medium\" label={t(\"Select all\", \"Marcar tudo\")} checked={on.length === all.length} indeterminate={on.length > 0 && on.length < all.length} onChange={(e) => setOn(e.target.checked ? all : [])} />\n      <div className=\"flex flex-col gap-3 pl-8\">\n        {all.map((k) => <Checkbox key={k} label={names[k]} checked={on.includes(k)} onChange={() => setOn((v) => (v.includes(k) ? v.filter((x) => x !== k) : [...v, k]))} />)}\n      </div>\n    </fieldset>\n  );\n};"
+          ]
+        },
+        "forms-checkbox--boxed": {
+          "id": "forms-checkbox--boxed",
+          "name": "Boxed",
+          "snippet": "const Boxed = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-2xl gap-3 sm:grid-cols-2\">\n      <Checkbox boxed defaultChecked label={t(\"New launch\", \"É lançamento\")} hint={t(\"Appears on the New launches page\", \"Aparece na página Lançamentos\")} />\n      <Checkbox boxed label={t(\"Show first on the home page\", \"Mostrar primeiro na página inicial\")} hint={t(\"Comes before the others in the same area\", \"Fica na frente dos outros da mesma área\")} />\n      <Checkbox boxed disabled label={t(\"Show on the site\", \"Aparecer no site\")} hint={t(\"Add a photo first\", \"Coloque uma foto antes\")} />\n    </div>\n  );\n};",
+          "template": [
+            "const Boxed = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-2xl gap-3 sm:grid-cols-2\">\n      <Checkbox boxed defaultChecked label={t(\"New launch\", \"É lançamento\")} hint={t(\"Appears on the New launches page\", \"Aparece na página Lançamentos\")} />\n      <Checkbox boxed label={t(\"Show first on the home page\", \"Mostrar primeiro na página inicial\")} hint={t(\"Comes before the others in the same area\", \"Fica na frente dos outros da mesma área\")} />\n      <Checkbox boxed disabled label={t(\"Show on the site\", \"Aparecer no site\")} hint={t(\"Add a photo first\", \"Coloque uma foto antes\")} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

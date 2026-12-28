@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-checklist": {
+      "id": "data-checklist",
+      "name": "Checklist",
+      "path": "./src/stories/data/checklist.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Checklist } from '@/components/ui/checklist';",
+      "stories": {
+        "data-checklist--example": {
+          "id": "data-checklist--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const fill = <Button size=\"xs\" variant=\"outline\">{t(\"Fill in\", \"Preencher\")}</Button>;\n  return <Checklist className=\"max-w-xs\" title={t(\"1 of 3 items filled in\", \"1 de 3 itens preenchidos\")} doneText={t(\"done\", \"preenchido\")} items={[{ label: t(\"Photo\", \"Foto\"), done: true }, { label: \"WhatsApp\", done: false, action: fill }, { label: t(\"License number\", \"Número do registro\"), done: false, action: fill }]} />;\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const fill = <Button size=\"xs\" variant=\"outline\">{t(\"Fill in\", \"Preencher\")}</Button>;\n  return <Checklist className=\"max-w-xs\" title={t(\"1 of 3 items filled in\", \"1 de 3 itens preenchidos\")} doneText={t(\"done\", \"preenchido\")} items={[{ label: t(\"Photo\", \"Foto\"), done: true }, { label: \"WhatsApp\", done: false, action: fill }, { label: t(\"License number\", \"Número do registro\"), done: false, action: fill }]} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

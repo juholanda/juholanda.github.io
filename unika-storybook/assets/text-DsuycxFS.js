@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";var t;function e(){return(e=n((()=>{t=n=>n.normalize(`NFD`).replace(/[\u0300-\u036f]/g,``).toLowerCase().trim()})))()}export{t as n,e as t};

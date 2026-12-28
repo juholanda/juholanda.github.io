@@ -1,0 +1,61 @@
+{
+  "components": {
+    "feedback-loading": {
+      "id": "feedback-loading",
+      "name": "Spinner",
+      "path": "./src/stories/feedback/loading.stories.tsx",
+      "import": "import { LoadingArea, Skeleton, SkeletonList, SkeletonStats, SkeletonText } from '@/components/ui/skeleton';\nimport { LoadingState, Spinner } from '@/components/ui/spinner';",
+      "stories": {
+        "feedback-loading--playground": {
+          "id": "feedback-loading--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Spinner size={28} label=\"Loading\" />;",
+          "template": [
+            "const Playground = () => <Spinner",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={28}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Loading\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "feedback-loading--examples": {
+          "id": "feedback-loading--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid gap-6 md:grid-cols-3\">\n      <div className=\"flex items-center justify-center rounded-sm border border-sand p-6\"><Spinner label={t(\"Loading\", \"Carregando\")} /></div>\n      <div className=\"rounded-sm border border-sand\"><LoadingState label={t(\"Loading homes\", \"Carregando imóveis\")} /></div>\n      <div className=\"flex flex-col gap-3 rounded-sm border border-sand p-6\"><Skeleton className=\"h-32 rounded-sm\" /><Skeleton className=\"h-4 w-1/3\" /><Skeleton className=\"h-6 w-4/5\" /></div>\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid gap-6 md:grid-cols-3\">\n      <div className=\"flex items-center justify-center rounded-sm border border-sand p-6\"><Spinner label={t(\"Loading\", \"Carregando\")} /></div>\n      <div className=\"rounded-sm border border-sand\"><LoadingState label={t(\"Loading homes\", \"Carregando imóveis\")} /></div>\n      <div className=\"flex flex-col gap-3 rounded-sm border border-sand p-6\"><Skeleton className=\"h-32 rounded-sm\" /><Skeleton className=\"h-4 w-1/3\" /><Skeleton className=\"h-6 w-4/5\" /></div>\n    </div>\n  );\n};"
+          ]
+        },
+        "feedback-loading--outlines": {
+          "id": "feedback-loading--outlines",
+          "name": "Outlines of the panel",
+          "snippet": "const Outlines = function Render() {\n  const t = useT();\n  return (\n    <LoadingArea label={t(\"Loading the panel\", \"Carregando o painel\")} className=\"flex max-w-4xl flex-col gap-6\">\n      <SkeletonStats />\n      <SkeletonList rows={3} />\n      <SkeletonText className=\"max-w-md\" />\n    </LoadingArea>\n  );\n};",
+          "template": [
+            "const Outlines = function Render() {\n  const t = useT();\n  return (\n    <LoadingArea label={t(\"Loading the panel\", \"Carregando o painel\")} className=\"flex max-w-4xl flex-col gap-6\">\n      <SkeletonStats />\n      <SkeletonList rows={3} />\n      <SkeletonText className=\"max-w-md\" />\n    </LoadingArea>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

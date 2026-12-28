@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-description-list": {
+      "id": "data-description-list",
+      "name": "DescriptionList",
+      "path": "./src/stories/data/description-list.stories.tsx",
+      "import": "import { DescriptionList } from '@/components/ui/description-list';",
+      "stories": {
+        "data-description-list--example": {
+          "id": "data-description-list--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  return (\n    <DescriptionList\n      className=\"max-w-2xl\"\n      missingText={t(\"Missing\", \"Falta preencher\")}\n      items={[\n        { label: t(\"Name\", \"Nome\"), value: \"Ana Lima\" },\n        { label: t(\"Marital status\", \"Estado civil\"), value: t(\"Single\", \"Solteira\") },\n        { label: t(\"Date of birth\", \"Data de nascimento\"), value: \"\" },\n        { label: t(\"Note\", \"Observação\"), value: t(\"Prefers visits in the morning. Will come with her parents.\", \"Prefere visitas pela manhã. Vai com os pais.\"), wide: true },\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  return (\n    <DescriptionList\n      className=\"max-w-2xl\"\n      missingText={t(\"Missing\", \"Falta preencher\")}\n      items={[\n        { label: t(\"Name\", \"Nome\"), value: \"Ana Lima\" },\n        { label: t(\"Marital status\", \"Estado civil\"), value: t(\"Single\", \"Solteira\") },\n        { label: t(\"Date of birth\", \"Data de nascimento\"), value: \"\" },\n        { label: t(\"Note\", \"Observação\"), value: t(\"Prefers visits in the morning. Will come with her parents.\", \"Prefere visitas pela manhã. Vai com os pais.\"), wide: true },\n      ]}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

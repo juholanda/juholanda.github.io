@@ -1,0 +1,463 @@
+{
+  "components": {
+    "layout-headings": {
+      "id": "layout-headings",
+      "path": "./src/stories/layout/headings.stories.tsx",
+      "name": "SectionHeading",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SectionHeading",
+        "exportName": "SectionHeading",
+        "filePath": "src/components/ui/section-heading.tsx",
+        "props": {
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/section-heading.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/section-heading.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/section-heading.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/section-heading.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"light\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/section-heading.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"h2\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/section-heading.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/section-heading.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "SectionTitle": {
+          "name": "SectionTitle",
+          "path": "./src/components/ui/section-title.tsx",
+          "description": "Título de uma seção com um ícone que ajuda a reconhecer o assunto. Sempre no azul da marca: as outras cores indicam etapa ou situação.",
+          "import": "import { SectionTitle } from '@/components/ui/section-title';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "SectionTitle",
+            "exportName": "SectionTitle",
+            "filePath": "src/components/ui/section-title.tsx",
+            "props": {
+              "icon": {
+                "name": "icon",
+                "required": true,
+                "type": {
+                  "name": "LucideIcon"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/section-title.tsx"
+                  }
+                ]
+              },
+              "id": {
+                "name": "id",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/section-title.tsx"
+                  }
+                ]
+              },
+              "children": {
+                "name": "children",
+                "required": true,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/section-title.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "icon": {
+              "name": "icon",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "other",
+                "value": "LucideIcon"
+              },
+              "table": {
+                "type": {
+                  "summary": "LucideIcon"
+                }
+              }
+            },
+            "id": {
+              "name": "id",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "children": {
+              "name": "children",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            }
+          }
+        },
+        "AdminHeader": {
+          "name": "AdminHeader",
+          "path": "./src/features/admin/ui.tsx",
+          "import": "import { AdminHeader } from '@/features/admin/ui';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "AdminHeader",
+            "exportName": "AdminHeader",
+            "filePath": "src/features/admin/ui.tsx",
+            "props": {
+              "title": {
+                "name": "title",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/features/admin/ui.tsx"
+                  }
+                ]
+              },
+              "description": {
+                "name": "description",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/features/admin/ui.tsx"
+                  }
+                ]
+              },
+              "action": {
+                "name": "action",
+                "required": false,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/features/admin/ui.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "title": {
+              "name": "title",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "description": {
+              "name": "description",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "action": {
+              "name": "action",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"light\" | \"dark\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\""
+            },
+            "defaultValue": {
+              "summary": "\"light\""
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\""
+            },
+            "defaultValue": {
+              "summary": "\"h2\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

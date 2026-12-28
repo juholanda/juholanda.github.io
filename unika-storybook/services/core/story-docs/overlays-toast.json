@@ -1,0 +1,21 @@
+{
+  "components": {
+    "overlays-toast": {
+      "id": "overlays-toast",
+      "name": "Toast",
+      "path": "./src/stories/overlays/toast.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';",
+      "stories": {
+        "overlays-toast--tones": {
+          "id": "overlays-toast--tones",
+          "name": "Tones",
+          "snippet": "const Tones = function Render() {\n  const t = useT();\n  const toast = useToast();\n  const items: [ToastTone, string, string, string][] = [\n    [\"success\", t(\"Success\", \"Sucesso\"), t(\"Message sent\", \"Mensagem enviada\"), t(\"A broker will answer soon.\", \"Um corretor responde em breve.\")],\n    [\"error\", t(\"Error\", \"Erro\"), t(\"Could not send\", \"Não foi possível enviar\"), t(\"Check your connection and try again.\", \"Verifique sua conexão e tente de novo.\")],\n    [\"warning\", t(\"Warning\", \"Atenção\"), t(\"Listing saved as draft\", \"Imóvel em rascunho\"), t(\"Publish it to show it on the site.\", \"Publique para aparecer no site.\")],\n    [\"info\", t(\"Information\", \"Informação\"), t(\"Filters cleared\", \"Filtros limpos\"), \"\"],\n  ];\n  return (\n    <div className=\"flex flex-wrap gap-3\">\n      {items.map(([tone, label, title, description]) => <Button key={tone} variant=\"outline\" size=\"sm\" onClick={() => toast({ tone, title, description: description || undefined })}>{label}</Button>)}\n    </div>\n  );\n};",
+          "template": [
+            "const Tones = function Render() {\n  const t = useT();\n  const toast = useToast();\n  const items: [ToastTone, string, string, string][] = [\n    [\"success\", t(\"Success\", \"Sucesso\"), t(\"Message sent\", \"Mensagem enviada\"), t(\"A broker will answer soon.\", \"Um corretor responde em breve.\")],\n    [\"error\", t(\"Error\", \"Erro\"), t(\"Could not send\", \"Não foi possível enviar\"), t(\"Check your connection and try again.\", \"Verifique sua conexão e tente de novo.\")],\n    [\"warning\", t(\"Warning\", \"Atenção\"), t(\"Listing saved as draft\", \"Imóvel em rascunho\"), t(\"Publish it to show it on the site.\", \"Publique para aparecer no site.\")],\n    [\"info\", t(\"Information\", \"Informação\"), t(\"Filters cleared\", \"Filtros limpos\"), \"\"],\n  ];\n  return (\n    <div className=\"flex flex-wrap gap-3\">\n      {items.map(([tone, label, title, description]) => <Button key={tone} variant=\"outline\" size=\"sm\" onClick={() => toast({ tone, title, description: description || undefined })}>{label}</Button>)}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

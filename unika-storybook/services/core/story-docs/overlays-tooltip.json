@@ -1,0 +1,61 @@
+{
+  "components": {
+    "overlays-tooltip": {
+      "id": "overlays-tooltip",
+      "name": "Tooltip",
+      "path": "./src/stories/overlays/tooltip.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Copy, Pencil, Trash2 } from 'lucide-react';\nimport { IconButton } from '@/components/ui/icon-button';\nimport { Tooltip } from '@/components/ui/tooltip';",
+      "stories": {
+        "overlays-tooltip--playground": {
+          "id": "overlays-tooltip--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Tooltip content=\"Copy listing link\" side=\"top\">\n    <Button variant=\"outline\">Hover or press Tab</Button>\n  </Tooltip>\n);",
+          "template": [
+            "const Playground = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "content",
+              "text": " content=\"Copy listing link\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"top\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "content",
+                "side",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button variant=\"outline\">Hover or press Tab</Button>",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ]
+        },
+        "overlays-tooltip--examples": {
+          "id": "overlays-tooltip--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex min-h-40 flex-wrap items-center gap-3 pt-12\">\n      <Tooltip content={t(\"Edit the listing\", \"Editar o imóvel\")}><IconButton variant=\"outline\" label={t(\"Edit\", \"Editar\")}><Pencil size={18} aria-hidden=\"true\" /></IconButton></Tooltip>\n      <Tooltip content={t(\"Make a copy as a draft\", \"Criar uma cópia em rascunho\")}><IconButton variant=\"outline\" label={t(\"Duplicate\", \"Duplicar\")}><Copy size={18} aria-hidden=\"true\" /></IconButton></Tooltip>\n      <Tooltip side=\"bottom\" content={t(\"Leaves the site right away\", \"Sai do site na hora\")}><Button size=\"sm\" variant=\"outline\" leadingIcon={<Trash2 size={16} aria-hidden=\"true\" />}>{t(\"Delete\", \"Excluir\")}</Button></Tooltip>\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex min-h-40 flex-wrap items-center gap-3 pt-12\">\n      <Tooltip content={t(\"Edit the listing\", \"Editar o imóvel\")}><IconButton variant=\"outline\" label={t(\"Edit\", \"Editar\")}><Pencil size={18} aria-hidden=\"true\" /></IconButton></Tooltip>\n      <Tooltip content={t(\"Make a copy as a draft\", \"Criar uma cópia em rascunho\")}><IconButton variant=\"outline\" label={t(\"Duplicate\", \"Duplicar\")}><Copy size={18} aria-hidden=\"true\" /></IconButton></Tooltip>\n      <Tooltip side=\"bottom\" content={t(\"Leaves the site right away\", \"Sai do site na hora\")}><Button size=\"sm\" variant=\"outline\" leadingIcon={<Trash2 size={16} aria-hidden=\"true\" />}>{t(\"Delete\", \"Excluir\")}</Button></Tooltip>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

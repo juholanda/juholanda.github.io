@@ -1,0 +1,21 @@
+{
+  "components": {
+    "forms-number-stepper": {
+      "id": "forms-number-stepper",
+      "name": "NumberStepper",
+      "path": "./src/stories/forms/number-stepper.stories.tsx",
+      "import": "import { NumberStepper } from '@/components/ui/number-stepper';",
+      "stories": {
+        "forms-number-stepper--example": {
+          "id": "forms-number-stepper--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const [n, setN] = useState(2);\n  return <NumberStepper id=\"n\" label={t(\"Bedrooms\", \"Quartos\")} min={0} max={10} value={n} onChange={setN} decreaseLabel={t(\"Decrease\", \"Diminuir\")} increaseLabel={t(\"Increase\", \"Aumentar\")} hint={t(\"Type or use the buttons.\", \"Digite ou use os botões.\")} />;\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const [n, setN] = useState(2);\n  return <NumberStepper id=\"n\" label={t(\"Bedrooms\", \"Quartos\")} min={0} max={10} value={n} onChange={setN} decreaseLabel={t(\"Decrease\", \"Diminuir\")} increaseLabel={t(\"Increase\", \"Aumentar\")} hint={t(\"Type or use the buttons.\", \"Digite ou use os botões.\")} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "actions-text-link": {
+      "id": "actions-text-link",
+      "path": "./src/stories/actions/text-link.stories.tsx",
+      "name": "Textlink",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/actions/text-link.stories.tsx: (5:0)\n> 5 | const meta: Meta = {\n    | ^\n\n./src/stories/actions/text-link.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/nextjs-vite\";\nimport { TextLink } from \"@/components/ui/text-link\";\nimport { useT } from \"../kit\";\n\nconst meta: Meta = {\n  title: \"Actions/Text link\",\n  subcomponents: { TextLink },\n  parameters: { controls: { disable: true } },\n};\nexport default meta;\n\nexport const InText: StoryObj = {\n  name: \"In text\",\n  render: function Render() {\n    const t = useT();\n    return (\n      <p className=\"max-w-md text-sm text-ink-soft\">\n        {t(\"By continuing, you agree with the\", \"Ao continuar, você concorda com a\")} <TextLink href=\"#privacy\">{t(\"privacy policy\", \"política de privacidade\")}</TextLink>.\n      </p>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

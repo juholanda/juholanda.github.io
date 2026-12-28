@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-counter": {
+      "id": "data-counter",
+      "name": "Counter",
+      "path": "./src/stories/data/counter.stories.tsx",
+      "import": "import { Counter } from '@/components/ui/counter';\nimport { Row } from '../kit';\nimport { StatusDot } from '@/components/ui/status-dot';",
+      "stories": {
+        "data-counter--examples": {
+          "id": "data-counter--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div>\n      <Row label={t(\"Quantity\", \"Quantidade\")}><Counter value={3} /><Counter value={48} /><Counter value={128} /></Row>\n      <Row label={t(\"Needs attention\", \"Pede atenção\")}><Counter tone=\"alert\" value={2} label={t(\"late\", \"atrasados\")} /></Row>\n      <Row label={t(\"Brand\", \"Marca\")}><Counter tone=\"brand\" value={5} /></Row>\n      <Row label={t(\"Part of a total\", \"Parte de um total\")}><Counter value={t(\"3 of 5\", \"3 de 5\")} /></Row>\n      <Row label={t(\"Dot with a name\", \"Bolinha com nome\")}>\n        <span className=\"inline-flex items-center gap-2 text-sm\"><StatusDot tone=\"bg-stage-visita\" /> {t(\"Visit booked\", \"Visita marcada\")}</span>\n        <span className=\"inline-flex items-center gap-2 text-sm\"><StatusDot live tone=\"bg-success\" /> {t(\"Happening now\", \"Acontecendo agora\")}</span>\n      </Row>\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div>\n      <Row label={t(\"Quantity\", \"Quantidade\")}><Counter value={3} /><Counter value={48} /><Counter value={128} /></Row>\n      <Row label={t(\"Needs attention\", \"Pede atenção\")}><Counter tone=\"alert\" value={2} label={t(\"late\", \"atrasados\")} /></Row>\n      <Row label={t(\"Brand\", \"Marca\")}><Counter tone=\"brand\" value={5} /></Row>\n      <Row label={t(\"Part of a total\", \"Parte de um total\")}><Counter value={t(\"3 of 5\", \"3 de 5\")} /></Row>\n      <Row label={t(\"Dot with a name\", \"Bolinha com nome\")}>\n        <span className=\"inline-flex items-center gap-2 text-sm\"><StatusDot tone=\"bg-stage-visita\" /> {t(\"Visit booked\", \"Visita marcada\")}</span>\n        <span className=\"inline-flex items-center gap-2 text-sm\"><StatusDot live tone=\"bg-success\" /> {t(\"Happening now\", \"Acontecendo agora\")}</span>\n      </Row>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

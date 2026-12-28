@@ -1,0 +1,14 @@
+{
+  "components": {
+    "navigation-top-menu": {
+      "id": "navigation-top-menu",
+      "path": "./src/stories/navigation/top-menu.stories.tsx",
+      "name": "Topmenu",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/navigation/top-menu.stories.tsx: (4:0)\n> 4 | const meta: Meta = {\n    | ^\n\n./src/stories/navigation/top-menu.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/nextjs-vite\";\nimport { Header } from \"@/components/layout/header\";\n\nconst meta: Meta = {\n  title: \"Navigation/Top menu\",\n  parameters: { controls: { disable: true } },\n};\nexport default meta;\n\nexport const Example: StoryObj = {\n  parameters: { layout: \"fullscreen\", nextjs: { appDirectory: true, navigation: { pathname: \"/imoveis/venda\" } } },\n  render: () => (\n    <div className=\"min-h-[40rem] bg-cream\">\n      <Header />\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "forms-date-and-time": {
+      "id": "forms-date-and-time",
+      "path": "./src/stories/forms/date-time.stories.tsx",
+      "name": "Dateandtime",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/forms/date-time.stories.tsx: (5:0)\n> 5 | const meta: Meta = {\n    | ^\n\n./src/stories/forms/date-time.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/nextjs-vite\";\nimport { Input } from \"@/components/ui/input\";\nimport { useT } from \"../kit\";\n\nconst meta: Meta = {\n  title: \"Forms/Date and time\",\n  parameters: { controls: { disable: true } },\n};\nexport default meta;\n\nexport const Example: StoryObj = {\n  render: function Render() {\n    const t = useT();\n    return (\n      <div className=\"grid max-w-3xl gap-6 md:grid-cols-3\">\n        <Input id=\"dt-date\" type=\"date\" label={t(\"Date\", \"Data\")} defaultValue=\"2027-01-14\" />\n        <Input id=\"dt-time\" type=\"time\" label={t(\"Time\", \"Horário\")} defaultValue=\"14:30\" />\n        <Input id=\"dt-both\" type=\"datetime-local\" label={t(\"Date and time\", \"Data e horário\")} defaultValue=\"2027-01-14T14:30\" />\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

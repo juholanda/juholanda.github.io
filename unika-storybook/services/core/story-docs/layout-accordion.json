@@ -1,0 +1,37 @@
+{
+  "components": {
+    "layout-accordion": {
+      "id": "layout-accordion",
+      "name": "Accordion",
+      "path": "./src/stories/layout/accordion.stories.tsx",
+      "import": "import { Accordion, Disclosure } from '@/components/ui/accordion';\nimport { CircleHelp } from 'lucide-react';",
+      "stories": {
+        "layout-accordion--questions": {
+          "id": "layout-accordion--questions",
+          "name": "Questions",
+          "snippet": "const Questions = function Render() {\n  const t = useT();\n  return (\n    <Accordion\n      className=\"max-w-2xl\"\n      size=\"lg\"\n      name=\"faq\"\n      items={[\n        { title: t(\"Can I use my savings fund?\", \"Posso usar o FGTS?\"), content: t(\"Yes, for the down payment or to lower the monthly payment.\", \"Sim, na entrada ou para diminuir a parcela.\"), defaultOpen: true },\n        { title: t(\"How long does the approval take?\", \"Quanto tempo leva a aprovação?\"), content: t(\"It depends on the bank and on the documents.\", \"Depende do banco e dos documentos.\") },\n        { title: t(\"Can I visit on Saturday?\", \"Posso visitar no sábado?\"), content: t(\"Yes, in the morning.\", \"Sim, pela manhã.\") },\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const Questions = function Render() {\n  const t = useT();\n  return (\n    <Accordion\n      className=\"max-w-2xl\"\n      size=\"lg\"\n      name=\"faq\"\n      items={[\n        { title: t(\"Can I use my savings fund?\", \"Posso usar o FGTS?\"), content: t(\"Yes, for the down payment or to lower the monthly payment.\", \"Sim, na entrada ou para diminuir a parcela.\"), defaultOpen: true },\n        { title: t(\"How long does the approval take?\", \"Quanto tempo leva a aprovação?\"), content: t(\"It depends on the bank and on the documents.\", \"Depende do banco e dos documentos.\") },\n        { title: t(\"Can I visit on Saturday?\", \"Posso visitar no sábado?\"), content: t(\"Yes, in the morning.\", \"Sim, pela manhã.\") },\n      ]}\n    />\n  );\n};"
+          ]
+        },
+        "layout-accordion--compact": {
+          "id": "layout-accordion--compact",
+          "name": "Compact",
+          "snippet": "const Compact = function Render() {\n  const t = useT();\n  return (\n    <Accordion\n      className=\"max-w-md\"\n      items={[\n        { title: t(\"Address\", \"Endereço\"), content: t(\"Street, number and neighborhood.\", \"Rua, número e bairro.\") },\n        { title: t(\"Photos\", \"Fotos\"), content: t(\"The first photo is the cover.\", \"A primeira foto é a capa.\") },\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const Compact = function Render() {\n  const t = useT();\n  return (\n    <Accordion\n      className=\"max-w-md\"\n      items={[\n        { title: t(\"Address\", \"Endereço\"), content: t(\"Street, number and neighborhood.\", \"Rua, número e bairro.\") },\n        { title: t(\"Photos\", \"Fotos\"), content: t(\"The first photo is the cover.\", \"A primeira foto é a capa.\") },\n      ]}\n    />\n  );\n};"
+          ]
+        },
+        "layout-accordion--optional-detail": {
+          "id": "layout-accordion--optional-detail",
+          "name": "Optional detail",
+          "snippet": "const OptionalDetail = function Render() {\n  const t = useT();\n  return (\n    <Disclosure className=\"max-w-xl\" icon={<CircleHelp size={16} aria-hidden=\"true\" />} label={t(\"How it works\", \"Como funciona\")}>\n      <p className=\"mt-3 text-sm text-ink-soft\">{t(\"Choose the homes, name the list and send the link to the client.\", \"Escolha os imóveis, dê um nome à lista e mande o link para o cliente.\")}</p>\n    </Disclosure>\n  );\n};",
+          "template": [
+            "const OptionalDetail = function Render() {\n  const t = useT();\n  return (\n    <Disclosure className=\"max-w-xl\" icon={<CircleHelp size={16} aria-hidden=\"true\" />} label={t(\"How it works\", \"Como funciona\")}>\n      <p className=\"mt-3 text-sm text-ink-soft\">{t(\"Choose the homes, name the list and send the link to the client.\", \"Escolha os imóveis, dê um nome à lista e mande o link para o cliente.\")}</p>\n    </Disclosure>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "feedback-error-state": {
+      "id": "feedback-error-state",
+      "name": "ErrorState",
+      "path": "./src/stories/feedback/error-state.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { ErrorState } from '@/components/ui/error-state';\nimport { RotateCcw } from 'lucide-react';",
+      "stories": {
+        "feedback-error-state--example": {
+          "id": "feedback-error-state--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  return (\n    <ErrorState title={t(\"This page did not load\", \"Esta página não carregou\")} actions={<><Button leadingIcon={<RotateCcw size={16} aria-hidden=\"true\" />}>{t(\"Try again\", \"Tentar de novo\")}</Button><Button variant=\"outline\">{t(\"Go to the panel\", \"Ir para o painel\")}</Button></>}>\n      {t(\"It may have been the internet connection. Try again.\", \"Pode ter sido a internet. Tente de novo.\")}\n    </ErrorState>\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  return (\n    <ErrorState title={t(\"This page did not load\", \"Esta página não carregou\")} actions={<><Button leadingIcon={<RotateCcw size={16} aria-hidden=\"true\" />}>{t(\"Try again\", \"Tentar de novo\")}</Button><Button variant=\"outline\">{t(\"Go to the panel\", \"Ir para o painel\")}</Button></>}>\n      {t(\"It may have been the internet connection. Try again.\", \"Pode ter sido a internet. Tente de novo.\")}\n    </ErrorState>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

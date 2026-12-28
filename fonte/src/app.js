@@ -43,7 +43,7 @@ sig:b=>`<p class="sig"><svg viewBox="0 0 24 24" width="22" height="22" fill="non
 tres:b=>`<ol class="tres">${b.i.map((x,i)=>`<li><i aria-hidden="true">${i+1}</i><b>${T(x[0])}</b><span>${T(x[1])}</span></li>`).join('')}</ol>`,
 gal:b=>`<div class="gal">${b.r.map(l=>`<div>${l.map(x=>x.cor?`<ul class="plt" style="--a:1.3">${x.cor.map(cor).join('')}</ul>`:`<div style="--a:${(x.z[0]/x.z[1]).toFixed(3)}">${pic(x)}</div>`).join('')}</div>`).join('')}</div>`,
 ref:b=>`<p class="nr">${T(b.t)} ${rf(b.r)}</p>`,
-ir:b=>`<p><a class="ir" href="#${b.h}">${T(b.t)}</a></p>`,
+ir:b=>`<p><a class="ir" href="${b.u?T(b.u):'#'+b.h}">${T(b.t)}</a></p>`,
 mapa:b=>`<figure class="ia"><p>${T(b.r)}</p><ul>${b.i.map(x=>`<li${x[2]?' class="hl"':''}><b>${T(x[0])}</b><ul>${x[1].map(y=>`<li>${y.map(z=>`<span>${T(z)}</span>`).join('<i aria-hidden="true"></i>')}</li>`).join('')}</ul></li>`).join('')}</ul><figcaption>${T(b.c)}</figcaption></figure>`,
 dia:b=>`<figure class="ia dia"><p>${T(b.r)}</p><ol style="--n:${b.i.length}">${b.i.map((x,i)=>`<li${x[3]?' class="hl"':''}><div><i aria-hidden="true">${i+1}</i><b>${T(x[0])}</b><span>${T(x[1])}</span></div>${x[2]?`<p><b>${T(x[2][0])}</b> ${T(x[2][1])}</p>`:''}</li>`).join('')}</ol><figcaption>${T(b.c)}</figcaption></figure>`,
 lan:b=>`<figure class="ia lan${b.seq?' seq':''}"><p>${T(b.r)}</p><div><ol>${b.i.map(x=>`<li><b>${T(x[0])}</b><ol>${x[1].map(y=>`<li>${T(y)}</li>`).join('')}</ol>${x[2]?`<p>${T(x[2])}</p>`:''}</li>`).join('')}</ol>${b.z?`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25C60 25 40 50 100 50"/><path d="M0 75C60 75 40 50 100 50"/></svg><div class="fim"><b>${T(b.z[0])}</b><span>${T(b.z[1])}</span></div>`:''}</div><figcaption>${T(b.c)}</figcaption></figure>`,

@@ -1,0 +1,649 @@
+{
+  "components": {
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "path": "./src/stories/overlays/dialog.stories.tsx",
+      "name": "Modal",
+      "description": "Modal acessível sobre <dialog> nativo: foco preso, Esc fecha, fundo inerte.\nEntrada e saída são CSS (motion-layer), sem movimento quando a pessoa pede menos movimento.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Modal",
+        "exportName": "Modal",
+        "filePath": "src/components/ui/modal.tsx",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "description": {
+            "name": "description",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"full\" | \"lg\" | \"md\" | \"sm\"",
+              "value": [
+                {
+                  "value": "\"full\""
+                },
+                {
+                  "value": "\"lg\""
+                },
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"sm\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"md\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom\" | \"left\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "Vira uma gaveta presa a esse lado (ver Drawer).",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Fechar\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/modal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "ConfirmDialog": {
+          "name": "ConfirmDialog",
+          "path": "./src/components/ui/confirm-dialog.tsx",
+          "description": "Confirmação padrão para ações que não dá para desfazer.",
+          "import": "import { ConfirmDialog } from '@/components/ui/confirm-dialog';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "ConfirmDialog",
+            "exportName": "ConfirmDialog",
+            "filePath": "src/components/ui/confirm-dialog.tsx",
+            "props": {
+              "open": {
+                "name": "open",
+                "required": true,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "onClose": {
+                "name": "onClose",
+                "required": true,
+                "type": {
+                  "name": "() => void"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "onConfirm": {
+                "name": "onConfirm",
+                "required": true,
+                "type": {
+                  "name": "() => void"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "title": {
+                "name": "title",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "description": {
+                "name": "description",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "confirmLabel": {
+                "name": "confirmLabel",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "cancelLabel": {
+                "name": "cancelLabel",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "\"Cancelar\""
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "tone": {
+                "name": "tone",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"danger\" | \"primary\"",
+                  "value": [
+                    {
+                      "value": "\"danger\""
+                    },
+                    {
+                      "value": "\"primary\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "\"danger\""
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              },
+              "pending": {
+                "name": "pending",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/confirm-dialog.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "open": {
+              "name": "open",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            },
+            "onClose": {
+              "name": "onClose",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "function",
+                "value": "() => void"
+              },
+              "table": {
+                "type": {
+                  "summary": "() => void"
+                }
+              }
+            },
+            "onConfirm": {
+              "name": "onConfirm",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "function",
+                "value": "() => void"
+              },
+              "table": {
+                "type": {
+                  "summary": "() => void"
+                }
+              }
+            },
+            "title": {
+              "name": "title",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "description": {
+              "name": "description",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "confirmLabel": {
+              "name": "confirmLabel",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "cancelLabel": {
+              "name": "cancelLabel",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                },
+                "defaultValue": {
+                  "summary": "\"Cancelar\""
+                }
+              }
+            },
+            "tone": {
+              "name": "tone",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"danger\" | \"primary\"",
+                "name": "enum",
+                "value": [
+                  "danger",
+                  "primary"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"danger\" | \"primary\""
+                },
+                "defaultValue": {
+                  "summary": "\"danger\""
+                }
+              }
+            },
+            "pending": {
+              "name": "pending",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "description": {
+          "name": "description",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"full\" | \"lg\" | \"md\" | \"sm\"",
+            "name": "enum",
+            "value": [
+              "full",
+              "lg",
+              "md",
+              "sm"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"full\" | \"lg\" | \"md\" | \"sm\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "Vira uma gaveta presa a esse lado (ver Drawer).",
+          "type": {
+            "required": false,
+            "raw": "\"bottom\" | \"left\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "bottom",
+              "left",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom\" | \"left\" | \"right\""
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Fechar\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overlays-drawer": {
+      "id": "overlays-drawer",
+      "name": "Drawer",
+      "path": "./src/stories/overlays/drawer.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Checkbox } from '@/components/ui/checkbox';\nimport { DescriptionList } from '@/components/ui/description-list';\nimport { Drawer } from '@/components/ui/modal';",
+      "stories": {
+        "overlays-drawer--side": {
+          "id": "overlays-drawer--side",
+          "name": "Side",
+          "snippet": "const Side = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button variant=\"outline\" onClick={() => setOpen(true)}>{t(\"See contact\", \"Ver contato\")}</Button>\n      <Drawer open={open} onClose={close} closeLabel={t(\"Close\", \"Fechar\")} title=\"Ana Lima\" description={t(\"Arrived today\", \"Chegou hoje\")} footer={<Button onClick={close}>{t(\"Book a visit\", \"Marcar visita\")}</Button>}>\n        <DescriptionList className=\"sm:grid-cols-2!\" items={[{ label: t(\"Looking for\", \"Procura\"), value: t(\"Apartment\", \"Apartamento\") }, { label: t(\"Bedrooms\", \"Quartos\"), value: \"3\" }, { label: t(\"Note\", \"Observação\"), value: t(\"Prefers a high floor.\", \"Prefere andar alto.\"), wide: true }]} />\n      </Drawer>\n    </div>\n  );\n};",
+          "template": [
+            "const Side = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button variant=\"outline\" onClick={() => setOpen(true)}>{t(\"See contact\", \"Ver contato\")}</Button>\n      <Drawer open={open} onClose={close} closeLabel={t(\"Close\", \"Fechar\")} title=\"Ana Lima\" description={t(\"Arrived today\", \"Chegou hoje\")} footer={<Button onClick={close}>{t(\"Book a visit\", \"Marcar visita\")}</Button>}>\n        <DescriptionList className=\"sm:grid-cols-2!\" items={[{ label: t(\"Looking for\", \"Procura\"), value: t(\"Apartment\", \"Apartamento\") }, { label: t(\"Bedrooms\", \"Quartos\"), value: \"3\" }, { label: t(\"Note\", \"Observação\"), value: t(\"Prefers a high floor.\", \"Prefere andar alto.\"), wide: true }]} />\n      </Drawer>\n    </div>\n  );\n};"
+          ]
+        },
+        "overlays-drawer--bottom": {
+          "id": "overlays-drawer--bottom",
+          "name": "Bottom",
+          "snippet": "const Bottom = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button variant=\"outline\" onClick={() => setOpen(true)}>{t(\"Filters\", \"Filtros\")}</Button>\n      <Drawer side=\"bottom\" open={open} onClose={close} closeLabel={t(\"Close\", \"Fechar\")} title={t(\"Filters\", \"Filtros\")} footer={<Button onClick={close}>{t(\"Show homes\", \"Mostrar imóveis\")}</Button>}>\n        <div className=\"flex flex-col gap-4\"><Checkbox label={t(\"Balcony\", \"Varanda\")} /><Checkbox label={t(\"Pool\", \"Piscina\")} /><Checkbox label={t(\"Accepts pets\", \"Aceita animais\")} /></div>\n      </Drawer>\n    </div>\n  );\n};",
+          "template": [
+            "const Bottom = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button variant=\"outline\" onClick={() => setOpen(true)}>{t(\"Filters\", \"Filtros\")}</Button>\n      <Drawer side=\"bottom\" open={open} onClose={close} closeLabel={t(\"Close\", \"Fechar\")} title={t(\"Filters\", \"Filtros\")} footer={<Button onClick={close}>{t(\"Show homes\", \"Mostrar imóveis\")}</Button>}>\n        <div className=\"flex flex-col gap-4\"><Checkbox label={t(\"Balcony\", \"Varanda\")} /><Checkbox label={t(\"Pool\", \"Piscina\")} /><Checkbox label={t(\"Accepts pets\", \"Aceita animais\")} /></div>\n      </Drawer>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

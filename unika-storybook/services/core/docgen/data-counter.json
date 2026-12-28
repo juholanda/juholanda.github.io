@@ -1,0 +1,343 @@
+{
+  "components": {
+    "data-counter": {
+      "id": "data-counter",
+      "path": "./src/stories/data/counter.stories.tsx",
+      "name": "Counter",
+      "description": "Quantidade ao lado de um nome (menu, aba, coluna). Acima do limite mostra \"99+\", para não empurrar o texto.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Counter",
+        "exportName": "Counter",
+        "filePath": "src/components/ui/counter.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/counter.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "99"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/counter.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"alert\" | \"brand\" | \"neutral\"",
+              "value": [
+                {
+                  "value": "\"alert\""
+                },
+                {
+                  "value": "\"brand\""
+                },
+                {
+                  "value": "\"neutral\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/counter.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/counter.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/counter.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "StatusDot": {
+          "name": "StatusDot",
+          "path": "./src/components/ui/status-dot.tsx",
+          "description": "Bolinha de cor ao lado de um nome escrito. `live` pulsa em volta: só para algo que acontece agora.",
+          "import": "import { StatusDot } from '@/components/ui/status-dot';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "StatusDot",
+            "exportName": "StatusDot",
+            "filePath": "src/components/ui/status-dot.tsx",
+            "props": {
+              "tone": {
+                "name": "tone",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "\"bg-stone-strong\""
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/status-dot.tsx"
+                  }
+                ]
+              },
+              "size": {
+                "name": "size",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"sm\" | \"md\"",
+                  "value": [
+                    {
+                      "value": "\"sm\""
+                    },
+                    {
+                      "value": "\"md\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "\"md\""
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/status-dot.tsx"
+                  }
+                ]
+              },
+              "live": {
+                "name": "live",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/status-dot.tsx"
+                  }
+                ]
+              },
+              "className": {
+                "name": "className",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/status-dot.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "tone": {
+              "name": "tone",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                },
+                "defaultValue": {
+                  "summary": "\"bg-stone-strong\""
+                }
+              }
+            },
+            "size": {
+              "name": "size",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"sm\" | \"md\"",
+                "name": "enum",
+                "value": [
+                  "sm",
+                  "md"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"sm\" | \"md\""
+                },
+                "defaultValue": {
+                  "summary": "\"md\""
+                }
+              }
+            },
+            "live": {
+              "name": "live",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            },
+            "className": {
+              "name": "className",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "99"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"alert\" | \"brand\" | \"neutral\"",
+            "name": "enum",
+            "value": [
+              "alert",
+              "brand",
+              "neutral"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"alert\" | \"brand\" | \"neutral\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

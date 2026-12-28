@@ -1,0 +1,104 @@
+{
+  "components": {
+    "forms-select": {
+      "id": "forms-select",
+      "name": "Dropdown",
+      "path": "./src/stories/forms/select.stories.tsx",
+      "import": "import { Dropdown } from '@/components/ui/dropdown';",
+      "stories": {
+        "forms-select--playground": {
+          "id": "forms-select--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => {\n  const [value, setValue] = useState(\"\");\n  return <Dropdown\n    id=\"p\"\n    label=\"Property type\"\n    placeholder=\"All types\"\n    hint=\"\"\n    error=\"\"\n    size=\"md\"\n    disabled={false}\n    fieldClassName=\"max-w-sm\"\n    options={[{ value: \"a\", label: \"Apartment\" }, { value: \"h\", label: \"House\" }]}\n    value={value}\n    onValueChange={setValue}\n  />;\n};",
+          "template": [
+            "const Playground = () => {\n  const [value, setValue] = useState(\"\");\n  return <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "id",
+              "text": "\n    id=\"p\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Property type\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"All types\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fieldClassName",
+              "text": "\n    fieldClassName=\"max-w-sm\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[{ value: \"a\", label: \"Apartment\" }, { value: \"h\", label: \"House\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onValueChange",
+                "id",
+                "label",
+                "placeholder",
+                "hint",
+                "error",
+                "size",
+                "disabled",
+                "fieldClassName",
+                "options"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    value={value}\n    onValueChange={setValue}\n  />;\n};"
+          ]
+        },
+        "forms-select--examples": {
+          "id": "forms-select--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  const [type, setType] = useState(\"\");\n  const [stage, setStage] = useState(\"visita\");\n  return (\n    <div className=\"grid min-h-80 max-w-3xl items-start gap-6 md:grid-cols-2\">\n      <Dropdown\n        id=\"d-type\"\n        label={t(\"Property type\", \"Tipo de imóvel\")}\n        placeholder={t(\"All types\", \"Todos os tipos\")}\n        value={type}\n        onValueChange={setType}\n        options={[{ value: \"apartamento\", label: t(\"Apartment\", \"Apartamento\") }, { value: \"casa\", label: t(\"House\", \"Casa\") }, { value: \"cobertura\", label: t(\"Penthouse\", \"Cobertura\") }]}\n      />\n      <Dropdown\n        id=\"d-stage\"\n        label={t(\"Sales stage\", \"Etapa da venda\")}\n        value={stage}\n        onValueChange={setStage}\n        options={[\n          { value: \"novo\", label: t(\"New\", \"Novo\"), dot: \"bg-stage-novo\" },\n          { value: \"visita\", label: t(\"Visit booked\", \"Visita marcada\"), dot: \"bg-stage-visita\" },\n          { value: \"proposta\", label: t(\"Offer\", \"Proposta\"), dot: \"bg-stage-proposta\" },\n          { value: \"fechado\", label: t(\"Closed\", \"Fechou negócio\"), dot: \"bg-stage-fechado\" },\n        ]}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  const [type, setType] = useState(\"\");\n  const [stage, setStage] = useState(\"visita\");\n  return (\n    <div className=\"grid min-h-80 max-w-3xl items-start gap-6 md:grid-cols-2\">\n      <Dropdown\n        id=\"d-type\"\n        label={t(\"Property type\", \"Tipo de imóvel\")}\n        placeholder={t(\"All types\", \"Todos os tipos\")}\n        value={type}\n        onValueChange={setType}\n        options={[{ value: \"apartamento\", label: t(\"Apartment\", \"Apartamento\") }, { value: \"casa\", label: t(\"House\", \"Casa\") }, { value: \"cobertura\", label: t(\"Penthouse\", \"Cobertura\") }]}\n      />\n      <Dropdown\n        id=\"d-stage\"\n        label={t(\"Sales stage\", \"Etapa da venda\")}\n        value={stage}\n        onValueChange={setStage}\n        options={[\n          { value: \"novo\", label: t(\"New\", \"Novo\"), dot: \"bg-stage-novo\" },\n          { value: \"visita\", label: t(\"Visit booked\", \"Visita marcada\"), dot: \"bg-stage-visita\" },\n          { value: \"proposta\", label: t(\"Offer\", \"Proposta\"), dot: \"bg-stage-proposta\" },\n          { value: \"fechado\", label: t(\"Closed\", \"Fechou negócio\"), dot: \"bg-stage-fechado\" },\n        ]}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,153 @@
+{
+  "components": {
+    "navigation-bottom-bar": {
+      "id": "navigation-bottom-bar",
+      "path": "./src/stories/navigation/bottom-bar.stories.tsx",
+      "name": "BottomNav",
+      "description": "Barra de baixo no celular: quatro páginas do dia a dia e \"Mais\" com o resto.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BottomNav",
+        "exportName": "BottomNav",
+        "filePath": "src/components/ui/nav-list.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "NavEntry[]",
+              "element": {
+                "name": "NavEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/nav-list.tsx"
+              }
+            ]
+          },
+          "more": {
+            "name": "more",
+            "required": true,
+            "type": {
+              "name": "NavEntry[]",
+              "element": {
+                "name": "NavEntry"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/nav-list.tsx"
+              }
+            ]
+          },
+          "moreLabel": {
+            "name": "moreLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Mais\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/nav-list.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/nav-list.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "NavEntry[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NavEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "NavEntry[]"
+            }
+          }
+        },
+        "more": {
+          "name": "more",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "NavEntry[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "NavEntry"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "NavEntry[]"
+            }
+          }
+        },
+        "moreLabel": {
+          "name": "moreLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Mais\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "components": {
+    "data-timeline": {
+      "id": "data-timeline",
+      "path": "./src/stories/data/timeline.stories.tsx",
+      "name": "Timeline",
+      "description": "O que aconteceu, em ordem. A bolinha colorida ajuda a achar o tipo, mas o texto conta tudo.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Timeline",
+        "exportName": "Timeline",
+        "filePath": "src/components/ui/timeline.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "TimelineItem[]",
+              "element": {
+                "name": "TimelineItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/timeline.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/timeline.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "TimelineItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TimelineItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TimelineItem[]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

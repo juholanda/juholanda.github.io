@@ -1,0 +1,21 @@
+{
+  "components": {
+    "forms-combobox": {
+      "id": "forms-combobox",
+      "name": "Combobox",
+      "path": "./src/stories/forms/combobox.stories.tsx",
+      "import": "import { Combobox } from '@/components/ui/combobox';",
+      "stories": {
+        "forms-combobox--example": {
+          "id": "forms-combobox--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const [value, setValue] = useState(\"\");\n  return (\n    <div className=\"min-h-96 max-w-sm\">\n      <Combobox\n        id=\"cb\"\n        label={t(\"Neighborhood\", \"Bairro\")}\n        placeholder={t(\"Type to search\", \"Digite para buscar\")}\n        emptyText={t(\"Nothing found.\", \"Nada encontrado.\")}\n        openLabel={t(\"Open list\", \"Abrir lista\")}\n        options={places.map((p) => ({ value: p, label: p }))}\n        value={value}\n        onValueChange={setValue}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const [value, setValue] = useState(\"\");\n  return (\n    <div className=\"min-h-96 max-w-sm\">\n      <Combobox\n        id=\"cb\"\n        label={t(\"Neighborhood\", \"Bairro\")}\n        placeholder={t(\"Type to search\", \"Digite para buscar\")}\n        emptyText={t(\"Nothing found.\", \"Nada encontrado.\")}\n        openLabel={t(\"Open list\", \"Abrir lista\")}\n        options={places.map((p) => ({ value: p, label: p }))}\n        value={value}\n        onValueChange={setValue}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,61 @@
+{
+  "components": {
+    "foundations": {
+      "id": "foundations",
+      "name": "Foundations",
+      "path": "./src/stories/foundations.stories.tsx",
+      "import": "import { GridPage } from './foundations/grid';\nimport { IconsPage } from './foundations/icons';\nimport { MotionPage } from './foundations/motion';\nimport { Page, Section } from './kit';",
+      "stories": {
+        "foundations--colors": {
+          "id": "foundations--colors",
+          "name": "Colors",
+          "snippet": "const Colors = () => <ColorsPage />;",
+          "template": [
+            "const Colors = () => <ColorsPage />;"
+          ]
+        },
+        "foundations--typography": {
+          "id": "foundations--typography",
+          "name": "Typography",
+          "snippet": "const Typography = () => <TypographyPage />;",
+          "template": [
+            "const Typography = () => <TypographyPage />;"
+          ]
+        },
+        "foundations--icons": {
+          "id": "foundations--icons",
+          "name": "Icons",
+          "snippet": "const Icons = () => <IconsPage />;",
+          "template": [
+            "const Icons = () => <IconsPage />;"
+          ]
+        },
+        "foundations--space-and-shape": {
+          "id": "foundations--space-and-shape",
+          "name": "Space and shape",
+          "snippet": "const SpaceAndShape = () => <ShapePage />;",
+          "template": [
+            "const SpaceAndShape = () => <ShapePage />;"
+          ]
+        },
+        "foundations--grid": {
+          "id": "foundations--grid",
+          "name": "Grid and screens",
+          "snippet": "const Grid = () => <GridPage />;",
+          "template": [
+            "const Grid = () => <GridPage />;"
+          ]
+        },
+        "foundations--motion": {
+          "id": "foundations--motion",
+          "name": "Motion",
+          "snippet": "const Motion = () => <MotionPage />;",
+          "template": [
+            "const Motion = () => <MotionPage />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

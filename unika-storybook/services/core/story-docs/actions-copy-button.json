@@ -1,0 +1,21 @@
+{
+  "components": {
+    "actions-copy-button": {
+      "id": "actions-copy-button",
+      "name": "CopyButton",
+      "path": "./src/stories/actions/copy-button.stories.tsx",
+      "import": "import { CopyButton } from '@/components/ui/copy-button';",
+      "stories": {
+        "actions-copy-button--example": {
+          "id": "actions-copy-button--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  return <CopyButton value=\"https://example.com/list\" label={t(\"Copy link\", \"Copiar link\")} copiedLabel={t(\"Link copied\", \"Link copiado\")} errorLabel={t(\"Could not copy\", \"Não deu para copiar\")} />;\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  return <CopyButton value=\"https://example.com/list\" label={t(\"Copy link\", \"Copiar link\")} copiedLabel={t(\"Link copied\", \"Link copiado\")} errorLabel={t(\"Could not copy\", \"Não deu para copiar\")} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

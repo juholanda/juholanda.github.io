@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "name": "Modal",
+      "path": "./src/stories/overlays/dialog.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { ConfirmDialog } from '@/components/ui/confirm-dialog';\nimport { Input } from '@/components/ui/input';\nimport { Modal } from '@/components/ui/modal';",
+      "stories": {
+        "overlays-dialog--form": {
+          "id": "overlays-dialog--form",
+          "name": "Form",
+          "snippet": "const Form = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button onClick={() => setOpen(true)}>{t(\"Register offer\", \"Registrar proposta\")}</Button>\n      <Modal\n        open={open}\n        onClose={close}\n        closeLabel={t(\"Close\", \"Fechar\")}\n        title={t(\"Register offer\", \"Registrar proposta\")}\n        description={t(\"The contact moves to the Offer stage.\", \"O contato passa para a etapa Proposta.\")}\n        footer={<><Button variant=\"outline\" onClick={close}>{t(\"Cancel\", \"Cancelar\")}</Button><Button onClick={close}>{t(\"Save offer\", \"Salvar proposta\")}</Button></>}\n      >\n        <div className=\"grid gap-5 sm:grid-cols-2\">\n          <Input id=\"m-value\" label={t(\"Offer amount\", \"Valor da proposta\")} defaultValue=\"R$ 240.000\" />\n          <Input id=\"m-down\" label={t(\"Down payment\", \"Entrada\")} defaultValue=\"R$ 48.000\" />\n        </div>\n      </Modal>\n    </div>\n  );\n};",
+          "template": [
+            "const Form = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button onClick={() => setOpen(true)}>{t(\"Register offer\", \"Registrar proposta\")}</Button>\n      <Modal\n        open={open}\n        onClose={close}\n        closeLabel={t(\"Close\", \"Fechar\")}\n        title={t(\"Register offer\", \"Registrar proposta\")}\n        description={t(\"The contact moves to the Offer stage.\", \"O contato passa para a etapa Proposta.\")}\n        footer={<><Button variant=\"outline\" onClick={close}>{t(\"Cancel\", \"Cancelar\")}</Button><Button onClick={close}>{t(\"Save offer\", \"Salvar proposta\")}</Button></>}\n      >\n        <div className=\"grid gap-5 sm:grid-cols-2\">\n          <Input id=\"m-value\" label={t(\"Offer amount\", \"Valor da proposta\")} defaultValue=\"R$ 240.000\" />\n          <Input id=\"m-down\" label={t(\"Down payment\", \"Entrada\")} defaultValue=\"R$ 48.000\" />\n        </div>\n      </Modal>\n    </div>\n  );\n};"
+          ]
+        },
+        "overlays-dialog--confirmation": {
+          "id": "overlays-dialog--confirmation",
+          "name": "Confirmation",
+          "snippet": "const Confirmation = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button variant=\"danger\" onClick={() => setOpen(true)}>{t(\"Delete listing\", \"Excluir imóvel\")}</Button>\n      <ConfirmDialog\n        open={open}\n        onClose={close}\n        onConfirm={close}\n        title={t(\"Delete this listing?\", \"Excluir este imóvel?\")}\n        description={t(\"It leaves the site right away. This cannot be undone.\", \"Ele sai do site na hora. Não dá para desfazer.\")}\n        confirmLabel={t(\"Delete listing\", \"Excluir imóvel\")}\n        cancelLabel={t(\"Keep it\", \"Manter\")}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Confirmation = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const close = () => setOpen(false);\n  return (\n    <div>\n      <Button variant=\"danger\" onClick={() => setOpen(true)}>{t(\"Delete listing\", \"Excluir imóvel\")}</Button>\n      <ConfirmDialog\n        open={open}\n        onClose={close}\n        onConfirm={close}\n        title={t(\"Delete this listing?\", \"Excluir este imóvel?\")}\n        description={t(\"It leaves the site right away. This cannot be undone.\", \"Ele sai do site na hora. Não dá para desfazer.\")}\n        confirmLabel={t(\"Delete listing\", \"Excluir imóvel\")}\n        cancelLabel={t(\"Keep it\", \"Manter\")}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

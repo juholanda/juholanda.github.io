@@ -1,0 +1,100 @@
+{
+  "components": {
+    "layout-card": {
+      "id": "layout-card",
+      "name": "Card",
+      "path": "./src/stories/layout/card.stories.tsx",
+      "import": "import { ArrowRight, Pencil } from 'lucide-react';\nimport { Button } from '@/components/ui/button';\nimport { Card } from '@/components/ui/card';\nimport { DescriptionList } from '@/components/ui/description-list';\nimport { Pill } from '@/components/ui/pill';\nimport { Switch } from '@/components/ui/switch';",
+      "stories": {
+        "layout-card--playground": {
+          "id": "layout-card--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Card\n    title=\"Notes\"\n    description=\"Only the team can see this.\"\n    className=\"max-w-xl\"\n  >\n    Prefers a high floor.\n  </Card>\n);",
+          "template": [
+            "const Playground = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Notes\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Only the team can see this.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"max-w-xl\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Prefers a high floor.",
+              "space": "\n    "
+            },
+            "\n  </Card>\n);"
+          ]
+        },
+        "layout-card--simple": {
+          "id": "layout-card--simple",
+          "name": "Simple",
+          "snippet": "const Simple = function Render() {\n  const t = useT();\n  return (\n    <Card className=\"max-w-xl\" title={t(\"Notes\", \"Anotações\")} description={t(\"Only the team can see this.\", \"Só a equipe vê.\")}>\n      <p className=\"text-sm text-ink-soft\">{t(\"Prefers a high floor. Asked for photos of the balcony.\", \"Prefere andar alto. Pediu fotos da varanda.\")}</p>\n    </Card>\n  );\n};",
+          "template": [
+            "const Simple = function Render() {\n  const t = useT();\n  return (\n    <Card className=\"max-w-xl\" title={t(\"Notes\", \"Anotações\")} description={t(\"Only the team can see this.\", \"Só a equipe vê.\")}>\n      <p className=\"text-sm text-ink-soft\">{t(\"Prefers a high floor. Asked for photos of the balcony.\", \"Prefere andar alto. Pediu fotos da varanda.\")}</p>\n    </Card>\n  );\n};"
+          ]
+        },
+        "layout-card--section": {
+          "id": "layout-card--section",
+          "name": "Section with icon and action",
+          "snippet": "const Section = function Render() {\n  const t = useT();\n  return (\n    <Card className=\"max-w-2xl\" icon={Landmark} title={t(\"Financing\", \"Financiamento\")} action={<Button size=\"sm\" variant=\"outline\" leadingIcon={<Pencil size={16} aria-hidden=\"true\" />}>{t(\"Edit\", \"Editar\")}</Button>}>\n      <DescriptionList items={[{ label: t(\"Home price\", \"Valor do imóvel\"), value: \"R$ 480.000\" }, { label: t(\"Down payment\", \"Entrada\"), value: \"R$ 96.000\" }, { label: t(\"Term\", \"Prazo\"), value: t(\"30 years\", \"30 anos\") }]} />\n    </Card>\n  );\n};",
+          "template": [
+            "const Section = function Render() {\n  const t = useT();\n  return (\n    <Card className=\"max-w-2xl\" icon={Landmark} title={t(\"Financing\", \"Financiamento\")} action={<Button size=\"sm\" variant=\"outline\" leadingIcon={<Pencil size={16} aria-hidden=\"true\" />}>{t(\"Edit\", \"Editar\")}</Button>}>\n      <DescriptionList items={[{ label: t(\"Home price\", \"Valor do imóvel\"), value: \"R$ 480.000\" }, { label: t(\"Down payment\", \"Entrada\"), value: \"R$ 96.000\" }, { label: t(\"Term\", \"Prazo\"), value: t(\"30 years\", \"30 anos\") }]} />\n    </Card>\n  );\n};"
+          ]
+        },
+        "layout-card--with-footer": {
+          "id": "layout-card--with-footer",
+          "name": "Settings with footer",
+          "snippet": "const WithFooter = function Render() {\n  const t = useT();\n  return (\n    <Card className=\"max-w-xl\" title={t(\"Alerts\", \"Avisos\")} description={t(\"Choose what you want to receive.\", \"Escolha o que quer receber.\")} footer={<><Button size=\"sm\" variant=\"outline\">{t(\"Cancel\", \"Cancelar\")}</Button><Button size=\"sm\">{t(\"Save\", \"Salvar\")}</Button></>}>\n      <div className=\"flex flex-col gap-4\">\n        <Switch defaultChecked label={t(\"New contact\", \"Contato novo\")} />\n        <Switch label={t(\"Late call\", \"Ligação atrasada\")} />\n      </div>\n    </Card>\n  );\n};",
+          "template": [
+            "const WithFooter = function Render() {\n  const t = useT();\n  return (\n    <Card className=\"max-w-xl\" title={t(\"Alerts\", \"Avisos\")} description={t(\"Choose what you want to receive.\", \"Escolha o que quer receber.\")} footer={<><Button size=\"sm\" variant=\"outline\">{t(\"Cancel\", \"Cancelar\")}</Button><Button size=\"sm\">{t(\"Save\", \"Salvar\")}</Button></>}>\n      <div className=\"flex flex-col gap-4\">\n        <Switch defaultChecked label={t(\"New contact\", \"Contato novo\")} />\n        <Switch label={t(\"Late call\", \"Ligação atrasada\")} />\n      </div>\n    </Card>\n  );\n};"
+          ]
+        },
+        "layout-card--divided": {
+          "id": "layout-card--divided",
+          "name": "Divided list",
+          "snippet": "const Divided = function Render() {\n  const t = useT();\n  const rows: [string, string, \"success\" | \"warning\"][] = [[t(\"ID document\", \"Documento de identidade\"), t(\"Saved\", \"Guardado\"), \"success\"], [t(\"Proof of income\", \"Comprovante de renda\"), t(\"Missing\", \"Falta enviar\"), \"warning\"]];\n  return (\n    <Card className=\"max-w-xl\" title={t(\"Documents\", \"Documentos\")}>\n      <ul className=\"-mb-3 divide-y divide-sand\">\n        {rows.map(([name, state, tone]) => <li key={name} className=\"flex items-center justify-between gap-4 py-3 text-sm\"><span className=\"font-medium\">{name}</span><Pill tone={tone}>{state}</Pill></li>)}\n      </ul>\n    </Card>\n  );\n};",
+          "template": [
+            "const Divided = function Render() {\n  const t = useT();\n  const rows: [string, string, \"success\" | \"warning\"][] = [[t(\"ID document\", \"Documento de identidade\"), t(\"Saved\", \"Guardado\"), \"success\"], [t(\"Proof of income\", \"Comprovante de renda\"), t(\"Missing\", \"Falta enviar\"), \"warning\"]];\n  return (\n    <Card className=\"max-w-xl\" title={t(\"Documents\", \"Documentos\")}>\n      <ul className=\"-mb-3 divide-y divide-sand\">\n        {rows.map(([name, state, tone]) => <li key={name} className=\"flex items-center justify-between gap-4 py-3 text-sm\"><span className=\"font-medium\">{name}</span><Pill tone={tone}>{state}</Pill></li>)}\n      </ul>\n    </Card>\n  );\n};"
+          ]
+        },
+        "layout-card--clickable": {
+          "id": "layout-card--clickable",
+          "name": "Clickable and quiet",
+          "snippet": "const Clickable = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-3xl gap-4 sm:grid-cols-2\">\n      <a href=\"#homes\" className={`${cardClasses} group flex items-center justify-between gap-4 transition-shadow hover:shadow-sm`}>\n        <span>\n          <span className=\"block font-semibold\">{t(\"Homes near the beach\", \"Imóveis perto da praia\")}</span>\n          <span className=\"block text-sm text-muted\">{t(\"See the list\", \"Ver a lista\")}</span>\n        </span>\n        <ArrowRight size={18} aria-hidden=\"true\" className=\"shrink-0 text-gold-deep transition-transform group-hover:translate-x-0.5\" />\n      </a>\n      <div className=\"rounded-sm bg-sand p-5 text-sm text-ink-soft\">{t(\"A quiet block, without a border, for a secondary note.\", \"Um bloco discreto, sem borda, para uma observação.\")}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const Clickable = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-3xl gap-4 sm:grid-cols-2\">\n      <a href=\"#homes\" className={`${cardClasses} group flex items-center justify-between gap-4 transition-shadow hover:shadow-sm`}>\n        <span>\n          <span className=\"block font-semibold\">{t(\"Homes near the beach\", \"Imóveis perto da praia\")}</span>\n          <span className=\"block text-sm text-muted\">{t(\"See the list\", \"Ver a lista\")}</span>\n        </span>\n        <ArrowRight size={18} aria-hidden=\"true\" className=\"shrink-0 text-gold-deep transition-transform group-hover:translate-x-0.5\" />\n      </a>\n      <div className=\"rounded-sm bg-sand p-5 text-sm text-ink-soft\">{t(\"A quiet block, without a border, for a secondary note.\", \"Um bloco discreto, sem borda, para uma observação.\")}</div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

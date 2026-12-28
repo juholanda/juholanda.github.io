@@ -1,0 +1,75 @@
+{
+  "components": {
+    "feedback-empty-state": {
+      "id": "feedback-empty-state",
+      "name": "EmptyState",
+      "path": "./src/stories/feedback/empty-state.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { CalendarCheck, Send } from 'lucide-react';\nimport { EmptyState } from '@/components/ui/empty-state';",
+      "stories": {
+        "feedback-empty-state--playground": {
+          "id": "feedback-empty-state--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <EmptyState\n    title=\"No homes found\"\n    description=\"Try another neighborhood or remove some filters.\"\n    size=\"md\"\n    frameless={false}\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No homes found\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Try another neighborhood or remove some filters.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "frameless",
+              "text": "\n    frameless={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "description",
+                "size",
+                "frameless"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-empty-state--example": {
+          "id": "feedback-empty-state--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  return <EmptyState title={t(\"No homes found\", \"Nenhum imóvel encontrado\")} description={t(\"Try another neighborhood or remove some filters.\", \"Tente outro bairro ou remova alguns filtros.\")} action={<Button variant=\"outline\" size=\"sm\">{t(\"Clear filters\", \"Limpar filtros\")}</Button>} />;\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  return <EmptyState title={t(\"No homes found\", \"Nenhum imóvel encontrado\")} description={t(\"Try another neighborhood or remove some filters.\", \"Tente outro bairro ou remova alguns filtros.\")} action={<Button variant=\"outline\" size=\"sm\">{t(\"Clear filters\", \"Limpar filtros\")}</Button>} />;\n};"
+          ]
+        },
+        "feedback-empty-state--small": {
+          "id": "feedback-empty-state--small",
+          "name": "Small, inside the panel",
+          "snippet": "const Small = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-3xl gap-4 sm:grid-cols-2\">\n      <EmptyState size=\"sm\" icon={<CalendarCheck />} title={t(\"Nothing booked for this day\", \"Nada marcado neste dia\")} description={t(\"Open a contact to book a visit.\", \"Abra um contato para marcar uma visita.\")} />\n      <EmptyState size=\"sm\" icon={<Send />} title={t(\"No list sent yet\", \"Nenhuma lista enviada ainda\")} action={<Button size=\"xs\" variant=\"outline\">{t(\"Create the first\", \"Criar a primeira\")}</Button>} />\n    </div>\n  );\n};",
+          "template": [
+            "const Small = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-3xl gap-4 sm:grid-cols-2\">\n      <EmptyState size=\"sm\" icon={<CalendarCheck />} title={t(\"Nothing booked for this day\", \"Nada marcado neste dia\")} description={t(\"Open a contact to book a visit.\", \"Abra um contato para marcar uma visita.\")} />\n      <EmptyState size=\"sm\" icon={<Send />} title={t(\"No list sent yet\", \"Nenhuma lista enviada ainda\")} action={<Button size=\"xs\" variant=\"outline\">{t(\"Create the first\", \"Criar a primeira\")}</Button>} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

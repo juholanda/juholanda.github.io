@@ -1,0 +1,131 @@
+{
+  "components": {
+    "data-pill": {
+      "id": "data-pill",
+      "path": "./src/stories/data/pill.stories.tsx",
+      "name": "Pill",
+      "description": "Etiqueta curta de situação. A cor reforça, o texto é que informa.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Pill",
+        "exportName": "Pill",
+        "filePath": "src/components/ui/pill.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"danger\" | \"warning\" | \"info\" | \"success\" | \"neutral\"",
+              "value": [
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"neutral\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/pill.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/pill.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/pill.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"danger\" | \"warning\" | \"info\" | \"success\" | \"neutral\"",
+            "name": "enum",
+            "value": [
+              "danger",
+              "warning",
+              "info",
+              "success",
+              "neutral"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"danger\" | \"warning\" | \"info\" | \"success\" | \"neutral\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

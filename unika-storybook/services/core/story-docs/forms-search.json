@@ -1,0 +1,21 @@
+{
+  "components": {
+    "forms-search": {
+      "id": "forms-search",
+      "name": "SearchInput",
+      "path": "./src/stories/forms/search.stories.tsx",
+      "import": "import { List, ListItem } from '@/components/ui/list';\nimport { SearchInput } from '@/components/ui/search-input';",
+      "stories": {
+        "forms-search--example": {
+          "id": "forms-search--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const [q, setQ] = useState(\"\");\n  const people = [\"Ana Lima\", \"Bruno Sá\", \"Célia Prado\"].filter((p) => normalizeText(p).includes(normalizeText(q)));\n  return (\n    <div className=\"flex max-w-md flex-col gap-4\">\n      <SearchInput id=\"s\" label={t(\"Search contact\", \"Buscar contato\")} placeholder={t(\"Search by name\", \"Buscar por nome\")} value={q} onChange={setQ} />\n      {people.length > 0 ? <List label={t(\"Contacts\", \"Contatos\")}>{people.map((p) => <ListItem key={p} title={p} />)}</List> : <p className=\"text-sm text-muted\">{t(\"Nobody with that name.\", \"Ninguém com esse nome.\")}</p>}\n    </div>\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const [q, setQ] = useState(\"\");\n  const people = [\"Ana Lima\", \"Bruno Sá\", \"Célia Prado\"].filter((p) => normalizeText(p).includes(normalizeText(q)));\n  return (\n    <div className=\"flex max-w-md flex-col gap-4\">\n      <SearchInput id=\"s\" label={t(\"Search contact\", \"Buscar contato\")} placeholder={t(\"Search by name\", \"Buscar por nome\")} value={q} onChange={setQ} />\n      {people.length > 0 ? <List label={t(\"Contacts\", \"Contatos\")}>{people.map((p) => <ListItem key={p} title={p} />)}</List> : <p className=\"text-sm text-muted\">{t(\"Nobody with that name.\", \"Ninguém com esse nome.\")}</p>}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,53 @@
+{
+  "components": {
+    "data-avatar": {
+      "id": "data-avatar",
+      "name": "Avatar",
+      "path": "./src/stories/data/avatar.stories.tsx",
+      "import": "import { Avatar } from '@/components/ui/avatar';",
+      "stories": {
+        "data-avatar--playground": {
+          "id": "data-avatar--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Avatar name=\"Ana Lima\" size={56} />;",
+          "template": [
+            "const Playground = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"Ana Lima\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={56}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-avatar--sizes": {
+          "id": "data-avatar--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex flex-col gap-6\">\n      <div className=\"flex items-center gap-4\">{[22, 36, 40, 56, 72].map((n) => <Avatar key={n} name=\"Ana Lima\" size={n} />)}</div>\n      <div className=\"flex items-center gap-2.5\">\n        <Avatar name=\"Bruno Sá\" size={40} />\n        <span>\n          <span className=\"block text-sm font-semibold\">Bruno Sá</span>\n          <span className=\"block text-xs text-muted\">{t(\"Broker\", \"Corretor\")}</span>\n        </span>\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const Sizes = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex flex-col gap-6\">\n      <div className=\"flex items-center gap-4\">{[22, 36, 40, 56, 72].map((n) => <Avatar key={n} name=\"Ana Lima\" size={n} />)}</div>\n      <div className=\"flex items-center gap-2.5\">\n        <Avatar name=\"Bruno Sá\" size={40} />\n        <span>\n          <span className=\"block text-sm font-semibold\">Bruno Sá</span>\n          <span className=\"block text-xs text-muted\">{t(\"Broker\", \"Corretor\")}</span>\n        </span>\n      </div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

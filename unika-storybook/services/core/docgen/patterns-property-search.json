@@ -1,0 +1,14 @@
+{
+  "components": {
+    "patterns-property-search": {
+      "id": "patterns-property-search",
+      "path": "./src/stories/patterns/property-search.stories.tsx",
+      "name": "Propertysearch",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/patterns/property-search.stories.tsx: (6:0)\n> 6 | const meta: Meta = {\n    | ^\n\n./src/stories/patterns/property-search.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/nextjs-vite\";\nimport { PropertyCard, PropertyCardSkeleton } from \"@/features/properties/property-card\";\nimport { SearchBar } from \"@/features/properties/search-bar\";\nimport { sampleProperties } from \"../sample-data\";\n\nconst meta: Meta = {\n  title: \"Patterns/Property search\",\n  parameters: { controls: { disable: true } },\n};\nexport default meta;\n\nexport const Search: StoryObj = {\n  render: () => (\n    <div className=\"min-h-[28rem] rounded-sm bg-onyx p-6 md:p-10\">\n      <SearchBar onSearch={() => {}} />\n    </div>\n  ),\n};\n\nexport const Cards: StoryObj = {\n  render: () => (\n    <div className=\"grid grid-cols-2 gap-4 lg:grid-cols-4\">\n      {sampleProperties.map((p) => <PropertyCard key={p.id} property={p} />)}\n    </div>\n  ),\n};\n\nexport const CardsLoading: StoryObj = {\n  name: \"Cards loading\",\n  render: () => (\n    <div className=\"grid grid-cols-2 gap-4 lg:grid-cols-4\">\n      {[1, 2, 3, 4].map((n) => <PropertyCardSkeleton key={n} />)}\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

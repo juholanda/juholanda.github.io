@@ -1,0 +1,109 @@
+{
+  "components": {
+    "checks-keyboard": {
+      "id": "checks-keyboard",
+      "name": "Keyboard",
+      "path": "./src/stories/checks/keyboard.stories.tsx",
+      "import": "import { Accordion } from '@/components/ui/accordion';\nimport { ActionMenu } from '@/components/ui/action-menu';\nimport { Button } from '@/components/ui/button';\nimport { Checkbox } from '@/components/ui/checkbox';\nimport { Combobox } from '@/components/ui/combobox';\nimport { CommandPalette } from '@/components/ui/command-palette';\nimport { Drawer, Modal } from '@/components/ui/modal';\nimport { Dropdown } from '@/components/ui/dropdown';\nimport { Input } from '@/components/ui/input';\nimport { Popover } from '@/components/ui/popover';\nimport { RadioGroup } from '@/components/ui/radio-group';\nimport { Switch } from '@/components/ui/switch';\nimport { Tabs } from '@/components/ui/tabs';\nimport { Tooltip } from '@/components/ui/tooltip';",
+      "stories": {
+        "checks-keyboard--dialog": {
+          "id": "checks-keyboard--dialog",
+          "name": "Dialog",
+          "snippet": "const Dialog = function Render() {\n  const [open, setOpen] = useState(false);\n  return (\n    <>\n      <Button onClick={() => setOpen(true)}>Edit name</Button>\n      <Modal open={open} onClose={() => setOpen(false)} closeLabel=\"Close\" title=\"Edit name\" footer={<Button onClick={() => setOpen(false)}>Save</Button>}>\n        <Input id=\"k-name\" label=\"Name\" />\n      </Modal>\n    </>\n  );\n};",
+          "template": [
+            "const Dialog = function Render() {\n  const [open, setOpen] = useState(false);\n  return (\n    <>\n      <Button onClick={() => setOpen(true)}>Edit name</Button>\n      <Modal open={open} onClose={() => setOpen(false)} closeLabel=\"Close\" title=\"Edit name\" footer={<Button onClick={() => setOpen(false)}>Save</Button>}>\n        <Input id=\"k-name\" label=\"Name\" />\n      </Modal>\n    </>\n  );\n};"
+          ]
+        },
+        "checks-keyboard--drawer-focus": {
+          "id": "checks-keyboard--drawer-focus",
+          "name": "Drawer",
+          "snippet": "const DrawerFocus = function Render() {\n  const [open, setOpen] = useState(false);\n  return (\n    <>\n      <Button onClick={() => setOpen(true)}>Open filters</Button>\n      <Drawer open={open} onClose={() => setOpen(false)} closeLabel=\"Close\" title=\"Filters\">\n        <Checkbox label=\"Balcony\" />\n      </Drawer>\n    </>\n  );\n};",
+          "template": [
+            "const DrawerFocus = function Render() {\n  const [open, setOpen] = useState(false);\n  return (\n    <>\n      <Button onClick={() => setOpen(true)}>Open filters</Button>\n      <Drawer open={open} onClose={() => setOpen(false)} closeLabel=\"Close\" title=\"Filters\">\n        <Checkbox label=\"Balcony\" />\n      </Drawer>\n    </>\n  );\n};"
+          ]
+        },
+        "checks-keyboard--menu": {
+          "id": "checks-keyboard--menu",
+          "name": "Menu",
+          "snippet": "const Menu = function Render() {\n  const [last, setLast] = useState(\"nothing\");\n  return (\n    <div className=\"flex min-h-48 flex-col items-start gap-3\">\n      <ActionMenu label=\"Actions\" items={[\"Edit\", \"Duplicate\", \"Hide\"].map((label) => ({ label, onSelect: () => setLast(label) }))} />\n      <p>Chosen: {last}</p>\n    </div>\n  );\n};",
+          "template": [
+            "const Menu = function Render() {\n  const [last, setLast] = useState(\"nothing\");\n  return (\n    <div className=\"flex min-h-48 flex-col items-start gap-3\">\n      <ActionMenu label=\"Actions\" items={[\"Edit\", \"Duplicate\", \"Hide\"].map((label) => ({ label, onSelect: () => setLast(label) }))} />\n      <p>Chosen: {last}</p>\n    </div>\n  );\n};"
+          ]
+        },
+        "checks-keyboard--popover-focus": {
+          "id": "checks-keyboard--popover-focus",
+          "name": "Popover",
+          "snippet": "const PopoverFocus = () => (\n  <div className=\"min-h-48\">\n    <Popover label=\"Price\"><Input id=\"k-price\" label=\"Up to\" /></Popover>\n  </div>\n);",
+          "template": [
+            "const PopoverFocus = () => (\n  <div className=\"min-h-48\">\n    <Popover label=\"Price\"><Input id=\"k-price\" label=\"Up to\" /></Popover>\n  </div>\n);"
+          ]
+        },
+        "checks-keyboard--tooltip-focus": {
+          "id": "checks-keyboard--tooltip-focus",
+          "name": "Tooltip",
+          "snippet": "const TooltipFocus = () => (\n  <div className=\"p-16\">\n    <Tooltip content=\"Copies the listing link\"><Button variant=\"outline\">Copy</Button></Tooltip>\n  </div>\n);",
+          "template": [
+            "const TooltipFocus = () => (\n  <div className=\"p-16\">\n    <Tooltip content=\"Copies the listing link\"><Button variant=\"outline\">Copy</Button></Tooltip>\n  </div>\n);"
+          ]
+        },
+        "checks-keyboard--tabs-arrows": {
+          "id": "checks-keyboard--tabs-arrows",
+          "name": "Tabs",
+          "snippet": "const TabsArrows = function Render() {\n  const [tab, setTab] = useState(\"data\");\n  return (\n    <div className=\"flex flex-col gap-4\">\n      <Tabs label=\"Contact\" value={tab} onChange={setTab} tabs={[{ value: \"data\", label: \"Data\" }, { value: \"visits\", label: \"Visits\" }, { value: \"history\", label: \"History\" }]} />\n      <div id=\"painel-da-aba\" role=\"tabpanel\" aria-labelledby={`aba-${tab}`} tabIndex={0}>Now: {tab}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const TabsArrows = function Render() {\n  const [tab, setTab] = useState(\"data\");\n  return (\n    <div className=\"flex flex-col gap-4\">\n      <Tabs label=\"Contact\" value={tab} onChange={setTab} tabs={[{ value: \"data\", label: \"Data\" }, { value: \"visits\", label: \"Visits\" }, { value: \"history\", label: \"History\" }]} />\n      <div id=\"painel-da-aba\" role=\"tabpanel\" aria-labelledby={`aba-${tab}`} tabIndex={0}>Now: {tab}</div>\n    </div>\n  );\n};"
+          ]
+        },
+        "checks-keyboard--radio-arrows": {
+          "id": "checks-keyboard--radio-arrows",
+          "name": "Radio",
+          "snippet": "const RadioArrows = function Render() {\n  const [value, setValue] = useState<string | null>(\"sale\");\n  return <RadioGroup label=\"Purpose\" value={value} onChange={setValue} options={[{ value: \"sale\", label: \"Sale\" }, { value: \"rent\", label: \"Rent\" }]} />;\n};",
+          "template": [
+            "const RadioArrows = function Render() {\n  const [value, setValue] = useState<string | null>(\"sale\");\n  return <RadioGroup label=\"Purpose\" value={value} onChange={setValue} options={[{ value: \"sale\", label: \"Sale\" }, { value: \"rent\", label: \"Rent\" }]} />;\n};"
+          ]
+        },
+        "checks-keyboard--checkbox-and-switch": {
+          "id": "checks-keyboard--checkbox-and-switch",
+          "name": "Checkbox and switch",
+          "snippet": "const CheckboxAndSwitch = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Checkbox label=\"Balcony\" />\n    <Switch label=\"New contact alerts\" />\n  </div>\n);",
+          "template": [
+            "const CheckboxAndSwitch = () => (\n  <div className=\"flex flex-col gap-4\">\n    <Checkbox label=\"Balcony\" />\n    <Switch label=\"New contact alerts\" />\n  </div>\n);"
+          ]
+        },
+        "checks-keyboard--select-arrows": {
+          "id": "checks-keyboard--select-arrows",
+          "name": "Select",
+          "snippet": "const SelectArrows = function Render() {\n  const [value, setValue] = useState(\"\");\n  return <div className=\"min-h-64 max-w-xs\"><Dropdown id=\"k-area\" label=\"Neighborhood\" placeholder=\"Any\" value={value} onValueChange={setValue} options={areas} /></div>;\n};",
+          "template": [
+            "const SelectArrows = function Render() {\n  const [value, setValue] = useState(\"\");\n  return <div className=\"min-h-64 max-w-xs\"><Dropdown id=\"k-area\" label=\"Neighborhood\" placeholder=\"Any\" value={value} onValueChange={setValue} options={areas} /></div>;\n};"
+          ]
+        },
+        "checks-keyboard--combobox-search": {
+          "id": "checks-keyboard--combobox-search",
+          "name": "Combobox",
+          "snippet": "const ComboboxSearch = function Render() {\n  const [value, setValue] = useState(\"\");\n  return <div className=\"min-h-64 max-w-xs\"><Combobox id=\"k-combo\" label=\"Neighborhood\" value={value} onValueChange={setValue} options={areas} emptyText=\"Nothing found.\" openLabel=\"Show options\" /></div>;\n};",
+          "template": [
+            "const ComboboxSearch = function Render() {\n  const [value, setValue] = useState(\"\");\n  return <div className=\"min-h-64 max-w-xs\"><Combobox id=\"k-combo\" label=\"Neighborhood\" value={value} onValueChange={setValue} options={areas} emptyText=\"Nothing found.\" openLabel=\"Show options\" /></div>;\n};"
+          ]
+        },
+        "checks-keyboard--accordion-toggle": {
+          "id": "checks-keyboard--accordion-toggle",
+          "name": "Accordion",
+          "snippet": "const AccordionToggle = () => <Accordion name=\"k\" items={[{ title: \"First question\", content: \"First answer.\" }, { title: \"Second question\", content: \"Second answer.\" }]} />;",
+          "template": [
+            "const AccordionToggle = () => <Accordion name=\"k\" items={[{ title: \"First question\", content: \"First answer.\" }, { title: \"Second question\", content: \"Second answer.\" }]} />;"
+          ]
+        },
+        "checks-keyboard--command-palette-search": {
+          "id": "checks-keyboard--command-palette-search",
+          "name": "Command palette",
+          "snippet": "const CommandPaletteSearch = function Render() {\n  const [open, setOpen] = useState(false);\n  const [last, setLast] = useState(\"nothing\");\n  return (\n    <>\n      <Button onClick={() => setOpen(true)}>Quick search</Button>\n      <p>Chosen: {last}</p>\n      <CommandPalette open={open} onClose={() => setOpen(false)} label=\"Quick search\" placeholder=\"Go to\" emptyText=\"Nothing found.\" groups={[{ title: \"Pages\", items: [\"Contacts\", \"Calendar\", \"Homes\"].map((label) => ({ id: label, label, onSelect: () => setLast(label) })) }]} />\n    </>\n  );\n};",
+          "template": [
+            "const CommandPaletteSearch = function Render() {\n  const [open, setOpen] = useState(false);\n  const [last, setLast] = useState(\"nothing\");\n  return (\n    <>\n      <Button onClick={() => setOpen(true)}>Quick search</Button>\n      <p>Chosen: {last}</p>\n      <CommandPalette open={open} onClose={() => setOpen(false)} label=\"Quick search\" placeholder=\"Go to\" emptyText=\"Nothing found.\" groups={[{ title: \"Pages\", items: [\"Contacts\", \"Calendar\", \"Homes\"].map((label) => ({ id: label, label, onSelect: () => setLast(label) })) }]} />\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

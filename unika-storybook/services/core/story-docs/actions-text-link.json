@@ -1,0 +1,21 @@
+{
+  "components": {
+    "actions-text-link": {
+      "id": "actions-text-link",
+      "name": "Textlink",
+      "path": "./src/stories/actions/text-link.stories.tsx",
+      "import": "import { TextLink } from '@/components/ui/text-link';",
+      "stories": {
+        "actions-text-link--in-text": {
+          "id": "actions-text-link--in-text",
+          "name": "In text",
+          "snippet": "const InText = function Render() {\n  const t = useT();\n  return (\n    <p className=\"max-w-md text-sm text-ink-soft\">\n      {t(\"By continuing, you agree with the\", \"Ao continuar, você concorda com a\")} <TextLink href=\"#privacy\">{t(\"privacy policy\", \"política de privacidade\")}</TextLink>.\n    </p>\n  );\n};",
+          "template": [
+            "const InText = function Render() {\n  const t = useT();\n  return (\n    <p className=\"max-w-md text-sm text-ink-soft\">\n      {t(\"By continuing, you agree with the\", \"Ao continuar, você concorda com a\")} <TextLink href=\"#privacy\">{t(\"privacy policy\", \"política de privacidade\")}</TextLink>.\n    </p>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

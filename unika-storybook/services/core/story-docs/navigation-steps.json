@@ -1,0 +1,29 @@
+{
+  "components": {
+    "navigation-steps": {
+      "id": "navigation-steps",
+      "name": "Stepper",
+      "path": "./src/stories/navigation/steps.stories.tsx",
+      "import": "import { Stepper } from '@/components/ui/stepper';",
+      "stories": {
+        "navigation-steps--sales-stages": {
+          "id": "navigation-steps--sales-stages",
+          "name": "Sales stages",
+          "snippet": "const SalesStages = function Render() {\n  const t = useT();\n  const [at, setAt] = useState(2);\n  const list = [[\"novo\", t(\"New\", \"Novo\")], [\"atendimento\", t(\"In contact\", \"Em atendimento\")], [\"visita\", t(\"Visit booked\", \"Visita marcada\")], [\"proposta\", t(\"Offer\", \"Proposta\")], [\"credito\", t(\"Credit check\", \"Análise de crédito\")], [\"fechado\", t(\"Closed\", \"Fechou negócio\")]];\n  const tones: Record<string, string> = { novo: \"bg-stage-novo\", atendimento: \"bg-stage-atendimento\", visita: \"bg-stage-visita\", proposta: \"bg-stage-proposta\", credito: \"bg-stage-credito\", fechado: \"bg-stage-fechado\" };\n  const words = { done: t(\"Done\", \"Concluída\"), current: t(\"Current stage\", \"Etapa atual\"), next: t(\"Next\", \"A seguir\"), skipped: t(\"Skipped\", \"Pulada\") };\n  const steps: StepItem[] = list.map(([id, label], i) => {\n    const state = i < at ? \"done\" : i === at ? \"current\" : \"next\";\n    return { id, label, state, caption: words[state], tone: tones[id] };\n  });\n  return <Stepper label={t(\"Sales stage\", \"Etapa da venda\")} steps={steps} onPick={(id) => setAt(list.findIndex(([x]) => x === id))} />;\n};",
+          "template": [
+            "const SalesStages = function Render() {\n  const t = useT();\n  const [at, setAt] = useState(2);\n  const list = [[\"novo\", t(\"New\", \"Novo\")], [\"atendimento\", t(\"In contact\", \"Em atendimento\")], [\"visita\", t(\"Visit booked\", \"Visita marcada\")], [\"proposta\", t(\"Offer\", \"Proposta\")], [\"credito\", t(\"Credit check\", \"Análise de crédito\")], [\"fechado\", t(\"Closed\", \"Fechou negócio\")]];\n  const tones: Record<string, string> = { novo: \"bg-stage-novo\", atendimento: \"bg-stage-atendimento\", visita: \"bg-stage-visita\", proposta: \"bg-stage-proposta\", credito: \"bg-stage-credito\", fechado: \"bg-stage-fechado\" };\n  const words = { done: t(\"Done\", \"Concluída\"), current: t(\"Current stage\", \"Etapa atual\"), next: t(\"Next\", \"A seguir\"), skipped: t(\"Skipped\", \"Pulada\") };\n  const steps: StepItem[] = list.map(([id, label], i) => {\n    const state = i < at ? \"done\" : i === at ? \"current\" : \"next\";\n    return { id, label, state, caption: words[state], tone: tones[id] };\n  });\n  return <Stepper label={t(\"Sales stage\", \"Etapa da venda\")} steps={steps} onPick={(id) => setAt(list.findIndex(([x]) => x === id))} />;\n};"
+          ]
+        },
+        "navigation-steps--read-only": {
+          "id": "navigation-steps--read-only",
+          "name": "Read only, with a skipped step",
+          "snippet": "const ReadOnly = function Render() {\n  const t = useT();\n  return (\n    <Stepper\n      label={t(\"Document delivery\", \"Entrega de documentos\")}\n      steps={[\n        { id: \"a\", label: t(\"Request\", \"Pedido\"), state: \"done\", caption: t(\"Done\", \"Concluída\") },\n        { id: \"b\", label: t(\"Draft\", \"Rascunho\"), state: \"skipped\", caption: t(\"Skipped\", \"Pulada\") },\n        { id: \"c\", label: t(\"Review\", \"Revisão\"), state: \"current\", caption: t(\"Current step\", \"Etapa atual\") },\n        { id: \"d\", label: t(\"Signature\", \"Assinatura\"), state: \"next\", caption: t(\"Next\", \"A seguir\") },\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const ReadOnly = function Render() {\n  const t = useT();\n  return (\n    <Stepper\n      label={t(\"Document delivery\", \"Entrega de documentos\")}\n      steps={[\n        { id: \"a\", label: t(\"Request\", \"Pedido\"), state: \"done\", caption: t(\"Done\", \"Concluída\") },\n        { id: \"b\", label: t(\"Draft\", \"Rascunho\"), state: \"skipped\", caption: t(\"Skipped\", \"Pulada\") },\n        { id: \"c\", label: t(\"Review\", \"Revisão\"), state: \"current\", caption: t(\"Current step\", \"Etapa atual\") },\n        { id: \"d\", label: t(\"Signature\", \"Assinatura\"), state: \"next\", caption: t(\"Next\", \"A seguir\") },\n      ]}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

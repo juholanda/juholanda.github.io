@@ -1,0 +1,29 @@
+{
+  "components": {
+    "forms-file-upload": {
+      "id": "forms-file-upload",
+      "name": "FileUpload",
+      "path": "./src/stories/forms/file-upload.stories.tsx",
+      "import": "import { FileUpload } from '@/components/ui/file-upload';",
+      "stories": {
+        "forms-file-upload--default": {
+          "id": "forms-file-upload--default",
+          "name": "Default",
+          "snippet": "const Default = function Render() {\n  const t = useT();\n  const [names, setNames] = useState<string[]>([]);\n  return (\n    <div className=\"max-w-xl\">\n      <FileUpload multiple accept=\"image/*\" text={t(\"Drag photos here or\", \"Arraste as fotos para cá ou\")} buttonLabel={t(\"Choose photos\", \"Escolher fotos\")} hint={t(\"JPG, PNG or WebP. You can choose many.\", \"JPG, PNG ou WebP. Pode escolher várias.\")} onFiles={(f) => setNames(f.map((x) => x.name))} />\n      <p className=\"mt-3 text-sm text-ink-soft\" aria-live=\"polite\">{names.join(\", \")}</p>\n    </div>\n  );\n};",
+          "template": [
+            "const Default = function Render() {\n  const t = useT();\n  const [names, setNames] = useState<string[]>([]);\n  return (\n    <div className=\"max-w-xl\">\n      <FileUpload multiple accept=\"image/*\" text={t(\"Drag photos here or\", \"Arraste as fotos para cá ou\")} buttonLabel={t(\"Choose photos\", \"Escolher fotos\")} hint={t(\"JPG, PNG or WebP. You can choose many.\", \"JPG, PNG ou WebP. Pode escolher várias.\")} onFiles={(f) => setNames(f.map((x) => x.name))} />\n      <p className=\"mt-3 text-sm text-ink-soft\" aria-live=\"polite\">{names.join(\", \")}</p>\n    </div>\n  );\n};"
+          ]
+        },
+        "forms-file-upload--sending": {
+          "id": "forms-file-upload--sending",
+          "name": "Sending",
+          "snippet": "const Sending = function Render() {\n  const t = useT();\n  return <FileUpload className=\"max-w-xl\" disabled text=\"\" buttonLabel=\"\" busyText={t(\"Sending 2 of 5…\", \"Enviando 2 de 5…\")} onFiles={() => {}} />;\n};",
+          "template": [
+            "const Sending = function Render() {\n  const t = useT();\n  return <FileUpload className=\"max-w-xl\" disabled text=\"\" buttonLabel=\"\" busyText={t(\"Sending 2 of 5…\", \"Enviando 2 de 5…\")} onFiles={() => {}} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

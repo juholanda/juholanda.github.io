@@ -1,0 +1,140 @@
+{
+  "components": {
+    "data-column-chart": {
+      "id": "data-column-chart",
+      "path": "./src/stories/data/column-chart.stories.tsx",
+      "name": "ColumnChart",
+      "description": "Colunas de uma série só, ao longo do tempo. É uma tabela: o leitor de tela lê período e valor.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ColumnChart",
+        "exportName": "ColumnChart",
+        "filePath": "src/components/ui/column-chart.tsx",
+        "props": {
+          "caption": {
+            "name": "caption",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/column-chart.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "ColumnItem[]",
+              "element": {
+                "name": "ColumnItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/column-chart.tsx"
+              }
+            ]
+          },
+          "labelPrefix": {
+            "name": "labelPrefix",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/column-chart.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/column-chart.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "caption": {
+          "name": "caption",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ColumnItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ColumnItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ColumnItem[]"
+            }
+          }
+        },
+        "labelPrefix": {
+          "name": "labelPrefix",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

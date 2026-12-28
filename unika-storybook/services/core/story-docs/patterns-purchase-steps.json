@@ -1,0 +1,21 @@
+{
+  "components": {
+    "patterns-purchase-steps": {
+      "id": "patterns-purchase-steps",
+      "name": "Purchasesteps",
+      "path": "./src/stories/patterns/purchase-steps.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { JourneySteps } from '@/features/properties/category-sections';",
+      "stories": {
+        "patterns-purchase-steps--example": {
+          "id": "patterns-purchase-steps--example",
+          "name": "Example",
+          "snippet": "const Example = () => (\n  <div className=\"-mt-16 md:-mt-24\">\n    <JourneySteps title=\"Da simulação às chaves\" steps={[{ title: \"Simule\", text: \"Veja a parcela que cabe na sua renda.\" }, { title: \"Visite\", text: \"Conheça o imóvel com um corretor.\" }, { title: \"Assine\", text: \"O banco aprova e você recebe as chaves.\" }]} note=\"A ordem pode mudar conforme o imóvel.\">\n      <Button>Simular parcela</Button>\n    </JourneySteps>\n  </div>\n);",
+          "template": [
+            "const Example = () => (\n  <div className=\"-mt-16 md:-mt-24\">\n    <JourneySteps title=\"Da simulação às chaves\" steps={[{ title: \"Simule\", text: \"Veja a parcela que cabe na sua renda.\" }, { title: \"Visite\", text: \"Conheça o imóvel com um corretor.\" }, { title: \"Assine\", text: \"O banco aprova e você recebe as chaves.\" }]} note=\"A ordem pode mudar conforme o imóvel.\">\n      <Button>Simular parcela</Button>\n    </JourneySteps>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

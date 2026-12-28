@@ -1,0 +1,124 @@
+{
+  "components": {
+    "overlays-tooltip": {
+      "id": "overlays-tooltip",
+      "path": "./src/stories/overlays/tooltip.stories.tsx",
+      "name": "Tooltip",
+      "description": "Nome ou explicação curta de um controle. Aparece com o mouse e com o Tab, e o Esc fecha.\nFica na camada de cima do navegador (popover), então nenhuma janela ou lista com rolagem corta o texto.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tooltip",
+        "exportName": "Tooltip",
+        "filePath": "src/components/ui/tooltip.tsx",
+        "props": {
+          "content": {
+            "name": "content",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/tooltip.tsx"
+              }
+            ]
+          },
+          "side": {
+            "name": "side",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"bottom\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"bottom\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"top\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/tooltip.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<{ \"aria-describedby\"?: string | undefined; }, string | JSXElementConstructor<any>>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/tooltip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "content": {
+          "name": "content",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "side": {
+          "name": "side",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"bottom\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "bottom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"bottom\""
+            },
+            "defaultValue": {
+              "summary": "\"top\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<{ \"aria-describedby\"?: string | undefined; }, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<{ \"aria-describedby\"?: string | undefined; }, string | JSXElementConstructor<any>>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

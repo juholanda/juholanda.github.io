@@ -1,0 +1,295 @@
+{
+  "components": {
+    "data-list": {
+      "id": "data-list",
+      "path": "./src/stories/data/list.stories.tsx",
+      "name": "List",
+      "description": "Lista com uma linha por item, separada por linhas finas.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "List",
+        "exportName": "List",
+        "filePath": "src/components/ui/list.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/list.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/list.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/list.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "ListItem": {
+          "name": "ListItem",
+          "path": "./src/components/ui/list.tsx",
+          "description": "Uma linha: imagem ou ícone, nome, apoio, situação e ação. Com href, o nome vira link.",
+          "import": "import { ListItem } from '@/components/ui/list';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "ListItem",
+            "exportName": "ListItem",
+            "filePath": "src/components/ui/list.tsx",
+            "props": {
+              "leading": {
+                "name": "leading",
+                "required": false,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/list.tsx"
+                  }
+                ]
+              },
+              "title": {
+                "name": "title",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/list.tsx"
+                  }
+                ]
+              },
+              "description": {
+                "name": "description",
+                "required": false,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/list.tsx"
+                  }
+                ]
+              },
+              "meta": {
+                "name": "meta",
+                "required": false,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/list.tsx"
+                  }
+                ]
+              },
+              "action": {
+                "name": "action",
+                "required": false,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/list.tsx"
+                  }
+                ]
+              },
+              "href": {
+                "name": "href",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/list.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "leading": {
+              "name": "leading",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "title": {
+              "name": "title",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "description": {
+              "name": "description",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "meta": {
+              "name": "meta",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "action": {
+              "name": "action",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "href": {
+              "name": "href",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

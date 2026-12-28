@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-list": {
+      "id": "data-list",
+      "name": "List",
+      "path": "./src/stories/data/list.stories.tsx",
+      "import": "import { ActionMenu } from '@/components/ui/action-menu';\nimport { Avatar } from '@/components/ui/avatar';\nimport { List, ListItem } from '@/components/ui/list';\nimport { Pill } from '@/components/ui/pill';",
+      "stories": {
+        "data-list--people": {
+          "id": "data-list--people",
+          "name": "People",
+          "snippet": "const People = function Render() {\n  const t = useT();\n  const rows: [string, string, string, PillTone][] = [\n    [\"Ana Lima\", t(\"Apartment, 3 bedrooms\", \"Apartamento, 3 quartos\"), t(\"Late call\", \"Ligação atrasada\"), \"danger\"],\n    [\"Bruno Sá\", t(\"House with a yard\", \"Casa com quintal\"), t(\"Visit today\", \"Visita hoje\"), \"info\"],\n    [\"Célia Prado\", t(\"Apartment for rent\", \"Apartamento para alugar\"), t(\"On track\", \"Em dia\"), \"success\"],\n  ];\n  return (\n    <List label={t(\"Contacts\", \"Contatos\")} className=\"max-w-2xl\">\n      {rows.map(([name, about, state, tone]) => (\n        <ListItem key={name} href=\"#contact\" leading={<Avatar name={name} size={36} />} title={name} description={about} meta={<Pill tone={tone}>{state}</Pill>} action={<ActionMenu size=\"sm\" label={t(\"More\", \"Mais\")} ariaLabel={`${t(\"More about\", \"Mais sobre\")} ${name}`} items={[{ label: t(\"Open\", \"Abrir\"), onSelect: () => {} }, { label: t(\"Book a visit\", \"Marcar visita\"), onSelect: () => {} }]} />} />\n      ))}\n    </List>\n  );\n};",
+          "template": [
+            "const People = function Render() {\n  const t = useT();\n  const rows: [string, string, string, PillTone][] = [\n    [\"Ana Lima\", t(\"Apartment, 3 bedrooms\", \"Apartamento, 3 quartos\"), t(\"Late call\", \"Ligação atrasada\"), \"danger\"],\n    [\"Bruno Sá\", t(\"House with a yard\", \"Casa com quintal\"), t(\"Visit today\", \"Visita hoje\"), \"info\"],\n    [\"Célia Prado\", t(\"Apartment for rent\", \"Apartamento para alugar\"), t(\"On track\", \"Em dia\"), \"success\"],\n  ];\n  return (\n    <List label={t(\"Contacts\", \"Contatos\")} className=\"max-w-2xl\">\n      {rows.map(([name, about, state, tone]) => (\n        <ListItem key={name} href=\"#contact\" leading={<Avatar name={name} size={36} />} title={name} description={about} meta={<Pill tone={tone}>{state}</Pill>} action={<ActionMenu size=\"sm\" label={t(\"More\", \"Mais\")} ariaLabel={`${t(\"More about\", \"Mais sobre\")} ${name}`} items={[{ label: t(\"Open\", \"Abrir\"), onSelect: () => {} }, { label: t(\"Book a visit\", \"Marcar visita\"), onSelect: () => {} }]} />} />\n      ))}\n    </List>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

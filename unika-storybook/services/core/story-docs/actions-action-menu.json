@@ -1,0 +1,21 @@
+{
+  "components": {
+    "actions-action-menu": {
+      "id": "actions-action-menu",
+      "name": "ActionMenu",
+      "path": "./src/stories/actions/action-menu.stories.tsx",
+      "import": "import { ActionMenu } from '@/components/ui/action-menu';\nimport { Copy, Pencil, Trash2 } from 'lucide-react';",
+      "stories": {
+        "actions-action-menu--examples": {
+          "id": "actions-action-menu--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  const none = () => {};\n  const edit = { label: t(\"Edit\", \"Editar\"), icon: <Pencil size={16} aria-hidden=\"true\" />, onSelect: none };\n  const copy = { label: t(\"Duplicate\", \"Duplicar\"), icon: <Copy size={16} aria-hidden=\"true\" />, onSelect: none };\n  const del = { label: t(\"Delete\", \"Excluir\"), icon: <Trash2 size={16} aria-hidden=\"true\" />, onSelect: none, danger: true };\n  return (\n    <div className=\"flex min-h-64 flex-wrap items-start gap-4\">\n      <ActionMenu align=\"start\" label={t(\"More\", \"Mais\")} groups={[{ items: [edit, copy] }, { items: [del] }]} />\n      <ActionMenu align=\"start\" label={t(\"Move to\", \"Mudar para\")} size=\"sm\" groups={[{ title: t(\"Sales stage\", \"Etapa da venda\"), items: [{ label: t(\"Visit booked\", \"Visita marcada\"), onSelect: none }, { label: t(\"Offer\", \"Proposta\"), onSelect: none }, { label: t(\"Closed\", \"Fechou negócio\"), onSelect: none, disabled: true }] }]} />\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  const none = () => {};\n  const edit = { label: t(\"Edit\", \"Editar\"), icon: <Pencil size={16} aria-hidden=\"true\" />, onSelect: none };\n  const copy = { label: t(\"Duplicate\", \"Duplicar\"), icon: <Copy size={16} aria-hidden=\"true\" />, onSelect: none };\n  const del = { label: t(\"Delete\", \"Excluir\"), icon: <Trash2 size={16} aria-hidden=\"true\" />, onSelect: none, danger: true };\n  return (\n    <div className=\"flex min-h-64 flex-wrap items-start gap-4\">\n      <ActionMenu align=\"start\" label={t(\"More\", \"Mais\")} groups={[{ items: [edit, copy] }, { items: [del] }]} />\n      <ActionMenu align=\"start\" label={t(\"Move to\", \"Mudar para\")} size=\"sm\" groups={[{ title: t(\"Sales stage\", \"Etapa da venda\"), items: [{ label: t(\"Visit booked\", \"Visita marcada\"), onSelect: none }, { label: t(\"Offer\", \"Proposta\"), onSelect: none }, { label: t(\"Closed\", \"Fechou negócio\"), onSelect: none, disabled: true }] }]} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

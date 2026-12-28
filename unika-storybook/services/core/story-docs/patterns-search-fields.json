@@ -1,0 +1,29 @@
+{
+  "components": {
+    "patterns-search-fields": {
+      "id": "patterns-search-fields",
+      "name": "Searchfields",
+      "path": "./src/stories/patterns/filters.stories.tsx",
+      "import": "import { LocationPicker } from '@/features/properties/location-picker';\nimport { PriceRange } from '@/features/properties/price-range';",
+      "stories": {
+        "patterns-search-fields--location": {
+          "id": "patterns-search-fields--location",
+          "name": "Location",
+          "snippet": "const Location = function Render() {\n  const [value, setValue] = useState<LocationValue>({ regions: [], places: [], location: \"\" });\n  return <div className=\"min-h-[34rem] max-w-sm\"><LocationPicker id=\"loc\" value={value} onChange={setValue} /></div>;\n};",
+          "template": [
+            "const Location = function Render() {\n  const [value, setValue] = useState<LocationValue>({ regions: [], places: [], location: \"\" });\n  return <div className=\"min-h-[34rem] max-w-sm\"><LocationPicker id=\"loc\" value={value} onChange={setValue} /></div>;\n};"
+          ]
+        },
+        "patterns-search-fields--price": {
+          "id": "patterns-search-fields--price",
+          "name": "Price range",
+          "snippet": "const Price = function Render() {\n  const [range, setRange] = useState({ min: \"500000\", max: \"300000\" });\n  return <div className=\"max-w-sm\"><PriceRange min={range.min} max={range.max} onChange={setRange} /></div>;\n};",
+          "template": [
+            "const Price = function Render() {\n  const [range, setRange] = useState({ min: \"500000\", max: \"300000\" });\n  return <div className=\"max-w-sm\"><PriceRange min={range.min} max={range.max} onChange={setRange} /></div>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,382 @@
+{
+  "components": {
+    "feedback-loading": {
+      "id": "feedback-loading",
+      "path": "./src/stories/feedback/loading.stories.tsx",
+      "name": "Spinner",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Spinner",
+        "exportName": "Spinner",
+        "filePath": "src/components/ui/spinner.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "20"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/spinner.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"Carregando\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/spinner.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/spinner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "LoadingState": {
+          "name": "LoadingState",
+          "path": "./src/components/ui/spinner.tsx",
+          "import": "import { LoadingState } from '@/components/ui/spinner';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "LoadingState",
+            "exportName": "LoadingState",
+            "filePath": "src/components/ui/spinner.tsx",
+            "props": {
+              "label": {
+                "name": "label",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "\"Carregando imóveis\""
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/spinner.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "label": {
+              "name": "label",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                },
+                "defaultValue": {
+                  "summary": "\"Carregando imóveis\""
+                }
+              }
+            }
+          }
+        },
+        "Skeleton": {
+          "name": "Skeleton",
+          "path": "./src/components/ui/skeleton.tsx",
+          "description": "Um bloco cinza no lugar do que ainda vai chegar. Use o mesmo tamanho do conteúdo, para nada pular.",
+          "import": "import { Skeleton } from '@/components/ui/skeleton';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "Skeleton",
+            "exportName": "Skeleton",
+            "filePath": "src/components/ui/skeleton.tsx",
+            "props": {
+              "className": {
+                "name": "className",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/skeleton.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "className": {
+              "name": "className",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        },
+        "SkeletonText": {
+          "name": "SkeletonText",
+          "path": "./src/components/ui/skeleton.tsx",
+          "description": "Linhas de texto. A última é mais curta, como em um parágrafo.",
+          "import": "import { SkeletonText } from '@/components/ui/skeleton';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "SkeletonText",
+            "exportName": "SkeletonText",
+            "filePath": "src/components/ui/skeleton.tsx",
+            "props": {
+              "lines": {
+                "name": "lines",
+                "required": false,
+                "type": {
+                  "name": "number"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "3"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/skeleton.tsx"
+                  }
+                ]
+              },
+              "className": {
+                "name": "className",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/skeleton.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "lines": {
+              "name": "lines",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "number"
+              },
+              "table": {
+                "type": {
+                  "summary": "number"
+                },
+                "defaultValue": {
+                  "summary": "3"
+                }
+              }
+            },
+            "className": {
+              "name": "className",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        },
+        "SkeletonList": {
+          "name": "SkeletonList",
+          "path": "./src/components/ui/skeleton.tsx",
+          "description": "Lista com foto ou ícone, nome e apoio.",
+          "import": "import { SkeletonList } from '@/components/ui/skeleton';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "SkeletonList",
+            "exportName": "SkeletonList",
+            "filePath": "src/components/ui/skeleton.tsx",
+            "props": {
+              "rows": {
+                "name": "rows",
+                "required": false,
+                "type": {
+                  "name": "number"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "5"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/skeleton.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "rows": {
+              "name": "rows",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "number"
+              },
+              "table": {
+                "type": {
+                  "summary": "number"
+                },
+                "defaultValue": {
+                  "summary": "5"
+                }
+              }
+            }
+          }
+        },
+        "SkeletonStats": {
+          "name": "SkeletonStats",
+          "path": "./src/components/ui/skeleton.tsx",
+          "description": "Os números do topo.",
+          "import": "import { SkeletonStats } from '@/components/ui/skeleton';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "SkeletonStats",
+            "exportName": "SkeletonStats",
+            "filePath": "src/components/ui/skeleton.tsx",
+            "props": {
+              "count": {
+                "name": "count",
+                "required": false,
+                "type": {
+                  "name": "number"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "4"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/skeleton.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "count": {
+              "name": "count",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "number"
+              },
+              "table": {
+                "type": {
+                  "summary": "number"
+                },
+                "defaultValue": {
+                  "summary": "4"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "20"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Carregando\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

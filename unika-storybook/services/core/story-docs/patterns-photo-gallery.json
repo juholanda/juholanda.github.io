@@ -1,0 +1,21 @@
+{
+  "components": {
+    "patterns-photo-gallery": {
+      "id": "patterns-photo-gallery",
+      "name": "Photogallery",
+      "path": "./src/stories/patterns/gallery.stories.tsx",
+      "import": "import { PropertyGallery } from '@/features/properties/property-gallery';",
+      "stories": {
+        "patterns-photo-gallery--example": {
+          "id": "patterns-photo-gallery--example",
+          "name": "Example",
+          "snippet": "const Example = () => (\n  <div className=\"max-w-2xl\">\n    <PropertyGallery title=\"Apartamento com varanda\" images={sampleProperties.flatMap((p) => p.cover ?? [])} />\n  </div>\n);",
+          "template": [
+            "const Example = () => (\n  <div className=\"max-w-2xl\">\n    <PropertyGallery title=\"Apartamento com varanda\" images={sampleProperties.flatMap((p) => p.cover ?? [])} />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

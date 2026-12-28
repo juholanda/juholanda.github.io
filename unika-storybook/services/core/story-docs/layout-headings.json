@@ -1,0 +1,37 @@
+{
+  "components": {
+    "layout-headings": {
+      "id": "layout-headings",
+      "name": "SectionHeading",
+      "path": "./src/stories/layout/headings.stories.tsx",
+      "import": "import { AdminHeader } from '@/features/admin/ui';\nimport { Button } from '@/components/ui/button';\nimport { Plus } from 'lucide-react';\nimport { SectionHeading } from '@/components/ui/section-heading';\nimport { SectionTitle } from '@/components/ui/section-title';",
+      "stories": {
+        "layout-headings--site-section": {
+          "id": "layout-headings--site-section",
+          "name": "Site section",
+          "snippet": "const SiteSection = function Render() {\n  const t = useT();\n  return <SectionHeading eyebrow={t(\"New launches\", \"Lançamentos\")} title={t(\"Homes to move in soon\", \"Para morar em breve\")} description={t(\"Chosen this week by our team.\", \"Escolhidos nesta semana pela equipe.\")} action={<Button variant=\"secondary\">{t(\"See all\", \"Ver todos\")}</Button>} />;\n};",
+          "template": [
+            "const SiteSection = function Render() {\n  const t = useT();\n  return <SectionHeading eyebrow={t(\"New launches\", \"Lançamentos\")} title={t(\"Homes to move in soon\", \"Para morar em breve\")} description={t(\"Chosen this week by our team.\", \"Escolhidos nesta semana pela equipe.\")} action={<Button variant=\"secondary\">{t(\"See all\", \"Ver todos\")}</Button>} />;\n};"
+          ]
+        },
+        "layout-headings--panel-page": {
+          "id": "layout-headings--panel-page",
+          "name": "Panel page",
+          "snippet": "const PanelPage = function Render() {\n  const t = useT();\n  return <AdminHeader title={t(\"Homes\", \"Imóveis\")} description={t(\"18 live, 6 drafts.\", \"18 no site, 6 rascunhos.\")} action={<Button size=\"sm\" leadingIcon={<Plus size={16} aria-hidden=\"true\" />}>{t(\"New home\", \"Novo imóvel\")}</Button>} />;\n};",
+          "template": [
+            "const PanelPage = function Render() {\n  const t = useT();\n  return <AdminHeader title={t(\"Homes\", \"Imóveis\")} description={t(\"18 live, 6 drafts.\", \"18 no site, 6 rascunhos.\")} action={<Button size=\"sm\" leadingIcon={<Plus size={16} aria-hidden=\"true\" />}>{t(\"New home\", \"Novo imóvel\")}</Button>} />;\n};"
+          ]
+        },
+        "layout-headings--card-title": {
+          "id": "layout-headings--card-title",
+          "name": "Card title",
+          "snippet": "const CardTitle = function Render() {\n  const t = useT();\n  return <SectionTitle icon={CalendarDays}>{t(\"Next visits\", \"Próximas visitas\")}</SectionTitle>;\n};",
+          "template": [
+            "const CardTitle = function Render() {\n  const t = useT();\n  return <SectionTitle icon={CalendarDays}>{t(\"Next visits\", \"Próximas visitas\")}</SectionTitle>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

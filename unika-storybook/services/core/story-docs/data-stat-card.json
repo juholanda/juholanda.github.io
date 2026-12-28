@@ -1,0 +1,83 @@
+{
+  "components": {
+    "data-stat-card": {
+      "id": "data-stat-card",
+      "name": "StatCard",
+      "path": "./src/stories/data/stat-card.stories.tsx",
+      "import": "import { StatCard } from '@/components/ui/stat-card';\nimport { Trend } from '@/components/ui/trend';",
+      "stories": {
+        "data-stat-card--playground": {
+          "id": "data-stat-card--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <StatCard label=\"New contacts\" value={8} note=\"On track\" tone=\"success\" />\n);",
+          "template": [
+            "const Playground = () => (\n  <StatCard",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"New contacts\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={8}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": " note=\"On track\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "note",
+                "tone"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "data-stat-card--with-link": {
+          "id": "data-stat-card--with-link",
+          "name": "With link",
+          "snippet": "const WithLink = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-4xl gap-4 sm:grid-cols-2 lg:grid-cols-3\">\n      <StatCard icon={PhoneCall} label={t(\"Call back\", \"Ligar de volta\")} value={5} note={t(\"2 late\", \"2 atrasadas\")} tone=\"danger\" link={{ href: \"#calls\", label: t(\"See calendar\", \"Ver a agenda\") }} />\n      <StatCard icon={UserPlus} label={t(\"New contacts\", \"Contatos novos\")} value={8} note={t(\"On track\", \"Em dia\")} tone=\"success\" link={{ href: \"#contacts\", label: t(\"See contacts\", \"Ver os contatos\") }} />\n      <StatCard icon={MapPin} label={t(\"Visits today\", \"Visitas hoje\")} value={3} note={t(\"Next at 2 pm\", \"Próxima 14:00\")} tone=\"info\" link={{ href: \"#visits\", label: t(\"See visits\", \"Ver as visitas\") }} />\n    </div>\n  );\n};",
+          "template": [
+            "const WithLink = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-4xl gap-4 sm:grid-cols-2 lg:grid-cols-3\">\n      <StatCard icon={PhoneCall} label={t(\"Call back\", \"Ligar de volta\")} value={5} note={t(\"2 late\", \"2 atrasadas\")} tone=\"danger\" link={{ href: \"#calls\", label: t(\"See calendar\", \"Ver a agenda\") }} />\n      <StatCard icon={UserPlus} label={t(\"New contacts\", \"Contatos novos\")} value={8} note={t(\"On track\", \"Em dia\")} tone=\"success\" link={{ href: \"#contacts\", label: t(\"See contacts\", \"Ver os contatos\") }} />\n      <StatCard icon={MapPin} label={t(\"Visits today\", \"Visitas hoje\")} value={3} note={t(\"Next at 2 pm\", \"Próxima 14:00\")} tone=\"info\" link={{ href: \"#visits\", label: t(\"See visits\", \"Ver as visitas\") }} />\n    </div>\n  );\n};"
+          ]
+        },
+        "data-stat-card--plain": {
+          "id": "data-stat-card--plain",
+          "name": "Plain",
+          "snippet": "const Plain = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-2xl gap-4 sm:grid-cols-2\">\n      <StatCard label={t(\"Contacts in 6 months\", \"Contatos em 6 meses\")} value={128} />\n      <StatCard label={t(\"Closed deals\", \"Negócios fechados\")} value={9} />\n    </div>\n  );\n};",
+          "template": [
+            "const Plain = function Render() {\n  const t = useT();\n  return (\n    <div className=\"grid max-w-2xl gap-4 sm:grid-cols-2\">\n      <StatCard label={t(\"Contacts in 6 months\", \"Contatos em 6 meses\")} value={128} />\n      <StatCard label={t(\"Closed deals\", \"Negócios fechados\")} value={9} />\n    </div>\n  );\n};"
+          ]
+        },
+        "data-stat-card--comparison": {
+          "id": "data-stat-card--comparison",
+          "name": "Comparison with the previous period",
+          "snippet": "const Comparison = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex flex-wrap gap-3\">\n      <Trend change={4} text={t(\"4 more than last month\", \"4 a mais que no mês passado\")} />\n      <Trend change={-2} text={t(\"2 fewer than last month\", \"2 a menos que no mês passado\")} />\n      <Trend change={3} upIsGood={false} text={t(\"3 more late calls\", \"3 ligações atrasadas a mais\")} />\n      <Trend change={0} text={t(\"Same as last month\", \"Igual ao mês passado\")} />\n    </div>\n  );\n};",
+          "template": [
+            "const Comparison = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex flex-wrap gap-3\">\n      <Trend change={4} text={t(\"4 more than last month\", \"4 a mais que no mês passado\")} />\n      <Trend change={-2} text={t(\"2 fewer than last month\", \"2 a menos que no mês passado\")} />\n      <Trend change={3} upIsGood={false} text={t(\"3 more late calls\", \"3 ligações atrasadas a mais\")} />\n      <Trend change={0} text={t(\"Same as last month\", \"Igual ao mês passado\")} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

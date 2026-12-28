@@ -1,0 +1,53 @@
+{
+  "components": {
+    "data-pill": {
+      "id": "data-pill",
+      "name": "Pill",
+      "path": "./src/stories/data/pill.stories.tsx",
+      "import": "import { Globe } from 'lucide-react';\nimport { Pill } from '@/components/ui/pill';",
+      "stories": {
+        "data-pill--playground": {
+          "id": "data-pill--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Pill tone=\"success\">Live</Pill>;",
+          "template": [
+            "const Playground = () => <Pill",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Live"
+            },
+            "</Pill>;"
+          ]
+        },
+        "data-pill--tones": {
+          "id": "data-pill--tones",
+          "name": "Tones",
+          "snippet": "const Tones = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex flex-wrap gap-3\">\n      <Pill tone=\"success\"><Globe size={12} aria-hidden=\"true\" /> {t(\"Live\", \"No site\")}</Pill>\n      <Pill tone=\"warning\">{t(\"Missing documents\", \"Faltam documentos\")}</Pill>\n      <Pill tone=\"danger\">{t(\"Late call\", \"Ligação atrasada\")}</Pill>\n      <Pill tone=\"info\">{t(\"No broker yet\", \"Sem corretor\")}</Pill>\n      <Pill tone=\"neutral\">{t(\"For today\", \"Para hoje\")}</Pill>\n    </div>\n  );\n};",
+          "template": [
+            "const Tones = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex flex-wrap gap-3\">\n      <Pill tone=\"success\"><Globe size={12} aria-hidden=\"true\" /> {t(\"Live\", \"No site\")}</Pill>\n      <Pill tone=\"warning\">{t(\"Missing documents\", \"Faltam documentos\")}</Pill>\n      <Pill tone=\"danger\">{t(\"Late call\", \"Ligação atrasada\")}</Pill>\n      <Pill tone=\"info\">{t(\"No broker yet\", \"Sem corretor\")}</Pill>\n      <Pill tone=\"neutral\">{t(\"For today\", \"Para hoje\")}</Pill>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-calendar": {
+      "id": "data-calendar",
+      "name": "Calendar",
+      "path": "./src/stories/data/calendar.stories.tsx",
+      "import": "import { Calendar } from '@/components/ui/calendar';",
+      "stories": {
+        "data-calendar--example": {
+          "id": "data-calendar--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const [month, setMonth] = useState(\"2027-01\");\n  const [day, setDay] = useState(\"2027-01-14\");\n  const visits = [\"2027-01-14\", \"2027-01-19\", \"2027-01-27\"];\n  const calls = [\"2027-01-08\", \"2027-01-19\"];\n  return (\n    <Calendar\n      className=\"max-w-xs\"\n      locale={t(\"en-US\", \"pt-BR\")}\n      labels={{ previous: t(\"Previous month\", \"Mês anterior\"), next: t(\"Next month\", \"Próximo mês\"), days: t(\"Days of\", \"Dias de\") }}\n      month={month}\n      onMonthChange={setMonth}\n      today=\"2027-01-12\"\n      selected={day}\n      onSelect={setDay}\n      describe={(d) => [visits.includes(d) && t(\"visit\", \"visita\"), calls.includes(d) && t(\"call\", \"ligação\")].filter(Boolean).join(\", \") || undefined}\n      marks={(d) => [...(visits.includes(d) ? [{ className: \"bg-stage-visita\", selectedClassName: \"bg-white\" }] : []), ...(calls.includes(d) ? [{ className: \"bg-gold\", selectedClassName: \"bg-champagne\" }] : [])]}\n      footer={<><span className=\"flex items-center gap-1.5\"><span className=\"size-2 rounded-full bg-stage-visita\" aria-hidden=\"true\" /> {t(\"Visit\", \"Visita\")}</span><span className=\"flex items-center gap-1.5\"><span className=\"size-2 rounded-full bg-gold\" aria-hidden=\"true\" /> {t(\"Call\", \"Ligar\")}</span></>}\n    />\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const [month, setMonth] = useState(\"2027-01\");\n  const [day, setDay] = useState(\"2027-01-14\");\n  const visits = [\"2027-01-14\", \"2027-01-19\", \"2027-01-27\"];\n  const calls = [\"2027-01-08\", \"2027-01-19\"];\n  return (\n    <Calendar\n      className=\"max-w-xs\"\n      locale={t(\"en-US\", \"pt-BR\")}\n      labels={{ previous: t(\"Previous month\", \"Mês anterior\"), next: t(\"Next month\", \"Próximo mês\"), days: t(\"Days of\", \"Dias de\") }}\n      month={month}\n      onMonthChange={setMonth}\n      today=\"2027-01-12\"\n      selected={day}\n      onSelect={setDay}\n      describe={(d) => [visits.includes(d) && t(\"visit\", \"visita\"), calls.includes(d) && t(\"call\", \"ligação\")].filter(Boolean).join(\", \") || undefined}\n      marks={(d) => [...(visits.includes(d) ? [{ className: \"bg-stage-visita\", selectedClassName: \"bg-white\" }] : []), ...(calls.includes(d) ? [{ className: \"bg-gold\", selectedClassName: \"bg-champagne\" }] : [])]}\n      footer={<><span className=\"flex items-center gap-1.5\"><span className=\"size-2 rounded-full bg-stage-visita\" aria-hidden=\"true\" /> {t(\"Visit\", \"Visita\")}</span><span className=\"flex items-center gap-1.5\"><span className=\"size-2 rounded-full bg-gold\" aria-hidden=\"true\" /> {t(\"Call\", \"Ligar\")}</span></>}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

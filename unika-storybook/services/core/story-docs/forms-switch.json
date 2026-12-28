@@ -1,0 +1,75 @@
+{
+  "components": {
+    "forms-switch": {
+      "id": "forms-switch",
+      "name": "Switch",
+      "path": "./src/stories/forms/switch.stories.tsx",
+      "import": "import { Switch } from '@/components/ui/switch';",
+      "stories": {
+        "forms-switch--playground": {
+          "id": "forms-switch--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Switch label=\"New contact alerts\" hint=\"\" boxed={false} disabled={false} />\n);",
+          "template": [
+            "const Playground = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"New contact alerts\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": " hint=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "boxed",
+              "text": " boxed={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "hint",
+                "boxed",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-switch--states": {
+          "id": "forms-switch--states",
+          "name": "States",
+          "snippet": "const States = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-5\">\n      <Switch label={t(\"New contact alerts\", \"Avisos de contato novo\")} defaultChecked />\n      <Switch label={t(\"Weekly summary\", \"Resumo da semana\")} hint={t(\"Every Monday morning\", \"Toda segunda de manhã\")} />\n      <Switch label={t(\"Text message\", \"Mensagem de texto\")} hint={t(\"Add a phone number first\", \"Coloque um telefone antes\")} disabled />\n    </div>\n  );\n};",
+          "template": [
+            "const States = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-5\">\n      <Switch label={t(\"New contact alerts\", \"Avisos de contato novo\")} defaultChecked />\n      <Switch label={t(\"Weekly summary\", \"Resumo da semana\")} hint={t(\"Every Monday morning\", \"Toda segunda de manhã\")} />\n      <Switch label={t(\"Text message\", \"Mensagem de texto\")} hint={t(\"Add a phone number first\", \"Coloque um telefone antes\")} disabled />\n    </div>\n  );\n};"
+          ]
+        },
+        "forms-switch--boxed": {
+          "id": "forms-switch--boxed",
+          "name": "Boxed",
+          "snippet": "const Boxed = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-3\">\n      <Switch boxed defaultChecked label={t(\"Published\", \"No site\")} hint={t(\"Clients can see this listing\", \"Os clientes veem este imóvel\")} />\n      <Switch boxed label={t(\"Highlight\", \"Destaque\")} hint={t(\"Comes first in its category\", \"Aparece primeiro na categoria\")} />\n    </div>\n  );\n};",
+          "template": [
+            "const Boxed = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-3\">\n      <Switch boxed defaultChecked label={t(\"Published\", \"No site\")} hint={t(\"Clients can see this listing\", \"Os clientes veem este imóvel\")} />\n      <Switch boxed label={t(\"Highlight\", \"Destaque\")} hint={t(\"Comes first in its category\", \"Aparece primeiro na categoria\")} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

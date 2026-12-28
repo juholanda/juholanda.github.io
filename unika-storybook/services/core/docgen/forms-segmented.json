@@ -1,0 +1,387 @@
+{
+  "components": {
+    "forms-segmented": {
+      "id": "forms-segmented",
+      "path": "./src/stories/forms/segmented.stories.tsx",
+      "name": "Segmented",
+      "description": "Alternância exclusiva (ex.: Comprar / Alugar). Usa radiogroup para teclado e leitores de tela.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Segmented",
+        "exportName": "Segmented",
+        "filePath": "src/components/ui/segmented.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/segmented.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "SegmentedOption<T>[]",
+              "element": {
+                "name": "SegmentedOption<T>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/segmented.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string",
+              "declared": "T"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/segmented.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: T) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/segmented.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/segmented.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"light\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/segmented.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T extends string"
+      },
+      "subcomponents": {
+        "ToggleGroup": {
+          "name": "ToggleGroup",
+          "path": "./src/components/ui/toggle-group.tsx",
+          "description": "Filtro de uma lista em um botão dividido, com a quantidade de cada parte.",
+          "import": "import { ToggleGroup } from '@/components/ui/toggle-group';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "ToggleGroup",
+            "exportName": "ToggleGroup",
+            "filePath": "src/components/ui/toggle-group.tsx",
+            "props": {
+              "label": {
+                "name": "label",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/toggle-group.tsx"
+                  }
+                ]
+              },
+              "options": {
+                "name": "options",
+                "required": true,
+                "type": {
+                  "name": "{ value: T; label: string; count?: number | undefined; }[]",
+                  "element": {
+                    "name": "{ value: T; label: string; count?: number | undefined; }"
+                  }
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/toggle-group.tsx"
+                  }
+                ]
+              },
+              "value": {
+                "name": "value",
+                "required": true,
+                "type": {
+                  "name": "string",
+                  "declared": "T"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/toggle-group.tsx"
+                  }
+                ]
+              },
+              "onChange": {
+                "name": "onChange",
+                "required": true,
+                "type": {
+                  "name": "(value: T) => void"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/toggle-group.tsx"
+                  }
+                ]
+              },
+              "className": {
+                "name": "className",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/toggle-group.tsx"
+                  }
+                ]
+              }
+            },
+            "typeParams": "T extends string"
+          },
+          "argTypes": {
+            "label": {
+              "name": "label",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "options": {
+              "name": "options",
+              "description": "",
+              "type": {
+                "required": true,
+                "raw": "{ value: T; label: string; count?: number | undefined; }[]",
+                "name": "array",
+                "value": {
+                  "name": "other",
+                  "value": "{ value: T; label: string; count?: number | undefined; }"
+                }
+              },
+              "table": {
+                "type": {
+                  "summary": "{ value: T; label: string; count?: number | undefined; }[]"
+                }
+              }
+            },
+            "value": {
+              "name": "value",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "onChange": {
+              "name": "onChange",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "function",
+                "value": "(value: T) => void"
+              },
+              "table": {
+                "type": {
+                  "summary": "(value: T) => void"
+                }
+              }
+            },
+            "className": {
+              "name": "className",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "SegmentedOption<T>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SegmentedOption<T>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SegmentedOption<T>[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: T) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: T) => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"light\" | \"dark\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\""
+            },
+            "defaultValue": {
+              "summary": "\"light\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

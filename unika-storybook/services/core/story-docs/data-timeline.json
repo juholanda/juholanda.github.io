@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-timeline": {
+      "id": "data-timeline",
+      "name": "Timeline",
+      "path": "./src/stories/data/timeline.stories.tsx",
+      "import": "import { Timeline } from '@/components/ui/timeline';",
+      "stories": {
+        "data-timeline--example": {
+          "id": "data-timeline--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const item = (id: number, tone: string, text: string, when: string) => ({ id, tone, body: <><p className=\"text-sm\">{text}</p><p className=\"text-xs text-muted\">{when}</p></> });\n  return (\n    <Timeline\n      className=\"max-w-md\"\n      items={[\n        item(3, \"bg-stage-visita\", t(\"Visit booked for Thursday.\", \"Visita marcada para quinta.\"), t(\"Today, 10:20\", \"Hoje, 10:20\")),\n        item(2, \"bg-ink-soft\", t(\"Note: prefers a high floor.\", \"Anotação: prefere andar alto.\"), t(\"Yesterday, 16:05\", \"Ontem, 16:05\")),\n        item(1, \"bg-info\", t(\"Contact received from the site.\", \"Contato chegou pelo site.\"), t(\"Monday, 09:12\", \"Segunda, 09:12\")),\n      ]}\n    />\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const item = (id: number, tone: string, text: string, when: string) => ({ id, tone, body: <><p className=\"text-sm\">{text}</p><p className=\"text-xs text-muted\">{when}</p></> });\n  return (\n    <Timeline\n      className=\"max-w-md\"\n      items={[\n        item(3, \"bg-stage-visita\", t(\"Visit booked for Thursday.\", \"Visita marcada para quinta.\"), t(\"Today, 10:20\", \"Hoje, 10:20\")),\n        item(2, \"bg-ink-soft\", t(\"Note: prefers a high floor.\", \"Anotação: prefere andar alto.\"), t(\"Yesterday, 16:05\", \"Ontem, 16:05\")),\n        item(1, \"bg-info\", t(\"Contact received from the site.\", \"Contato chegou pelo site.\"), t(\"Monday, 09:12\", \"Segunda, 09:12\")),\n      ]}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

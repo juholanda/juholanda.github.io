@@ -1,0 +1,29 @@
+{
+  "components": {
+    "overlays-popover": {
+      "id": "overlays-popover",
+      "name": "Popover",
+      "path": "./src/stories/overlays/popover.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Checkbox } from '@/components/ui/checkbox';\nimport { Popover } from '@/components/ui/popover';\nimport { SlidersHorizontal } from 'lucide-react';",
+      "stories": {
+        "overlays-popover--with-fields": {
+          "id": "overlays-popover--with-fields",
+          "name": "With fields",
+          "snippet": "const WithFields = function Render() {\n  const t = useT();\n  const [cols, setCols] = useState([\"area\"]);\n  const flip = (k: string) => setCols((v) => (v.includes(k) ? v.filter((x) => x !== k) : [...v, k]));\n  return (\n    <div className=\"min-h-80\">\n      <Popover icon={<SlidersHorizontal size={16} aria-hidden=\"true\" />} label={t(\"Columns\", \"Colunas\")} title={t(\"Show in the table\", \"Mostrar na tabela\")}>\n        {(close) => (\n          <div className=\"flex flex-col gap-4\">\n            <Checkbox label={t(\"Area\", \"Área\")} checked={cols.includes(\"area\")} onChange={() => flip(\"area\")} />\n            <Checkbox label={t(\"Neighborhood\", \"Bairro\")} checked={cols.includes(\"place\")} onChange={() => flip(\"place\")} />\n            <Button size=\"xs\" className=\"self-end\" onClick={close}>{t(\"Done\", \"Pronto\")}</Button>\n          </div>\n        )}\n      </Popover>\n    </div>\n  );\n};",
+          "template": [
+            "const WithFields = function Render() {\n  const t = useT();\n  const [cols, setCols] = useState([\"area\"]);\n  const flip = (k: string) => setCols((v) => (v.includes(k) ? v.filter((x) => x !== k) : [...v, k]));\n  return (\n    <div className=\"min-h-80\">\n      <Popover icon={<SlidersHorizontal size={16} aria-hidden=\"true\" />} label={t(\"Columns\", \"Colunas\")} title={t(\"Show in the table\", \"Mostrar na tabela\")}>\n        {(close) => (\n          <div className=\"flex flex-col gap-4\">\n            <Checkbox label={t(\"Area\", \"Área\")} checked={cols.includes(\"area\")} onChange={() => flip(\"area\")} />\n            <Checkbox label={t(\"Neighborhood\", \"Bairro\")} checked={cols.includes(\"place\")} onChange={() => flip(\"place\")} />\n            <Button size=\"xs\" className=\"self-end\" onClick={close}>{t(\"Done\", \"Pronto\")}</Button>\n          </div>\n        )}\n      </Popover>\n    </div>\n  );\n};"
+          ]
+        },
+        "overlays-popover--information": {
+          "id": "overlays-popover--information",
+          "name": "Information",
+          "snippet": "const Information = function Render() {\n  const t = useT();\n  return (\n    <div className=\"min-h-60\">\n      <Popover label={t(\"What is included\", \"O que está incluído\")}>\n        <p className=\"text-ink-soft\">{t(\"The estimate includes insurance and the bank fee. The real amount comes from the bank.\", \"A estimativa inclui o seguro e a taxa do banco. O valor real quem informa é o banco.\")}</p>\n      </Popover>\n    </div>\n  );\n};",
+          "template": [
+            "const Information = function Render() {\n  const t = useT();\n  return (\n    <div className=\"min-h-60\">\n      <Popover label={t(\"What is included\", \"O que está incluído\")}>\n        <p className=\"text-ink-soft\">{t(\"The estimate includes insurance and the bank fee. The real amount comes from the bank.\", \"A estimativa inclui o seguro e a taxa do banco. O valor real quem informa é o banco.\")}</p>\n      </Popover>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

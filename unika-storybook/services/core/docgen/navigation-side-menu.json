@@ -1,0 +1,84 @@
+{
+  "components": {
+    "navigation-side-menu": {
+      "id": "navigation-side-menu",
+      "path": "./src/stories/navigation/side-menu.stories.tsx",
+      "name": "SideNav",
+      "description": "Menu lateral: grupos de páginas separados por uma linha. Fica dentro de um <nav>.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SideNav",
+        "exportName": "SideNav",
+        "filePath": "src/components/ui/nav-list.tsx",
+        "props": {
+          "groups": {
+            "name": "groups",
+            "required": true,
+            "type": {
+              "name": "{ title?: string | undefined; items: NavEntry[]; }[]",
+              "element": {
+                "name": "{ title?: string | undefined; items: NavEntry[]; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/nav-list.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/nav-list.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "groups": {
+          "name": "groups",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ title?: string | undefined; items: NavEntry[]; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ title?: string | undefined; items: NavEntry[]; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ title?: string | undefined; items: NavEntry[]; }[]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "components": {
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "path": "./src/stories/navigation/tabs.stories.tsx",
+      "name": "Tabs",
+      "description": "Abas de uma página. O conteúdo fica em um elemento com id \"painel-da-aba\", role=\"tabpanel\" e aria-labelledby={`aba-${valor}`}.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tabs",
+        "exportName": "Tabs",
+        "filePath": "src/components/ui/tabs.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/tabs.tsx"
+              }
+            ]
+          },
+          "tabs": {
+            "name": "tabs",
+            "required": true,
+            "type": {
+              "name": "{ value: T; label: string; count?: string | undefined; }[]",
+              "element": {
+                "name": "{ value: T; label: string; count?: string | undefined; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/tabs.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string",
+              "declared": "T"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/tabs.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: T) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/tabs.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T extends string"
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tabs": {
+          "name": "tabs",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ value: T; label: string; count?: string | undefined; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ value: T; label: string; count?: string | undefined; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: T; label: string; count?: string | undefined; }[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: T) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: T) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

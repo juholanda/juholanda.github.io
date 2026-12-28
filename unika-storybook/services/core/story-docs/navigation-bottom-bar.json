@@ -1,0 +1,21 @@
+{
+  "components": {
+    "navigation-bottom-bar": {
+      "id": "navigation-bottom-bar",
+      "name": "BottomNav",
+      "path": "./src/stories/navigation/bottom-bar.stories.tsx",
+      "import": "import { BottomNav } from '@/components/ui/nav-list';",
+      "stories": {
+        "navigation-bottom-bar--example": {
+          "id": "navigation-bottom-bar--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex h-96 max-w-sm flex-col justify-end overflow-hidden rounded-md border border-sand bg-cream\">\n      <nav aria-label={t(\"Panel\", \"Painel\")}>\n        <BottomNav\n          moreLabel={t(\"More\", \"Mais\")}\n          items={[{ href: \"#today\", label: t(\"Today\", \"Hoje\"), icon: Sun, current: true }, { href: \"#contacts\", label: t(\"Contacts\", \"Contatos\"), icon: Inbox }, { href: \"#calendar\", label: t(\"Calendar\", \"Agenda\"), icon: CalendarDays }, { href: \"#homes\", label: t(\"Homes\", \"Imóveis\"), icon: Building2 }]}\n          more={[{ href: \"#reports\", label: t(\"Reports\", \"Relatórios\"), icon: BarChart3 }, { href: \"#team\", label: t(\"Team\", \"Equipe\"), icon: Users }]}\n        />\n      </nav>\n    </div>\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex h-96 max-w-sm flex-col justify-end overflow-hidden rounded-md border border-sand bg-cream\">\n      <nav aria-label={t(\"Panel\", \"Painel\")}>\n        <BottomNav\n          moreLabel={t(\"More\", \"Mais\")}\n          items={[{ href: \"#today\", label: t(\"Today\", \"Hoje\"), icon: Sun, current: true }, { href: \"#contacts\", label: t(\"Contacts\", \"Contatos\"), icon: Inbox }, { href: \"#calendar\", label: t(\"Calendar\", \"Agenda\"), icon: CalendarDays }, { href: \"#homes\", label: t(\"Homes\", \"Imóveis\"), icon: Building2 }]}\n          more={[{ href: \"#reports\", label: t(\"Reports\", \"Relatórios\"), icon: BarChart3 }, { href: \"#team\", label: t(\"Team\", \"Equipe\"), icon: Users }]}\n        />\n      </nav>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

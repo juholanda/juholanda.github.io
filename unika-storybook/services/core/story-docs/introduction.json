@@ -1,0 +1,61 @@
+{
+  "components": {
+    "introduction": {
+      "id": "introduction",
+      "name": "Introduction",
+      "path": "./src/stories/introduction.stories.tsx",
+      "import": "import {\n  AccessibilityPage,\n  ComponentListPage,\n  DocumentationPage,\n  ScreensPage,\n  WritingPage,\n} from './introduction/pages';\nimport { Badge } from '@/components/ui/badge';\nimport { Button } from '@/components/ui/button';\nimport { Input } from '@/components/ui/input';\nimport { Page, Section } from './kit';",
+      "stories": {
+        "introduction--welcome": {
+          "id": "introduction--welcome",
+          "name": "Welcome",
+          "snippet": "const Welcome = () => <Intro />;",
+          "template": [
+            "const Welcome = () => <Intro />;"
+          ]
+        },
+        "introduction--component-list": {
+          "id": "introduction--component-list",
+          "name": "Component list",
+          "snippet": "const ComponentList = () => <ComponentListPage />;",
+          "template": [
+            "const ComponentList = () => <ComponentListPage />;"
+          ]
+        },
+        "introduction--screens": {
+          "id": "introduction--screens",
+          "name": "Where each one is used",
+          "snippet": "const Screens = () => <ScreensPage />;",
+          "template": [
+            "const Screens = () => <ScreensPage />;"
+          ]
+        },
+        "introduction--documentation": {
+          "id": "introduction--documentation",
+          "name": "How it is documented",
+          "snippet": "const Documentation = () => <DocumentationPage />;",
+          "template": [
+            "const Documentation = () => <DocumentationPage />;"
+          ]
+        },
+        "introduction--accessibility": {
+          "id": "introduction--accessibility",
+          "name": "Accessibility",
+          "snippet": "const Accessibility = () => <AccessibilityPage />;",
+          "template": [
+            "const Accessibility = () => <AccessibilityPage />;"
+          ]
+        },
+        "introduction--writing": {
+          "id": "introduction--writing",
+          "name": "Writing",
+          "snippet": "const Writing = () => <WritingPage />;",
+          "template": [
+            "const Writing = () => <WritingPage />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

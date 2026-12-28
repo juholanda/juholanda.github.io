@@ -1,0 +1,501 @@
+{
+  "components": {
+    "data-table": {
+      "id": "data-table",
+      "path": "./src/stories/data/table.stories.tsx",
+      "name": "Table",
+      "description": "Tabela simples. A primeira coluna é o nome da linha. Em tela estreita ela rola de lado, dentro da própria caixa.\nOrdenar e selecionar são opcionais: quem usa guarda o estado (ver SortableTable).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Table",
+        "exportName": "Table",
+        "filePath": "src/components/ui/table.tsx",
+        "props": {
+          "caption": {
+            "name": "caption",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          },
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "Column<T>[]",
+              "element": {
+                "name": "Column<T>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "T[]",
+              "element": {
+                "name": "T"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          },
+          "rowKey": {
+            "name": "rowKey",
+            "required": true,
+            "type": {
+              "name": "(row: T) => string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          },
+          "sort": {
+            "name": "sort",
+            "required": false,
+            "type": {
+              "name": "Sort | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          },
+          "onSort": {
+            "name": "onSort",
+            "required": false,
+            "type": {
+              "name": "(key: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          },
+          "selection": {
+            "name": "selection",
+            "required": false,
+            "type": {
+              "name": "{ selected: string[]; onChange: (keys: string[]) => void; allLabel: string; rowLabel: (row: T) => string; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/table.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T"
+      },
+      "subcomponents": {
+        "SortableTable": {
+          "name": "SortableTable",
+          "path": "./src/components/ui/sortable-table.tsx",
+          "description": "Tabela que guarda a ordenação: clicar no nome da coluna ordena, clicar de novo inverte.",
+          "import": "import { SortableTable } from '@/components/ui/sortable-table';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "SortableTable",
+            "exportName": "SortableTable",
+            "filePath": "src/components/ui/sortable-table.tsx",
+            "props": {
+              "caption": {
+                "name": "caption",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/table.tsx"
+                  }
+                ]
+              },
+              "columns": {
+                "name": "columns",
+                "required": true,
+                "type": {
+                  "name": "Column<T>[]",
+                  "element": {
+                    "name": "Column<T>"
+                  }
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/table.tsx"
+                  }
+                ]
+              },
+              "rows": {
+                "name": "rows",
+                "required": true,
+                "type": {
+                  "name": "T[]",
+                  "element": {
+                    "name": "T"
+                  }
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/table.tsx"
+                  }
+                ]
+              },
+              "rowKey": {
+                "name": "rowKey",
+                "required": true,
+                "type": {
+                  "name": "(row: T) => string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/table.tsx"
+                  }
+                ]
+              },
+              "selection": {
+                "name": "selection",
+                "required": false,
+                "type": {
+                  "name": "{ selected: string[]; onChange: (keys: string[]) => void; allLabel: string; rowLabel: (row: T) => string; }"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/table.tsx"
+                  }
+                ]
+              },
+              "className": {
+                "name": "className",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/table.tsx"
+                  }
+                ]
+              },
+              "defaultSort": {
+                "name": "defaultSort",
+                "required": false,
+                "type": {
+                  "name": "Sort | null | undefined"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "null"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/sortable-table.tsx"
+                  }
+                ]
+              }
+            },
+            "typeParams": "T"
+          },
+          "argTypes": {
+            "caption": {
+              "name": "caption",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "columns": {
+              "name": "columns",
+              "description": "",
+              "type": {
+                "required": true,
+                "raw": "Column<T>[]",
+                "name": "array",
+                "value": {
+                  "name": "other",
+                  "value": "Column<T>"
+                }
+              },
+              "table": {
+                "type": {
+                  "summary": "Column<T>[]"
+                }
+              }
+            },
+            "rows": {
+              "name": "rows",
+              "description": "",
+              "type": {
+                "required": true,
+                "raw": "T[]",
+                "name": "array",
+                "value": {
+                  "name": "other",
+                  "value": "T"
+                }
+              },
+              "table": {
+                "type": {
+                  "summary": "T[]"
+                }
+              }
+            },
+            "rowKey": {
+              "name": "rowKey",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "function",
+                "value": "(row: T) => string"
+              },
+              "table": {
+                "type": {
+                  "summary": "(row: T) => string"
+                }
+              }
+            },
+            "selection": {
+              "name": "selection",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "{ selected: string[]; onChange: (keys: string[]) => void; allLabel: string; rowLabel: (row: T) => string; }"
+              },
+              "table": {
+                "type": {
+                  "summary": "{ selected: string[]; onChange: (keys: string[]) => void; allLabel: string; rowLabel: (row: T) => string; }"
+                }
+              }
+            },
+            "className": {
+              "name": "className",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "defaultSort": {
+              "name": "defaultSort",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "Sort | null | undefined"
+              },
+              "table": {
+                "type": {
+                  "summary": "Sort | null | undefined"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "caption": {
+          "name": "caption",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "columns": {
+          "name": "columns",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "Column<T>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "Column<T>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "Column<T>[]"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "T"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "T[]"
+            }
+          }
+        },
+        "rowKey": {
+          "name": "rowKey",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(row: T) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(row: T) => string"
+            }
+          }
+        },
+        "sort": {
+          "name": "sort",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Sort | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Sort | null | undefined"
+            }
+          }
+        },
+        "onSort": {
+          "name": "onSort",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(key: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(key: string) => void"
+            }
+          }
+        },
+        "selection": {
+          "name": "selection",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ selected: string[]; onChange: (keys: string[]) => void; allLabel: string; rowLabel: (row: T) => string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ selected: string[]; onChange: (keys: string[]) => void; allLabel: string; rowLabel: (row: T) => string; }"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "navigation-top-menu": {
+      "id": "navigation-top-menu",
+      "name": "Topmenu",
+      "path": "./src/stories/navigation/top-menu.stories.tsx",
+      "import": "import { Header } from '@/components/layout/header';",
+      "stories": {
+        "navigation-top-menu--example": {
+          "id": "navigation-top-menu--example",
+          "name": "Example",
+          "snippet": "const Example = () => (\n  <div className=\"min-h-[40rem] bg-cream\">\n    <Header />\n  </div>\n);",
+          "template": [
+            "const Example = () => (\n  <div className=\"min-h-[40rem] bg-cream\">\n    <Header />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

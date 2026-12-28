@@ -1,0 +1,14 @@
+{
+  "components": {
+    "patterns-panel-layout": {
+      "id": "patterns-panel-layout",
+      "path": "./src/stories/patterns/panel-layout.stories.tsx",
+      "name": "Panellayout",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/patterns/panel-layout.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/stories/patterns/panel-layout.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/nextjs-vite\";\nimport { Building2, CalendarDays, Inbox, Sun } from \"lucide-react\";\nimport { SideNav } from \"@/components/ui/nav-list\";\nimport { Skeleton, SkeletonList, SkeletonStats } from \"@/components/ui/skeleton\";\nimport { useT } from \"../kit\";\n\nconst meta: Meta = {\n  title: \"Patterns/Panel layout\",\n  parameters: { controls: { disable: true } },\n};\nexport default meta;\n\nexport const Example: StoryObj = {\n  render: function Render() {\n    const t = useT();\n    return (\n      <div className=\"flex min-h-[36rem] overflow-hidden rounded-md border border-sand bg-cream\">\n        <nav aria-label={t(\"Panel\", \"Painel\")} className=\"hidden w-56 shrink-0 border-r border-sand bg-white p-4 md:block\">\n          <SideNav groups={[{ items: [{ href: \"#1\", label: t(\"Today\", \"Hoje\"), icon: Sun, current: true }, { href: \"#2\", label: t(\"Contacts\", \"Contatos\"), icon: Inbox }, { href: \"#3\", label: t(\"Calendar\", \"Agenda\"), icon: CalendarDays }, { href: \"#4\", label: t(\"Homes\", \"Imóveis\"), icon: Building2 }] }]} />\n        </nav>\n        <div className=\"flex min-w-0 flex-1 flex-col gap-6 p-5 md:p-8\">\n          <div className=\"flex items-center justify-between gap-4\">\n            <p className=\"font-display text-2xl font-semibold\">{t(\"Page title\", \"Título da página\")}</p>\n            <Skeleton className=\"h-10 w-32\" />\n          </div>\n          <SkeletonStats />\n          <SkeletonList rows={4} />\n        </div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "components": {
+    "data-calendar": {
+      "id": "data-calendar",
+      "path": "./src/stories/data/calendar.stories.tsx",
+      "name": "Calendar",
+      "description": "Mês com bolinhas nos dias que têm compromisso. Datas em texto \"2026-12-28\", meses em \"2026-12\".",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Calendar",
+        "exportName": "Calendar",
+        "filePath": "src/components/ui/calendar.tsx",
+        "props": {
+          "month": {
+            "name": "month",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "today": {
+            "name": "today",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(day: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "marks": {
+            "name": "marks",
+            "required": false,
+            "type": {
+              "name": "(day: string) => CalendarMark[]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "describe": {
+            "name": "describe",
+            "required": false,
+            "type": {
+              "name": "(day: string) => string | undefined"
+            },
+            "description": "Completa o nome do dia para o leitor de tela. Ex.: \"2 compromissos\".",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "monthHref": {
+            "name": "monthHref",
+            "required": false,
+            "type": {
+              "name": "(month: string) => string"
+            },
+            "description": "Troca de mês por link (a página carrega o mês) ou por função.",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "onMonthChange": {
+            "name": "onMonthChange",
+            "required": false,
+            "type": {
+              "name": "(month: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "locale": {
+            "name": "locale",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"pt-BR\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "labels": {
+            "name": "labels",
+            "required": false,
+            "type": {
+              "name": "{ previous: string; next: string; days: string; }"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "{ previous: \"Mês anterior\", next: \"Próximo mês\", days: \"Dias de\" }"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/calendar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "month": {
+          "name": "month",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "today": {
+          "name": "today",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(day: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(day: string) => void"
+            }
+          }
+        },
+        "marks": {
+          "name": "marks",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(day: string) => CalendarMark[]"
+          },
+          "table": {
+            "type": {
+              "summary": "(day: string) => CalendarMark[]"
+            }
+          }
+        },
+        "describe": {
+          "name": "describe",
+          "description": "Completa o nome do dia para o leitor de tela. Ex.: \"2 compromissos\".",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(day: string) => string | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "(day: string) => string | undefined"
+            }
+          }
+        },
+        "monthHref": {
+          "name": "monthHref",
+          "description": "Troca de mês por link (a página carrega o mês) ou por função.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(month: string) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(month: string) => string"
+            }
+          }
+        },
+        "onMonthChange": {
+          "name": "onMonthChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(month: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(month: string) => void"
+            }
+          }
+        },
+        "locale": {
+          "name": "locale",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"pt-BR\""
+            }
+          }
+        },
+        "labels": {
+          "name": "labels",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ previous: string; next: string; days: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ previous: string; next: string; days: string; }"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  previous: 'Mês anterior',\n  next: 'Próximo mês',\n  days: 'Dias de'\n}"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

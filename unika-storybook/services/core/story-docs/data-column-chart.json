@@ -1,0 +1,21 @@
+{
+  "components": {
+    "data-column-chart": {
+      "id": "data-column-chart",
+      "name": "ColumnChart",
+      "path": "./src/stories/data/column-chart.stories.tsx",
+      "import": "import { Card } from '@/components/ui/card';\nimport { ColumnChart } from '@/components/ui/column-chart';\nimport { Trend } from '@/components/ui/trend';",
+      "stories": {
+        "data-column-chart--example": {
+          "id": "data-column-chart--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const values = [3, 5, 2, 6, 4, 8, 0, 7];\n  return (\n    <Card className=\"max-w-2xl\" title={t(\"Contacts by week\", \"Contatos por semana\")} action={<Trend change={4} text={t(\"4 more than before\", \"4 a mais que antes\")} />}>\n      <ColumnChart caption={t(\"Contacts by week\", \"Contatos por semana\")} labelPrefix={t(\"Week\", \"Semana\")} items={values.map((value, i) => ({ id: String(i), label: String(i + 1), value }))} />\n    </Card>\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const values = [3, 5, 2, 6, 4, 8, 0, 7];\n  return (\n    <Card className=\"max-w-2xl\" title={t(\"Contacts by week\", \"Contatos por semana\")} action={<Trend change={4} text={t(\"4 more than before\", \"4 a mais que antes\")} />}>\n      <ColumnChart caption={t(\"Contacts by week\", \"Contatos por semana\")} labelPrefix={t(\"Week\", \"Semana\")} items={values.map((value, i) => ({ id: String(i), label: String(i + 1), value }))} />\n    </Card>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

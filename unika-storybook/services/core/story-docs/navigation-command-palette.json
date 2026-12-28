@@ -1,0 +1,21 @@
+{
+  "components": {
+    "navigation-command-palette": {
+      "id": "navigation-command-palette",
+      "name": "CommandPalette",
+      "path": "./src/stories/navigation/command-palette.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { CommandPalette } from '@/components/ui/command-palette';",
+      "stories": {
+        "navigation-command-palette--example": {
+          "id": "navigation-command-palette--example",
+          "name": "Example",
+          "snippet": "const Example = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const [last, setLast] = useState(\"\");\n  const go = (label: string) => ({ id: label, label, onSelect: () => setLast(label) });\n  return (\n    <div className=\"flex flex-col items-start gap-3\">\n      <Button variant=\"outline\" onClick={() => setOpen(true)}>{t(\"Quick search\", \"Busca rápida\")}</Button>\n      <p aria-live=\"polite\" className=\"text-sm text-muted\">{last}</p>\n      <CommandPalette\n        open={open}\n        onClose={() => setOpen(false)}\n        label={t(\"Quick search\", \"Busca rápida\")}\n        placeholder={t(\"Go to a page or start something\", \"Ir para uma página ou começar algo\")}\n        emptyText={t(\"Nothing found.\", \"Nada encontrado.\")}\n        groups={[\n          { title: t(\"Pages\", \"Páginas\"), items: [{ ...go(t(\"Contacts\", \"Contatos\")), icon: Inbox }, { ...go(t(\"Calendar\", \"Agenda\")), icon: CalendarDays }, { ...go(t(\"Homes\", \"Imóveis\")), icon: Building2 }] },\n          { title: t(\"Actions\", \"Ações\"), items: [{ ...go(t(\"New contact\", \"Novo contato\")), icon: UserPlus }] },\n        ]}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Example = function Render() {\n  const t = useT();\n  const [open, setOpen] = useState(false);\n  const [last, setLast] = useState(\"\");\n  const go = (label: string) => ({ id: label, label, onSelect: () => setLast(label) });\n  return (\n    <div className=\"flex flex-col items-start gap-3\">\n      <Button variant=\"outline\" onClick={() => setOpen(true)}>{t(\"Quick search\", \"Busca rápida\")}</Button>\n      <p aria-live=\"polite\" className=\"text-sm text-muted\">{last}</p>\n      <CommandPalette\n        open={open}\n        onClose={() => setOpen(false)}\n        label={t(\"Quick search\", \"Busca rápida\")}\n        placeholder={t(\"Go to a page or start something\", \"Ir para uma página ou começar algo\")}\n        emptyText={t(\"Nothing found.\", \"Nada encontrado.\")}\n        groups={[\n          { title: t(\"Pages\", \"Páginas\"), items: [{ ...go(t(\"Contacts\", \"Contatos\")), icon: Inbox }, { ...go(t(\"Calendar\", \"Agenda\")), icon: CalendarDays }, { ...go(t(\"Homes\", \"Imóveis\")), icon: Building2 }] },\n          { title: t(\"Actions\", \"Ações\"), items: [{ ...go(t(\"New contact\", \"Novo contato\")), icon: UserPlus }] },\n        ]}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

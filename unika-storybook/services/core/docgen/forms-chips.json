@@ -1,0 +1,244 @@
+{
+  "components": {
+    "forms-chips": {
+      "id": "forms-chips",
+      "path": "./src/stories/forms/chips.stories.tsx",
+      "name": "ChipGroup",
+      "description": "Grupo de chips com seleção única (ex.: quartos 1+, 2+, 3+).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ChipGroup",
+        "exportName": "ChipGroup",
+        "filePath": "src/components/ui/chip.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/chip.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "{ value: T; label: string; }[]",
+              "element": {
+                "name": "{ value: T; label: string; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/chip.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string | null",
+              "declared": "T | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/chip.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(value: T | null) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/chip.tsx"
+              }
+            ]
+          },
+          "allowEmpty": {
+            "name": "allowEmpty",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/chip.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T extends string"
+      },
+      "subcomponents": {
+        "FilterChip": {
+          "name": "FilterChip",
+          "path": "./src/components/ui/chip.tsx",
+          "description": "Botão de filtro alternável (ex.: \"3 quartos\").",
+          "import": "import { FilterChip } from '@/components/ui/chip';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "FilterChip",
+            "exportName": "FilterChip",
+            "filePath": "src/components/ui/chip.tsx",
+            "props": {
+              "selected": {
+                "name": "selected",
+                "required": true,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/chip.tsx"
+                  }
+                ]
+              }
+            },
+            "hiddenProps": [
+              {
+                "fileName": "node_modules/@types/react/index.d.ts",
+                "types": [
+                  "DOMAttributes",
+                  "HTMLAttributes",
+                  "AriaAttributes",
+                  "ButtonHTMLAttributes",
+                  "Attributes",
+                  "RefAttributes"
+                ],
+                "count": 290
+              },
+              {
+                "fileName": "node_modules/next/dist/compiled/@vercel/og/types.d.ts",
+                "types": [
+                  "HTMLAttributes"
+                ],
+                "count": 1
+              }
+            ]
+          },
+          "argTypes": {
+            "selected": {
+              "name": "selected",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ value: T; label: string; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ value: T; label: string; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: T; label: string; }[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: T | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: T | null) => void"
+            }
+          }
+        },
+        "allowEmpty": {
+          "name": "allowEmpty",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

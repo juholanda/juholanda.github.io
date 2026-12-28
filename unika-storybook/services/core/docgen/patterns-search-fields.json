@@ -1,0 +1,14 @@
+{
+  "components": {
+    "patterns-search-fields": {
+      "id": "patterns-search-fields",
+      "path": "./src/stories/patterns/filters.stories.tsx",
+      "name": "Searchfields",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/patterns/filters.stories.tsx: (6:0)\n> 6 | const meta: Meta = {\n    | ^\n\n./src/stories/patterns/filters.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/nextjs-vite\";\nimport { useState } from \"react\";\nimport { LocationPicker, type LocationValue } from \"@/features/properties/location-picker\";\nimport { PriceRange } from \"@/features/properties/price-range\";\n\nconst meta: Meta = {\n  title: \"Patterns/Search fields\",\n  parameters: { controls: { disable: true } },\n};\nexport default meta;\n\nexport const Location: StoryObj = {\n  render: function Render() {\n    const [value, setValue] = useState<LocationValue>({ regions: [], places: [], location: \"\" });\n    return <div className=\"min-h-[34rem] max-w-sm\"><LocationPicker id=\"loc\" value={value} onChange={setValue} /></div>;\n  },\n};\n\nexport const Price: StoryObj = {\n  name: \"Price range\",\n  render: function Render() {\n    const [range, setRange] = useState({ min: \"500000\", max: \"300000\" });\n    return <div className=\"max-w-sm\"><PriceRange min={range.min} max={range.max} onChange={setRange} /></div>;\n  },\n};\n"
+      }
+    }
+  }
+}

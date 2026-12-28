@@ -1,0 +1,21 @@
+{
+  "components": {
+    "layout-divider": {
+      "id": "layout-divider",
+      "name": "Divider",
+      "path": "./src/stories/layout/divider.stories.tsx",
+      "import": "import { Divider } from '@/components/ui/divider';",
+      "stories": {
+        "layout-divider--examples": {
+          "id": "layout-divider--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-8\">\n      <Divider />\n      <Divider label={t(\"or\", \"ou\")} />\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-8\">\n      <Divider />\n      <Divider label={t(\"or\", \"ou\")} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

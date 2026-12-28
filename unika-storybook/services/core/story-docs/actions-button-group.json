@@ -1,0 +1,21 @@
+{
+  "components": {
+    "actions-button-group": {
+      "id": "actions-button-group",
+      "name": "ButtonGroup",
+      "path": "./src/stories/actions/button-group.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { ButtonGroup, IconButton } from '@/components/ui/icon-button';\nimport { ChevronLeft, ChevronRight, Copy, Pencil, Trash2 } from 'lucide-react';\nimport { Row } from '../kit';",
+      "stories": {
+        "actions-button-group--examples": {
+          "id": "actions-button-group--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div>\n      <Row label={t(\"With text\", \"Com texto\")}>\n        <ButtonGroup label={t(\"Listing actions\", \"Ações do imóvel\")}>\n          <Button size=\"sm\" variant=\"outline\" leadingIcon={<Pencil size={16} aria-hidden=\"true\" />}>{t(\"Edit\", \"Editar\")}</Button>\n          <Button size=\"sm\" variant=\"outline\" leadingIcon={<Copy size={16} aria-hidden=\"true\" />}>{t(\"Duplicate\", \"Duplicar\")}</Button>\n          <Button size=\"sm\" variant=\"outline\" leadingIcon={<Trash2 size={16} aria-hidden=\"true\" />}>{t(\"Delete\", \"Excluir\")}</Button>\n        </ButtonGroup>\n      </Row>\n      <Row label={t(\"Icons only\", \"Só ícones\")}>\n        <ButtonGroup label={t(\"Month\", \"Mês\")}>\n          <IconButton variant=\"outline\" label={t(\"Previous month\", \"Mês anterior\")}><ChevronLeft size={18} aria-hidden=\"true\" /></IconButton>\n          <IconButton variant=\"outline\" label={t(\"Next month\", \"Próximo mês\")}><ChevronRight size={18} aria-hidden=\"true\" /></IconButton>\n        </ButtonGroup>\n      </Row>\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  return (\n    <div>\n      <Row label={t(\"With text\", \"Com texto\")}>\n        <ButtonGroup label={t(\"Listing actions\", \"Ações do imóvel\")}>\n          <Button size=\"sm\" variant=\"outline\" leadingIcon={<Pencil size={16} aria-hidden=\"true\" />}>{t(\"Edit\", \"Editar\")}</Button>\n          <Button size=\"sm\" variant=\"outline\" leadingIcon={<Copy size={16} aria-hidden=\"true\" />}>{t(\"Duplicate\", \"Duplicar\")}</Button>\n          <Button size=\"sm\" variant=\"outline\" leadingIcon={<Trash2 size={16} aria-hidden=\"true\" />}>{t(\"Delete\", \"Excluir\")}</Button>\n        </ButtonGroup>\n      </Row>\n      <Row label={t(\"Icons only\", \"Só ícones\")}>\n        <ButtonGroup label={t(\"Month\", \"Mês\")}>\n          <IconButton variant=\"outline\" label={t(\"Previous month\", \"Mês anterior\")}><ChevronLeft size={18} aria-hidden=\"true\" /></IconButton>\n          <IconButton variant=\"outline\" label={t(\"Next month\", \"Próximo mês\")}><ChevronRight size={18} aria-hidden=\"true\" /></IconButton>\n        </ButtonGroup>\n      </Row>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

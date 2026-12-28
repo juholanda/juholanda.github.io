@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";import{r}from"./react-B8oNrKkd.js";import{C as e,S as t}from"./portal-Ce_nD_Gg.js";function i(n,r,t,i){let o=e(t);(0,a.useEffect)(()=>{n??=window;function e(n){o.current(n)}return n.addEventListener(r,e,i),()=>n.removeEventListener(r,e,i)},[n,r,i])}var a;function o(){return(o=n((()=>{a=r(),t()})))()}export{o as n,i as t};

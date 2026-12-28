@@ -1,0 +1,21 @@
+{
+  "components": {
+    "forms-chips": {
+      "id": "forms-chips",
+      "name": "ChipGroup",
+      "path": "./src/stories/forms/chips.stories.tsx",
+      "import": "import { ChipGroup, FilterChip } from '@/components/ui/chip';",
+      "stories": {
+        "forms-chips--examples": {
+          "id": "forms-chips--examples",
+          "name": "Examples",
+          "snippet": "const Examples = function Render() {\n  const t = useT();\n  const [beds, setBeds] = useState<string | null>(\"2\");\n  const [parking, setParking] = useState<string | null>(null);\n  const [launch, setLaunch] = useState(false);\n  return (\n    <div className=\"flex flex-col items-start gap-8\">\n      <ChipGroup label={t(\"Bedrooms\", \"Quartos\")} value={beds} onChange={setBeds} options={[\"1\", \"2\", \"3\", \"4\"].map((v) => ({ value: v, label: `${v}+` }))} />\n      <ChipGroup label={t(\"Parking spots\", \"Vagas\")} value={parking} onChange={setParking} options={[\"1\", \"2\", \"3\"].map((v) => ({ value: v, label: `${v}+` }))} />\n      <FilterChip selected={launch} onClick={() => setLaunch((v) => !v)}>{t(\"New launches only\", \"Só lançamentos\")}</FilterChip>\n    </div>\n  );\n};",
+          "template": [
+            "const Examples = function Render() {\n  const t = useT();\n  const [beds, setBeds] = useState<string | null>(\"2\");\n  const [parking, setParking] = useState<string | null>(null);\n  const [launch, setLaunch] = useState(false);\n  return (\n    <div className=\"flex flex-col items-start gap-8\">\n      <ChipGroup label={t(\"Bedrooms\", \"Quartos\")} value={beds} onChange={setBeds} options={[\"1\", \"2\", \"3\", \"4\"].map((v) => ({ value: v, label: `${v}+` }))} />\n      <ChipGroup label={t(\"Parking spots\", \"Vagas\")} value={parking} onChange={setParking} options={[\"1\", \"2\", \"3\"].map((v) => ({ value: v, label: `${v}+` }))} />\n      <FilterChip selected={launch} onClick={() => setLaunch((v) => !v)}>{t(\"New launches only\", \"Só lançamentos\")}</FilterChip>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

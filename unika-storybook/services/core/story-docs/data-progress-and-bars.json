@@ -1,0 +1,90 @@
+{
+  "components": {
+    "data-progress-and-bars": {
+      "id": "data-progress-and-bars",
+      "name": "ProgressBar",
+      "path": "./src/stories/data/progress.stories.tsx",
+      "import": "import { BarList, ProgressBar } from '@/components/ui/progress';",
+      "stories": {
+        "data-progress-and-bars--playground": {
+          "id": "data-progress-and-bars--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <ProgressBar\n    label=\"Documents\"\n    value={3}\n    max={5}\n    valueText=\"3 of 5\"\n    className=\"max-w-md\"\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Documents\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={5}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueText",
+              "text": "\n    valueText=\"3 of 5\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"max-w-md\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "max",
+                "valueText",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "data-progress-and-bars--progress": {
+          "id": "data-progress-and-bars--progress",
+          "name": "Progress",
+          "snippet": "const Progress = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-6\">\n      <ProgressBar label={t(\"Documents\", \"Documentos\")} value={3} max={5} valueText={t(\"3 of 5\", \"3 de 5\")} />\n      <ProgressBar label={t(\"Sending photos\", \"Enviando fotos\")} value={72} />\n      <ProgressBar label={t(\"Complete\", \"Completo\")} value={100} tone=\"bg-success\" />\n    </div>\n  );\n};",
+          "template": [
+            "const Progress = function Render() {\n  const t = useT();\n  return (\n    <div className=\"flex max-w-md flex-col gap-6\">\n      <ProgressBar label={t(\"Documents\", \"Documentos\")} value={3} max={5} valueText={t(\"3 of 5\", \"3 de 5\")} />\n      <ProgressBar label={t(\"Sending photos\", \"Enviando fotos\")} value={72} />\n      <ProgressBar label={t(\"Complete\", \"Completo\")} value={100} tone=\"bg-success\" />\n    </div>\n  );\n};"
+          ]
+        },
+        "data-progress-and-bars--bars": {
+          "id": "data-progress-and-bars--bars",
+          "name": "Bars",
+          "snippet": "const Bars = function Render() {\n  const t = useT();\n  return (\n    <div className=\"max-w-xl\">\n      <BarList label={t(\"Contacts by stage\", \"Contatos por etapa\")} rows={[{ name: t(\"New\", \"Novo\"), value: 12, tone: \"bg-stage-novo\" }, { name: t(\"Visit booked\", \"Visita marcada\"), value: 7, tone: \"bg-stage-visita\" }, { name: t(\"Offer\", \"Proposta\"), value: 4, tone: \"bg-stage-proposta\" }, { name: t(\"Closed\", \"Fechou negócio\"), value: 2, tone: \"bg-stage-fechado\" }]} />\n    </div>\n  );\n};",
+          "template": [
+            "const Bars = function Render() {\n  const t = useT();\n  return (\n    <div className=\"max-w-xl\">\n      <BarList label={t(\"Contacts by stage\", \"Contatos por etapa\")} rows={[{ name: t(\"New\", \"Novo\"), value: 12, tone: \"bg-stage-novo\" }, { name: t(\"Visit booked\", \"Visita marcada\"), value: 7, tone: \"bg-stage-visita\" }, { name: t(\"Offer\", \"Proposta\"), value: 4, tone: \"bg-stage-proposta\" }, { name: t(\"Closed\", \"Fechou negócio\"), value: 2, tone: \"bg-stage-fechado\" }]} />\n    </div>\n  );\n};"
+          ]
+        },
+        "data-progress-and-bars--unknown": {
+          "id": "data-progress-and-bars--unknown",
+          "name": "Without a known end",
+          "snippet": "const Unknown = function Render() {\n  const t = useT();\n  return <ProgressBar className=\"max-w-md\" label={t(\"Preparing the photos\", \"Preparando as fotos\")} />;\n};",
+          "template": [
+            "const Unknown = function Render() {\n  const t = useT();\n  return <ProgressBar className=\"max-w-md\" label={t(\"Preparing the photos\", \"Preparando as fotos\")} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

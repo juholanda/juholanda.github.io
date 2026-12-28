@@ -1,0 +1,14 @@
+{
+  "components": {
+    "patterns-purchase-steps": {
+      "id": "patterns-purchase-steps",
+      "path": "./src/stories/patterns/purchase-steps.stories.tsx",
+      "name": "Purchasesteps",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/stories/patterns/purchase-steps.stories.tsx: (5:0)\n> 5 | const meta: Meta = {\n    | ^\n\n./src/stories/patterns/purchase-steps.stories.tsx:\nimport type { Meta, StoryObj } from \"@storybook/nextjs-vite\";\nimport { Button } from \"@/components/ui/button\";\nimport { JourneySteps } from \"@/features/properties/category-sections\";\n\nconst meta: Meta = {\n  title: \"Patterns/Purchase steps\",\n  parameters: { controls: { disable: true } },\n};\nexport default meta;\n\nexport const Example: StoryObj = {\n  render: () => (\n    <div className=\"-mt-16 md:-mt-24\">\n      <JourneySteps title=\"Da simulação às chaves\" steps={[{ title: \"Simule\", text: \"Veja a parcela que cabe na sua renda.\" }, { title: \"Visite\", text: \"Conheça o imóvel com um corretor.\" }, { title: \"Assine\", text: \"O banco aprova e você recebe as chaves.\" }]} note=\"A ordem pode mudar conforme o imóvel.\">\n        <Button>Simular parcela</Button>\n      </JourneySteps>\n    </div>\n  ),\n};\n"
+      }
+    }
+  }
+}

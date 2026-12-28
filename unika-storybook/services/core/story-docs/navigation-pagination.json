@@ -1,0 +1,21 @@
+{
+  "components": {
+    "navigation-pagination": {
+      "id": "navigation-pagination",
+      "name": "Pagination",
+      "path": "./src/stories/navigation/pagination.stories.tsx",
+      "import": "import { Pagination } from '@/components/ui/pagination';",
+      "stories": {
+        "navigation-pagination--examples": {
+          "id": "navigation-pagination--examples",
+          "name": "Examples",
+          "snippet": "const Examples = () => (\n  <div className=\"flex flex-col items-start gap-4\">\n    <Pagination current={1} total={12} hrefFor={(p) => `#${p}`} />\n    <Pagination current={6} total={12} hrefFor={(p) => `#${p}`} />\n  </div>\n);",
+          "template": [
+            "const Examples = () => (\n  <div className=\"flex flex-col items-start gap-4\">\n    <Pagination current={1} total={12} hrefFor={(p) => `#${p}`} />\n    <Pagination current={6} total={12} hrefFor={(p) => `#${p}`} />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

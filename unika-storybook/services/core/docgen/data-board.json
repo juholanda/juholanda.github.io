@@ -1,0 +1,380 @@
+{
+  "components": {
+    "data-board": {
+      "id": "data-board",
+      "path": "./src/stories/data/board.stories.tsx",
+      "name": "Board",
+      "description": "Quadro por etapas. No celular aparece uma coluna por vez; do tablet para cima, todas, rolando de lado.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Board",
+        "exportName": "Board",
+        "filePath": "src/components/ui/board.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/board.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/board.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/board.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "BoardColumn": {
+          "name": "BoardColumn",
+          "path": "./src/components/ui/board.tsx",
+          "description": "Uma etapa do quadro. Quem usa cuida de soltar o cartão (onDragOver, onDrop).",
+          "import": "import { BoardColumn } from '@/components/ui/board';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "BoardColumn",
+            "exportName": "BoardColumn",
+            "filePath": "src/components/ui/board.tsx",
+            "props": {
+              "title": {
+                "name": "title",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/board.tsx"
+                  }
+                ]
+              },
+              "tone": {
+                "name": "tone",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "Classe de cor da etapa.",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/board.tsx"
+                  }
+                ]
+              },
+              "count": {
+                "name": "count",
+                "required": true,
+                "type": {
+                  "name": "number"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/board.tsx"
+                  }
+                ]
+              },
+              "emptyText": {
+                "name": "emptyText",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/board.tsx"
+                  }
+                ]
+              },
+              "over": {
+                "name": "over",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "Um cartão está em cima desta coluna, pronto para ser solto.",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/board.tsx"
+                  }
+                ]
+              },
+              "phoneVisible": {
+                "name": "phoneVisible",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "No celular, só a coluna escolhida fica visível.",
+                "defaultValue": {
+                  "value": "true"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/board.tsx"
+                  }
+                ]
+              }
+            },
+            "hiddenProps": [
+              {
+                "fileName": "node_modules/@types/react/index.d.ts",
+                "types": [
+                  "DOMAttributes",
+                  "HTMLAttributes",
+                  "AriaAttributes",
+                  "Attributes",
+                  "RefAttributes"
+                ],
+                "count": 279
+              },
+              {
+                "fileName": "node_modules/next/dist/compiled/@vercel/og/types.d.ts",
+                "types": [
+                  "HTMLAttributes"
+                ],
+                "count": 1
+              }
+            ]
+          },
+          "argTypes": {
+            "title": {
+              "name": "title",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "tone": {
+              "name": "tone",
+              "description": "Classe de cor da etapa.",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "count": {
+              "name": "count",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "number"
+              },
+              "table": {
+                "type": {
+                  "summary": "number"
+                }
+              }
+            },
+            "emptyText": {
+              "name": "emptyText",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "over": {
+              "name": "over",
+              "description": "Um cartão está em cima desta coluna, pronto para ser solto.",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            },
+            "phoneVisible": {
+              "name": "phoneVisible",
+              "description": "No celular, só a coluna escolhida fica visível.",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                },
+                "defaultValue": {
+                  "summary": "true"
+                }
+              }
+            }
+          }
+        },
+        "BoardCard": {
+          "name": "BoardCard",
+          "path": "./src/components/ui/board.tsx",
+          "description": "Um cartão que dá para arrastar. O arrasto é um atalho: a mesma mudança precisa existir em um menu, para o teclado e o celular.",
+          "import": "import { BoardCard } from '@/components/ui/board';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "BoardCard",
+            "exportName": "BoardCard",
+            "filePath": "src/components/ui/board.tsx",
+            "props": {
+              "dragging": {
+                "name": "dragging",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/board.tsx"
+                  }
+                ]
+              }
+            },
+            "hiddenProps": [
+              {
+                "fileName": "node_modules/@types/react/index.d.ts",
+                "types": [
+                  "DOMAttributes",
+                  "HTMLAttributes",
+                  "AriaAttributes",
+                  "Attributes",
+                  "RefAttributes"
+                ],
+                "count": 280
+              },
+              {
+                "fileName": "node_modules/next/dist/compiled/@vercel/og/types.d.ts",
+                "types": [
+                  "HTMLAttributes"
+                ],
+                "count": 1
+              }
+            ]
+          },
+          "argTypes": {
+            "dragging": {
+              "name": "dragging",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

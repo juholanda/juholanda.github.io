@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";import{t}from"./jsx-runtime-DafhyjC7.js";import{t as e}from"./cn-BSGHWyr_.js";import{n as r,t as i}from"./link-bx8fClSh.js";function a({className:n,...t}){return(0,o.jsx)(r,{className:e(`text-gold-deep underline underline-offset-4 hover:text-ink`,n),...t})}var o;function s(){return(s=n((()=>{o=t(),i()})))()}export{s as n,a as t};

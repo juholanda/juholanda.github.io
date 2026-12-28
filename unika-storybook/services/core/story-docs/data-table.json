@@ -1,0 +1,37 @@
+{
+  "components": {
+    "data-table": {
+      "id": "data-table",
+      "name": "Table",
+      "path": "./src/stories/data/table.stories.tsx",
+      "import": "import { Button } from '@/components/ui/button';\nimport { Pill } from '@/components/ui/pill';\nimport { SortableTable } from '@/components/ui/sortable-table';\nimport { Table } from '@/components/ui/table';",
+      "stories": {
+        "data-table--simple": {
+          "id": "data-table--simple",
+          "name": "Simple",
+          "snippet": "const Simple = function Render() {\n  const t = useT();\n  return <Table caption={t(\"Homes\", \"Imóveis\")} columns={useColumns()} rows={homes} rowKey={(h) => h.code} className=\"max-w-3xl\" />;\n};",
+          "template": [
+            "const Simple = function Render() {\n  const t = useT();\n  return <Table caption={t(\"Homes\", \"Imóveis\")} columns={useColumns()} rows={homes} rowKey={(h) => h.code} className=\"max-w-3xl\" />;\n};"
+          ]
+        },
+        "data-table--sorting": {
+          "id": "data-table--sorting",
+          "name": "Sorting",
+          "snippet": "const Sorting = function Render() {\n  const t = useT();\n  return <SortableTable caption={t(\"Homes\", \"Imóveis\")} columns={useColumns()} rows={homes} rowKey={(h) => h.code} defaultSort={{ key: \"price\", desc: true }} className=\"max-w-3xl\" />;\n};",
+          "template": [
+            "const Sorting = function Render() {\n  const t = useT();\n  return <SortableTable caption={t(\"Homes\", \"Imóveis\")} columns={useColumns()} rows={homes} rowKey={(h) => h.code} defaultSort={{ key: \"price\", desc: true }} className=\"max-w-3xl\" />;\n};"
+          ]
+        },
+        "data-table--selection": {
+          "id": "data-table--selection",
+          "name": "Selection",
+          "snippet": "const Selection = function Render() {\n  const t = useT();\n  const [selected, setSelected] = useState([\"EX0002\"]);\n  return (\n    <div className=\"flex max-w-3xl flex-col gap-3\">\n      <div className=\"flex min-h-9 items-center justify-between gap-3 text-sm\">\n        <span aria-live=\"polite\">{selected.length} {t(\"selected\", \"selecionados\")}</span>\n        <Button size=\"xs\" variant=\"outline\" disabled={!selected.length} onClick={() => setSelected([])}>{t(\"Clear\", \"Limpar\")}</Button>\n      </div>\n      <SortableTable\n        caption={t(\"Homes\", \"Imóveis\")}\n        columns={useColumns()}\n        rows={homes}\n        rowKey={(h) => h.code}\n        selection={{ selected, onChange: setSelected, allLabel: t(\"Select all\", \"Selecionar todos\"), rowLabel: (h) => `${t(\"Select\", \"Selecionar\")} ${h.code}` }}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Selection = function Render() {\n  const t = useT();\n  const [selected, setSelected] = useState([\"EX0002\"]);\n  return (\n    <div className=\"flex max-w-3xl flex-col gap-3\">\n      <div className=\"flex min-h-9 items-center justify-between gap-3 text-sm\">\n        <span aria-live=\"polite\">{selected.length} {t(\"selected\", \"selecionados\")}</span>\n        <Button size=\"xs\" variant=\"outline\" disabled={!selected.length} onClick={() => setSelected([])}>{t(\"Clear\", \"Limpar\")}</Button>\n      </div>\n      <SortableTable\n        caption={t(\"Homes\", \"Imóveis\")}\n        columns={useColumns()}\n        rows={homes}\n        rowKey={(h) => h.code}\n        selection={{ selected, onChange: setSelected, allLabel: t(\"Select all\", \"Selecionar todos\"), rowLabel: (h) => `${t(\"Select\", \"Selecionar\")} ${h.code}` }}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

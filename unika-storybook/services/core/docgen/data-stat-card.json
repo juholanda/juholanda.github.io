@@ -1,0 +1,329 @@
+{
+  "components": {
+    "data-stat-card": {
+      "id": "data-stat-card",
+      "path": "./src/stories/data/stat-card.stories.tsx",
+      "name": "StatCard",
+      "description": "Um número importante. Com link, o cartão inteiro leva para a lista. A etiqueta só ganha cor quando algo precisa de ação.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "StatCard",
+        "exportName": "StatCard",
+        "filePath": "src/components/ui/stat-card.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/stat-card.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/stat-card.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "LucideIcon"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/stat-card.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/stat-card.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"danger\" | \"warning\" | \"info\" | \"success\" | \"neutral\"",
+              "value": [
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"neutral\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/stat-card.tsx"
+              }
+            ]
+          },
+          "link": {
+            "name": "link",
+            "required": false,
+            "type": {
+              "name": "{ href: string; label: string; }"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/stat-card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "subcomponents": {
+        "Trend": {
+          "name": "Trend",
+          "path": "./src/components/ui/trend.tsx",
+          "description": "Quanto mudou em relação ao período anterior. A seta e o texto dizem o sentido, a cor só reforça.",
+          "import": "import { Trend } from '@/components/ui/trend';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "Trend",
+            "exportName": "Trend",
+            "filePath": "src/components/ui/trend.tsx",
+            "props": {
+              "change": {
+                "name": "change",
+                "required": true,
+                "type": {
+                  "name": "number"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/trend.tsx"
+                  }
+                ]
+              },
+              "text": {
+                "name": "text",
+                "required": true,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/trend.tsx"
+                  }
+                ]
+              },
+              "upIsGood": {
+                "name": "upIsGood",
+                "required": false,
+                "type": {
+                  "name": "boolean"
+                },
+                "description": "",
+                "defaultValue": {
+                  "value": "true"
+                },
+                "declarations": [
+                  {
+                    "name": "TypeLiteral",
+                    "fileName": "src/components/ui/trend.tsx"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "change": {
+              "name": "change",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "number"
+              },
+              "table": {
+                "type": {
+                  "summary": "number"
+                }
+              }
+            },
+            "text": {
+              "name": "text",
+              "description": "",
+              "type": {
+                "required": true,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "upIsGood": {
+              "name": "upIsGood",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "boolean"
+              },
+              "table": {
+                "type": {
+                  "summary": "boolean"
+                },
+                "defaultValue": {
+                  "summary": "true"
+                }
+              }
+            }
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "LucideIcon"
+          },
+          "table": {
+            "type": {
+              "summary": "LucideIcon"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"danger\" | \"warning\" | \"info\" | \"success\" | \"neutral\"",
+            "name": "enum",
+            "value": [
+              "danger",
+              "warning",
+              "info",
+              "success",
+              "neutral"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"danger\" | \"warning\" | \"info\" | \"success\" | \"neutral\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "link": {
+          "name": "link",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ href: string; label: string; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ href: string; label: string; }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

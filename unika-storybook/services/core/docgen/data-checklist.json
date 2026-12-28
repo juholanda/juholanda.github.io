@@ -1,0 +1,145 @@
+{
+  "components": {
+    "data-checklist": {
+      "id": "data-checklist",
+      "path": "./src/stories/data/checklist.stories.tsx",
+      "name": "Checklist",
+      "description": "O que já foi feito e o que falta para terminar algo.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Checklist",
+        "exportName": "Checklist",
+        "filePath": "src/components/ui/checklist.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/checklist.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "ChecklistItem[]",
+              "element": {
+                "name": "ChecklistItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/checklist.tsx"
+              }
+            ]
+          },
+          "doneText": {
+            "name": "doneText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "\"feito\""
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/checklist.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/checklist.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ChecklistItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ChecklistItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ChecklistItem[]"
+            }
+          }
+        },
+        "doneText": {
+          "name": "doneText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"feito\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

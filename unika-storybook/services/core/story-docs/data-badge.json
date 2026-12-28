@@ -1,0 +1,53 @@
+{
+  "components": {
+    "data-badge": {
+      "id": "data-badge",
+      "name": "Badge",
+      "path": "./src/stories/data/badge.stories.tsx",
+      "import": "import { Badge } from '@/components/ui/badge';\nimport { Row } from '../kit';",
+      "stories": {
+        "data-badge--playground": {
+          "id": "data-badge--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Badge variant=\"sale\">For sale</Badge>;",
+          "template": [
+            "const Playground = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"sale\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "For sale"
+            },
+            "</Badge>;"
+          ]
+        },
+        "data-badge--all-variants": {
+          "id": "data-badge--all-variants",
+          "name": "All Variants",
+          "snippet": "const AllVariants = function Render() {\n  const t = useT();\n  const groups: [string, [BadgeVariant, string][]][] = [\n    [t(\"Property\", \"Imóvel\"), [[\"sale\", t(\"For sale\", \"Venda\")], [\"rent\", t(\"For rent\", \"Aluguel\")], [\"launch\", t(\"New launch\", \"Lançamento\")], [\"featured\", t(\"Featured\", \"Destaque\")]]],\n    [t(\"Availability\", \"Disponibilidade\"), [[\"reserved\", t(\"Reserved\", \"Reservado\")], [\"lastUnits\", t(\"Last units\", \"Últimas unidades\")], [\"sold\", t(\"Sold\", \"Vendido\")]]],\n    [t(\"Admin panel\", \"Painel\"), [[\"success\", t(\"Published\", \"Publicado\")], [\"warning\", t(\"Draft\", \"Rascunho\")], [\"info\", t(\"New lead\", \"Novo lead\")], [\"danger\", t(\"Lost\", \"Perdido\")], [\"neutral\", t(\"You\", \"Você\")]]],\n    [t(\"Sample data\", \"Dado de exemplo\"), [[\"demo\", t(\"Demo\", \"Demonstrativo\")]]],\n  ];\n  return (\n    <div>\n      {groups.map(([label, items]) => (\n        <Row key={label} label={label}>\n          {items.map(([v, text]) => <Badge key={v} variant={v}>{text}</Badge>)}\n        </Row>\n      ))}\n    </div>\n  );\n};",
+          "template": [
+            "const AllVariants = function Render() {\n  const t = useT();\n  const groups: [string, [BadgeVariant, string][]][] = [\n    [t(\"Property\", \"Imóvel\"), [[\"sale\", t(\"For sale\", \"Venda\")], [\"rent\", t(\"For rent\", \"Aluguel\")], [\"launch\", t(\"New launch\", \"Lançamento\")], [\"featured\", t(\"Featured\", \"Destaque\")]]],\n    [t(\"Availability\", \"Disponibilidade\"), [[\"reserved\", t(\"Reserved\", \"Reservado\")], [\"lastUnits\", t(\"Last units\", \"Últimas unidades\")], [\"sold\", t(\"Sold\", \"Vendido\")]]],\n    [t(\"Admin panel\", \"Painel\"), [[\"success\", t(\"Published\", \"Publicado\")], [\"warning\", t(\"Draft\", \"Rascunho\")], [\"info\", t(\"New lead\", \"Novo lead\")], [\"danger\", t(\"Lost\", \"Perdido\")], [\"neutral\", t(\"You\", \"Você\")]]],\n    [t(\"Sample data\", \"Dado de exemplo\"), [[\"demo\", t(\"Demo\", \"Demonstrativo\")]]],\n  ];\n  return (\n    <div>\n      {groups.map(([label, items]) => (\n        <Row key={label} label={label}>\n          {items.map(([v, text]) => <Badge key={v} variant={v}>{text}</Badge>)}\n        </Row>\n      ))}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
