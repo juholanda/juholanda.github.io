@@ -1,0 +1,13 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";import{m,v}from"./iframe-BsOKL4Jg.js";import{r}from"./react-B8oNrKkd.js";import{t}from"./jsx-runtime-DafhyjC7.js";import{n as a,t as o}from"./search-BAJ3SC-5.js";import{t as s}from"./cn-BSGHWyr_.js";import{n as c,t as l}from"./text-DsuycxFS.js";import{n as u,r as d,t as f}from"./list-yOruucso.js";function p({id:n,label:m,value:v,onChange:r,placeholder:t,className:a}){return(0,i.jsxs)(`div`,{className:s(`relative w-full sm:w-80`,a),children:[(0,i.jsx)(o,{size:16,"aria-hidden":`true`,className:`pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-muted`}),(0,i.jsx)(`label`,{htmlFor:n,className:`sr-only`,children:m}),(0,i.jsx)(`input`,{id:n,type:`search`,value:v,onChange:n=>r(n.target.value),placeholder:t,className:`h-10 w-full rounded-xs border border-stone-strong bg-white pr-3 pl-9 text-sm placeholder:text-muted focus-visible:outline-2 focus-visible:outline-gold-deep control-hover`})]})}var i;function h(){return(h=n((()=>{i=t(),a()})))()}var g,_,e,y,b;function x(){return(x=n((()=>{g=t(),_=r(),d(),h(),l(),m(),e={title:`Forms/Search`,component:p,parameters:{controls:{disable:!0}}},y={render:function(){let n=v(),[m,r]=(0,_.useState)(``),t=[`Ana Lima`,`Bruno Sá`,`Célia Prado`].filter(n=>c(n).includes(c(m)));return(0,g.jsxs)(`div`,{className:`flex max-w-md flex-col gap-4`,children:[(0,g.jsx)(p,{id:`s`,label:n(`Search contact`,`Buscar contato`),placeholder:n(`Search by name`,`Buscar por nome`),value:m,onChange:r}),t.length>0?(0,g.jsx)(f,{label:n(`Contacts`,`Contatos`),children:t.map(n=>(0,g.jsx)(u,{title:n},n))}):(0,g.jsx)(`p`,{className:`text-sm text-muted`,children:n(`Nobody with that name.`,`Ninguém com esse nome.`)})]})}},b=[`Example`],y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{
+  render: function Render() {
+    const t = useT();
+    const [q, setQ] = useState("");
+    const people = ["Ana Lima", "Bruno Sá", "Célia Prado"].filter((p) => normalizeText(p).includes(normalizeText(q)));
+    return (
+      <div className="flex max-w-md flex-col gap-4">
+        <SearchInput id="s" label={t("Search contact", "Buscar contato")} placeholder={t("Search by name", "Buscar por nome")} value={q} onChange={setQ} />
+        {people.length > 0 ? <List label={t("Contacts", "Contatos")}>{people.map((p) => <ListItem key={p} title={p} />)}</List> : <p className="text-sm text-muted">{t("Nobody with that name.", "Ninguém com esse nome.")}</p>}
+      </div>
+    );
+  },
+}`,...y.parameters?.docs?.source}}}})))()}x();export{y as Example,b as __namedExportsOrder,e as default};

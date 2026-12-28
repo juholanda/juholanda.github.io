@@ -1,6 +1,0 @@
-import{n}from"./rolldown-runtime-ltQkTZr0.js";import{f as r,m as e}from"./iframe-uKTAvLB_.js";import{t}from"./jsx-runtime-DafhyjC7.js";import{n as i,t as a}from"./copy-button-BzIRlEek.js";var o,s,c,l;function u(){return(u=n((()=>{o=t(),i(),r(),s={title:`Actions/Copy button`,component:a,parameters:{controls:{disable:!0}}},c={render:function(){let n=e();return(0,o.jsx)(a,{value:`https://example.com/list`,label:n(`Copy link`,`Copiar link`),copiedLabel:n(`Link copied`,`Link copiado`),errorLabel:n(`Could not copy`,`Não deu para copiar`)})}},l=[`Example`],c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{
-  render: function Render() {
-    const t = useT();
-    return <CopyButton value="https://example.com/list" label={t("Copy link", "Copiar link")} copiedLabel={t("Link copied", "Link copiado")} errorLabel={t("Could not copy", "Não deu para copiar")} />;
-  },
-}`,...c.parameters?.docs?.source}}}})))()}u();export{c as Example,l as __namedExportsOrder,s as default};

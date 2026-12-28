@@ -623,3 +623,6 @@ html.capa .bar{--w:255 255 255;--fdr:3 3 4;--acr:255 178 122;--inv:#0b0b0d;--sob
 /* ferramentas do case: logo e nome */
 #caso .sheet .chips{gap:10px}#caso .sheet .chips .lf{display:inline-flex;align-items:center;gap:9px;padding:8px 14px 8px 11px}.lf svg{width:18px;height:18px;flex:none}
 .fm{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.fm .lf{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}.fm .lf svg{width:16px;height:16px}
+
+@media(max-width:900px){.work.top[data-c=designsystems] .txt h1:has(.subt){font-size:clamp(2.4rem,13vw,7rem)}}
+@media(max-width:360px){.deck [data-id=designsystems] .txt h3:has(.subt){font-size:2.1rem}.next[href*=designsystems] b{font-size:2rem}}

@@ -1,1 +1,0 @@
-import{n}from"./rolldown-runtime-ltQkTZr0.js";import{i,r}from"./proxy-BwBAmZHo.js";function e(){return i()?{duration:0}:{duration:a.base,ease:t}}var t,a;function o(){return(o=n((()=>{r(),t=[.22,1,.36,1],a={fast:.15,base:.25,slow:.5}})))()}export{e as i,o as n,a as r,t};

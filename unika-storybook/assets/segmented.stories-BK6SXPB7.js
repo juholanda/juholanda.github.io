@@ -1,0 +1,19 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";import{m,v}from"./iframe-BsOKL4Jg.js";import{r}from"./react-B8oNrKkd.js";import{t}from"./jsx-runtime-DafhyjC7.js";import{n as a,t as o}from"./proxy-vqRdaJUw.js";import{t as s}from"./cn-BSGHWyr_.js";import{i,n as l}from"./motion-RJT64Urj.js";import{n as u,t as d}from"./segmented-_5BE8SH0.js";function f({label:n,options:m,value:v,onChange:r,className:t}){let o=(0,c.useId)(),l=i();return(0,p.jsx)(`div`,{role:`group`,"aria-label":n,className:s(`inline-flex rounded-xs bg-sand p-1`,t),children:m.map(n=>(0,p.jsxs)(`button`,{type:`button`,"aria-pressed":v===n.value,onClick:()=>r(n.value),className:s(`relative h-8 rounded-[6px] px-3 text-sm font-semibold transition-colors`,v===n.value?`text-ink`:`text-ink-soft hover:text-ink`),children:[v===n.value&&(0,p.jsx)(a.span,{layoutId:o,transition:l,"aria-hidden":`true`,className:`absolute inset-0 rounded-[6px] bg-white shadow-xs`}),(0,p.jsxs)(`span`,{className:`relative`,children:[n.label,n.count!==void 0&&(0,p.jsxs)(`span`,{className:`font-medium text-muted`,children:[` (`,n.count,`)`]})]})]},n.value))})}var p,c;function h(){return(h=n((()=>{p=t(),o(),c=r(),l()})))()}var g,_,e,y,b,x;function S(){return(S=n((()=>{g=t(),_=r(),u(),h(),m(),e={title:`Forms/Segmented`,component:d,subcomponents:{ToggleGroup:f},parameters:{controls:{disable:!0}}},y={render:function(){let n=v(),[m,r]=(0,_.useState)(`venda`),t=[{value:`venda`,label:n(`Buy`,`Comprar`)},{value:`aluguel`,label:n(`Rent`,`Alugar`)}];return(0,g.jsxs)(`div`,{className:`grid max-w-3xl gap-6 md:grid-cols-2`,children:[(0,g.jsx)(`div`,{className:`py-6`,children:(0,g.jsx)(d,{label:n(`Purpose`,`Finalidade`),value:m,onChange:r,options:t})}),(0,g.jsx)(`div`,{className:`rounded-sm bg-onyx p-6`,children:(0,g.jsx)(d,{tone:`dark`,label:n(`Purpose, on dark`,`Finalidade, no escuro`),value:m,onChange:r,options:t})})]})}},b={render:function(){let n=v(),[m,r]=(0,_.useState)(`all`);return(0,g.jsx)(f,{label:n(`Filter by status`,`Filtrar por situação`),value:m,onChange:r,options:[{value:`all`,label:n(`All`,`Todos`),count:24},{value:`live`,label:n(`Live`,`No site`),count:18},{value:`draft`,label:n(`Drafts`,`Rascunhos`),count:6}]})}},x=[`Mode`,`Toggle`],y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{
+  render: function Render() {
+    const t = useT();
+    const [value, setValue] = useState<"venda" | "aluguel">("venda");
+    const options = [{ value: "venda" as const, label: t("Buy", "Comprar") }, { value: "aluguel" as const, label: t("Rent", "Alugar") }];
+    return (
+      <div className="grid max-w-3xl gap-6 md:grid-cols-2">
+        <div className="py-6"><Segmented label={t("Purpose", "Finalidade")} value={value} onChange={setValue} options={options} /></div>
+        <div className="rounded-sm bg-onyx p-6"><Segmented tone="dark" label={t("Purpose, on dark", "Finalidade, no escuro")} value={value} onChange={setValue} options={options} /></div>
+      </div>
+    );
+  },
+}`,...y.parameters?.docs?.source}}},b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`{
+  render: function Render() {
+    const t = useT();
+    const [value, setValue] = useState("all");
+    return <ToggleGroup label={t("Filter by status", "Filtrar por situação")} value={value} onChange={setValue} options={[{ value: "all", label: t("All", "Todos"), count: 24 }, { value: "live", label: t("Live", "No site"), count: 18 }, { value: "draft", label: t("Drafts", "Rascunhos"), count: 6 }]} />;
+  },
+}`,...b.parameters?.docs?.source}}}})))()}S();export{y as Mode,b as Toggle,x as __namedExportsOrder,e as default};

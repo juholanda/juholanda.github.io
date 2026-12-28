@@ -4,8 +4,16 @@
       "id": "foundations",
       "name": "Foundations",
       "path": "./src/stories/foundations.stories.tsx",
-      "import": "import { GridPage } from './foundations/grid';\nimport { IconsPage } from './foundations/icons';\nimport { MotionPage } from './foundations/motion';\nimport { Page, Section } from './kit';",
+      "import": "import { ColorsPage } from './foundations/colors';\nimport { GridPage } from './foundations/grid';\nimport { IconsPage } from './foundations/icons';\nimport { MotionPage } from './foundations/motion';\nimport { ShapePage } from './foundations/shape';\nimport { TokensPage } from './foundations/tokens';\nimport { TypographyPage } from './foundations/typography';",
       "stories": {
+        "foundations--tokens": {
+          "id": "foundations--tokens",
+          "name": "Tokens",
+          "snippet": "const Tokens = () => <TokensPage />;",
+          "template": [
+            "const Tokens = () => <TokensPage />;"
+          ]
+        },
         "foundations--colors": {
           "id": "foundations--colors",
           "name": "Colors",

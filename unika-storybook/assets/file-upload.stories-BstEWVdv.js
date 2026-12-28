@@ -1,0 +1,17 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";import{m,v}from"./iframe-BsOKL4Jg.js";import{r}from"./react-B8oNrKkd.js";import{t}from"./jsx-runtime-DafhyjC7.js";import{n as a,t as o}from"./upload-CNI-ls4p.js";import{t as s}from"./cn-BSGHWyr_.js";function c({text:n,buttonLabel:m,hint:v,icon:r,accept:t,multiple:a,disabled:c,busyText:d,onFiles:f,className:p}){let[i,h]=(0,u.useState)(!1);return(0,l.jsxs)(`div`,{onDragOver:n=>{n.preventDefault(),h(!0)},onDragLeave:()=>h(!1),onDrop:n=>{n.preventDefault(),h(!1),c||f([...n.dataTransfer.files])},className:s(`flex flex-col items-center gap-3 rounded-sm border-2 border-dashed px-4 py-8 text-center transition-colors`,i?`border-gold-deep bg-sand/60`:`border-stone`,p),children:[(0,l.jsx)(`span`,{"aria-hidden":`true`,className:`text-gold-deep`,children:r??(0,l.jsx)(o,{size:28})}),d?(0,l.jsx)(`p`,{className:`text-sm font-medium`,"aria-live":`polite`,children:d}):(0,l.jsxs)(l.Fragment,{children:[(0,l.jsx)(`p`,{className:`text-sm text-ink-soft`,children:n}),(0,l.jsxs)(`label`,{className:s(`rounded-xs bg-gold-deep px-4 py-2.5 text-sm font-semibold text-white focus-within:outline-3 focus-within:outline-offset-2 focus-within:outline-gold-deep`,c?`opacity-50`:`cursor-pointer hover:bg-ink`),children:[m,(0,l.jsx)(`input`,{type:`file`,accept:t,multiple:a,disabled:c,className:`sr-only`,onChange:n=>{let m=[...n.target.files??[]];n.target.value=``,f(m)}})]}),v&&(0,l.jsx)(`p`,{className:`text-xs text-muted`,children:v})]})]})}var l,u;function d(){return(d=n((()=>{l=t(),a(),u=r()})))()}var f,p,i,h,g,_;function e(){return(e=n((()=>{f=t(),p=r(),d(),m(),i={title:`Forms/File upload`,component:c,parameters:{controls:{disable:!0}}},h={render:function(){let n=v(),[m,r]=(0,p.useState)([]);return(0,f.jsxs)(`div`,{className:`max-w-xl`,children:[(0,f.jsx)(c,{multiple:!0,accept:`image/*`,text:n(`Drag photos here or`,`Arraste as fotos para cá ou`),buttonLabel:n(`Choose photos`,`Escolher fotos`),hint:n(`JPG, PNG or WebP. You can choose many.`,`JPG, PNG ou WebP. Pode escolher várias.`),onFiles:n=>r(n.map(n=>n.name))}),(0,f.jsx)(`p`,{className:`mt-3 text-sm text-ink-soft`,"aria-live":`polite`,children:m.join(`, `)})]})}},g={render:function(){let n=v();return(0,f.jsx)(c,{className:`max-w-xl`,disabled:!0,text:``,buttonLabel:``,busyText:n(`Sending 2 of 5…`,`Enviando 2 de 5…`),onFiles:()=>{}})}},_=[`Default`,`Sending`],h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`{
+  render: function Render() {
+    const t = useT();
+    const [names, setNames] = useState<string[]>([]);
+    return (
+      <div className="max-w-xl">
+        <FileUpload multiple accept="image/*" text={t("Drag photos here or", "Arraste as fotos para cá ou")} buttonLabel={t("Choose photos", "Escolher fotos")} hint={t("JPG, PNG or WebP. You can choose many.", "JPG, PNG ou WebP. Pode escolher várias.")} onFiles={(f) => setNames(f.map((x) => x.name))} />
+        <p className="mt-3 text-sm text-ink-soft" aria-live="polite">{names.join(", ")}</p>
+      </div>
+    );
+  },
+}`,...h.parameters?.docs?.source}}},g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`{
+  render: function Render() {
+    const t = useT();
+    return <FileUpload className="max-w-xl" disabled text="" buttonLabel="" busyText={t("Sending 2 of 5…", "Enviando 2 de 5…")} onFiles={() => {}} />;
+  },
+}`,...g.parameters?.docs?.source}}}})))()}e();export{h as Default,g as Sending,_ as __namedExportsOrder,i as default};

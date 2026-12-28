@@ -179,13 +179,6 @@
               "RefAttributes"
             ],
             "count": 310
-          },
-          {
-            "fileName": "node_modules/next/dist/compiled/@vercel/og/types.d.ts",
-            "types": [
-              "HTMLAttributes"
-            ],
-            "count": 1
           }
         ]
       },
@@ -312,13 +305,6 @@
                   "RefAttributes"
                 ],
                 "count": 293
-              },
-              {
-                "fileName": "node_modules/next/dist/compiled/@vercel/og/types.d.ts",
-                "types": [
-                  "HTMLAttributes"
-                ],
-                "count": 1
               }
             ]
           },
