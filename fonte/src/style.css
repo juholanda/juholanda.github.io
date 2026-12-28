@@ -619,3 +619,7 @@ html.capa .bar{--w:255 255 255;--fdr:3 3 4;--acr:255 178 122;--inv:#0b0b0d;--sob
 /* legenda longe da sombra dos celulares: o contraste caia para 3,8 */
 .ba.tri figcaption{margin-top:34px}
 .c .tro.so{max-width:40em;padding-left:clamp(18px,1.6vw,26px);box-shadow:inset 2px 0 var(--accent)}
+
+/* ferramentas do case: logo e nome */
+#caso .sheet .chips{gap:10px}#caso .sheet .chips .lf{display:inline-flex;align-items:center;gap:9px;padding:8px 14px 8px 11px}.lf svg{width:18px;height:18px;flex:none}
+.fm{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}.fm .lf{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}.fm .lf svg{width:16px;height:16px}
