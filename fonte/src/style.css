@@ -605,3 +605,17 @@ html.capa .bar{--w:255 255 255;--fdr:3 3 4;--acr:255 178 122;--inv:#0b0b0d;--sob
 @media(min-width:901px){.job.ant .antes{column-gap:clamp(32px,4.4vw,72px)}}.job.ant .antes li>*+*{margin-top:8px}.job.ant .antes li>p:not(.role,.when,.place){margin-top:18px}.job.ant .antes li>.place{margin-top:14px}
 @media(max-width:900px){.job,.job.big>.lin{row-gap:36px}.job.big .abre{margin-bottom:36px}.job.ant{row-gap:28px}.job.ant .antes{row-gap:28px}.job.ant .antes li,.job.ant .antes li:first-child{padding-top:24px}}
 .kit{margin-top:var(--s-part);gap:clamp(16px,1.8vw,28px)}.kit .k{padding:clamp(24px,2.4vw,36px)}.kit .k p{color:rgb(var(--w)/.86)}
+
+/* trade-off: nome em cima, texto embaixo, sempre junto da decisao */
+.rs{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,3.6vw,60px) clamp(32px,6vw,104px)}.rs dd{max-width:31em}
+@media(max-width:679px){.rs{grid-template-columns:minmax(0,1fr);gap:28px}}
+.sum>.nums{margin-bottom:clamp(44px,5vw,80px);grid-template-columns:repeat(3,minmax(0,1fr))}.sum>.nums b{font-size:clamp(3rem,6vw,5.75rem);line-height:1;letter-spacing:-.045em;white-space:nowrap}.sum>.nums div{box-shadow:none;padding-top:0}.sum>.nums span{max-width:17em}
+@media(max-width:560px){.sum>.nums{grid-template-columns:minmax(0,1fr);gap:20px}.sum>.nums div{grid-template-columns:8.4rem minmax(0,1fr)}}
+.tro{display:block;color:var(--dim)}.tro i{display:block;font-style:normal;color:var(--accent);font-size:var(--fs-1);line-height:var(--lh-4);margin-bottom:4px}
+.tro{text-wrap:pretty}@media(min-width:901px){.sum.so .sheet{column-gap:0;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,6vw,104px)}.sum.so .sheet div,.sum.so .sheet .w{grid-column:auto}}
+.ask .tro{margin-top:16px;padding-top:14px;box-shadow:inset 0 1px var(--line)}
+/* no celular, o botao de ampliar encostava na legenda */
+@media(max-width:900px){.jor>li>b{min-height:40px}}
+/* legenda longe da sombra dos celulares: o contraste caia para 3,8 */
+.ba.tri figcaption{margin-top:34px}
+.c .tro.so{max-width:40em;padding-left:clamp(18px,1.6vw,26px);box-shadow:inset 2px 0 var(--accent)}
