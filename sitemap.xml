@@ -2,23 +2,121 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://juholanda.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/"/>
   </url>
   <url>
     <loc>https://juholanda.github.io/pt/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/"/>
   </url>
   <url>
     <loc>https://juholanda.github.io/en/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/pt/unika/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/unika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/unika/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/unika/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/en/unika/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/unika/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/unika/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/unika/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/pt/naveg/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/naveg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/naveg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/naveg/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/en/naveg/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/naveg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/naveg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/naveg/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/pt/fbonline/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/fbonline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/fbonline/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/fbonline/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/en/fbonline/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/fbonline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/fbonline/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/fbonline/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/pt/fbapp/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/fbapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/fbapp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/fbapp/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/en/fbapp/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/fbapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/fbapp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/fbapp/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/pt/designsystems/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/designsystems/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/designsystems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/designsystems/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/en/designsystems/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/designsystems/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/designsystems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/designsystems/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/pt/cientista/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/cientista/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/cientista/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/cientista/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/en/cientista/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/cientista/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/cientista/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/cientista/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/pt/advogados/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/advogados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/advogados/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/advogados/"/>
+  </url>
+  <url>
+    <loc>https://juholanda.github.io/en/advogados/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://juholanda.github.io/pt/advogados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://juholanda.github.io/en/advogados/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juholanda.github.io/en/advogados/"/>
   </url>
 </urlset>

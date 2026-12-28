@@ -1,4 +1,4 @@
-# monta o site. python3 monta.py = versao da pagina do Claude; PUB=1 = versao para a internet; PUB=1 EN=1 e PUB=1 PT=1 = as mesmas, em /en e /pt, com o idioma fixo (a raiz segue o idioma do navegador)
+# monta o site. python3 monta.py = versao da pagina do Claude; PUB=1 = versao para a internet; PUB=1 EN=1 e PUB=1 PT=1 = as mesmas, em /en e /pt, com o idioma fixo (a raiz segue o idioma do navegador); com CASO=unika, a pagina propria de um projeto
 import json,os,re,subprocess
 # textos fixos de /en/ ja saem em ingles no arquivo (sem depender do codigo); o portugues fica guardado para a troca de idioma
 def ingles(h):
@@ -13,10 +13,10 @@ if os.environ.get('PUB'):
     c,d=lim(c),lim(d);a=a.replace('/*DADOS*/','@@DADOS@@');a=lim(a).replace('@@DADOS@@','/*DADOS*/')
 h=r('index.html').replace('/*CSS*/',c,1).replace('/*JS*/',a.replace('/*DADOS*/',d,1),1)
 # nome e resumo de cada projeto tambem ficam no arquivo, no idioma da pagina, para quem le sem rodar o codigo (o codigo troca pelos cartoes)
-P=json.loads(subprocess.run(['node','-e',"const I=()=>0,BE='';eval(require('fs').readFileSync(process.argv[1],'utf8').replace('const W=','globalThis.W='));console.log(JSON.stringify(W.map(w=>[w.g,w.n,w.d])))",os.environ.get('SRC','src')+'/dados.js'],capture_output=True,text=True,check=True).stdout)
+P=json.loads(subprocess.run(['node','-e',"const I=()=>0,BE='';eval(require('fs').readFileSync(process.argv[1],'utf8').replace('const W=','globalThis.W='));console.log(JSON.stringify(W.map(w=>[w.g,w.n,w.d,w.id,w.sub||''])))",os.environ.get('SRC','src')+'/dados.js'],capture_output=True,text=True,check=True).stdout)
 E=1 if os.environ.get('EN') else 0
 for q,g in (('deck','ux'),('brands','logo')):
-    assert h.count(f'<div class="{q}"></div>')==1;h=h.replace(f'<div class="{q}"></div>',f'<div class="{q}">'+''.join(f'<article><h3>{n}</h3><p>{t[E]}</p></article>' for k,n,t in P if k==g)+'</div>')
+    assert h.count(f'<div class="{q}"></div>')==1;h=h.replace(f'<div class="{q}"></div>',f'<div class="{q}">'+''.join(f'<article><h3>{n}{": "+s if s else ""}</h3><p>{t[E]}</p></article>' for k,n,t,_,s in P if k==g)+'</div>')
 if os.environ.get('PUB'):
     h=re.sub(r'<meta name="claude:search"[^>]*>\n','',h)
     U='https://juholanda.github.io/'
@@ -32,13 +32,19 @@ if os.environ.get('PUB'):
         U+='pt/';I='../';h=h.replace('<html lang="pt-BR">','<html lang="pt-BR" data-l="pt">',1);h=re.sub(r'''(["'])img/''',r'\1../img/',h)
     # os dois idiomas sao links de verdade, e data-pub avisa o codigo que o endereco pode acompanhar a troca
     h=h.replace('href="?lang=pt"','href="/pt/"').replace('href="?lang=en"','href="/en/"');h=re.sub(r'<html ','<html data-pub="1" ',h,count=1)
-    R='https://juholanda.github.io/'
-    J=json.dumps({'@context':'https://schema.org','@type':'ProfilePage','url':U,'inLanguage':'en' if os.environ.get('EN') else 'pt-BR','mainEntity':{'@type':'Person','name':'Julianne Holanda','jobTitle':'UX/UI Design Specialist','worksFor':{'@type':'Organization','name':'Axians'},'alumniOf':{'@type':'CollegeOrUniversity','name':'Universidade Federal do Ceará'},'knowsAbout':['UX design','UI design','Product design','Design systems','UX research'],'sameAs':['https://www.linkedin.com/in/julianneholanda','https://www.behance.net/julianne_holanda']}},ensure_ascii=False,separators=(',',':'))
-    M=f'''<link rel="canonical" href="{U}"><link rel="alternate" hreflang="pt-BR" href="{R}pt/"><link rel="alternate" hreflang="en" href="{R}en/"><link rel="alternate" hreflang="x-default" href="{R}">
+    R='https://juholanda.github.io/';K=os.environ.get('CASO','');V=K+'/' if K else ''
+    if K:
+        _,N,D,_,S=next(p for p in P if p[3]==K);D=D[E]
+        T=(f'{N}: {S}' if S else N+(', visual identity' if E else ', identidade visual'))+' | Julianne Holanda'
+        if not S:D=('Visual identity by Julianne Holanda. ' if E else 'Identidade visual criada por Julianne Holanda. ')+D+'.'
+        U+=V;I='../../';h=h.replace('../img/','../../img/').replace('href="/pt/"',f'href="/pt/{V}"',1).replace('href="/en/"',f'href="/en/{V}"',1)
+        h=re.sub(r'<title>[^<]*</title>',lambda _:f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">',lambda _:f'<meta name="description" content="{D}">',h,count=1)
+    J=json.dumps({'@context':'https://schema.org','@type':'CreativeWork','url':U,'name':N,'headline':T.split(' | ')[0],'description':D,'inLanguage':'en' if E else 'pt-BR','image':R+Q,'author':{'@type':'Person','name':'Julianne Holanda','url':R}} if K else {'@context':'https://schema.org','@type':'ProfilePage','url':U,'inLanguage':'en' if os.environ.get('EN') else 'pt-BR','mainEntity':{'@type':'Person','name':'Julianne Holanda','jobTitle':'UX/UI Design Specialist','worksFor':{'@type':'Organization','name':'Axians'},'alumniOf':{'@type':'CollegeOrUniversity','name':'Universidade Federal do Ceará'},'knowsAbout':['UX design','UI design','Product design','Design systems','UX research'],'sameAs':['https://www.linkedin.com/in/julianneholanda','https://www.behance.net/julianne_holanda']}},ensure_ascii=False,separators=(',',':'))
+    M=f'''<link rel="canonical" href="{U}"><link rel="alternate" hreflang="pt-BR" href="{R}pt/{V}"><link rel="alternate" hreflang="en" href="{R}en/{V}"><link rel="alternate" hreflang="x-default" href="{R+("en/"+V if K else "")}">
 <script type="application/ld+json">{J}</script>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" href="{I}icone.svg" type="image/svg+xml"><link rel="icon" href="{I}icone-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="{I}icone-180.png">
-<meta property="og:type" content="website"><meta property="og:url" content="{U}"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}"><meta property="og:image" content="https://juholanda.github.io/{Q}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{A}"><meta property="og:locale" content="{C}"><meta property="og:site_name" content="Julianne Holanda"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="{"article" if K else "website"}"><meta property="og:url" content="{U}"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}"><meta property="og:image" content="https://juholanda.github.io/{Q}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{A}"><meta property="og:locale" content="{C}"><meta property="og:site_name" content="Julianne Holanda"><meta name="twitter:card" content="summary_large_image">
 </head>'''
     h=h.replace('</head>',M,1)
 o=os.environ.get('OUT','site/index.html'); open(o,'w').write(h); print(o,len(h))
