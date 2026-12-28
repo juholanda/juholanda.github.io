@@ -258,7 +258,8 @@ html:has(#big[open]){overflow:hidden}
 @media(max-width:900px){:root:has(#caso:not([hidden])) .bar::before{inset:0;background:#030304}}
 
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.t1 h1{font-size:clamp(3.25rem,6.9vw,7.75rem);max-width:6.4em;text-wrap:balance}
+.t1 h1{font-size:clamp(3.1rem,6.3vw,7.25rem);max-width:none}.t1 h1>span{display:block}.t1 .nome{font-size:.58em;line-height:1.1;letter-spacing:-.035em;margin-bottom:.44em;white-space:nowrap}.t1 .cargo{max-width:6.4em;text-wrap:balance}
+.topo .bar>a:not(:focus-visible){opacity:0}
 .t .what{font-size:var(--fs-3);line-height:var(--lh-3);font-weight:500;color:var(--accent);margin-top:clamp(18px,1.7vw,26px);max-width:none;text-wrap:wrap}.what span{white-space:nowrap}.what i{font-style:normal;opacity:.6}
 .t .resumo{font-size:var(--fs-4);line-height:var(--lh-4);margin-top:clamp(16px,1.5vw,22px);max-width:min(27em,37vw);text-wrap:balance}
 
@@ -323,9 +324,9 @@ html:has(#big[open]){overflow:hidden}
 .antes details>p{padding:0 0 20px calc((100% - 20px - 2*clamp(20px,2.4vw,40px))*4/11 + clamp(20px,2.4vw,40px));max-width:none}
 .antes details{interpolate-size:allow-keywords}.antes details::details-content{height:0;overflow:clip;transition:height var(--t-4) var(--ease),content-visibility var(--t-4) allow-discrete}.antes details[open]::details-content{height:auto}
 @media(max-width:900px){.job.big{grid-template-columns:minmax(0,1fr);margin-left:calc(clamp(26px,4vw,64px)*-1);position:relative;z-index:1}.job.big>div:first-child::before{display:none}.job.big+.job{padding-top:clamp(36px,6vw,60px)}.antes summary{grid-template-columns:minmax(0,1fr) 20px}.antes summary .when{grid-column:1;grid-row:2}.antes summary .mais{grid-column:2;grid-row:1}.antes details>p{padding-left:0}}
-@media(max-width:600px){.t1 h1{max-width:none;font-size:clamp(2.6rem,13.3vw,3.5rem)}.t .what{line-height:1.45}}
+@media(max-width:600px){.t1 h1{font-size:clamp(2.6rem,13.3vw,3.5rem)}.t .what{line-height:1.45}}
 @media(max-width:900px){.path::before,.path::after{display:none}.job:not(.big){position:relative}.job:not(.big)::after{content:"";position:absolute;left:calc(clamp(26px,4vw,64px)*-1);top:0;bottom:0;width:2px;background:var(--line)}}
-@media(max-width:900px){.t .resumo{max-width:29em}}
+@media(max-width:900px){.t .resumo{max-width:29em}.t .what{color:color-mix(in srgb,var(--accent) 55%,#fff)}}
 @media(max-width:600px),(min-width:901px) and (max-width:1179px){.t .what{line-height:1.45}.what i:last-of-type{position:absolute;opacity:0}.what span:last-child{display:block}}
 #caso .ds{display:grid;gap:clamp(56px,6vw,104px);--on:#0e0d0b;--gd:#7a5c24;--go:#b8934b;--ch:#d9c28f;--soft:cubic-bezier(.22,1,.36,1);
 & :is(ul,ol){list-style:none;margin:0;padding:0;display:block}& li{padding:0;margin:0;box-shadow:none;max-width:none;font-size:inherit;line-height:inherit;color:inherit}& b,& strong{display:inline;color:inherit;font-size:inherit;line-height:inherit;font-weight:600;margin:0}& em{font-style:normal}& button{font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer}
@@ -426,7 +427,7 @@ html:has(#big[open]){overflow:hidden}
 
 <main id="home">
 <section id="palco"><div class="stage">
-  <div class="t t1"><h1><span class="oculto">Julianne Holanda, </span><span lang="en">Senior UX/UI Designer</span></h1><p class="what" lang="en"><span>Product Design</span><i> · </i><span>Design Systems</span><i> · </i><span>AI-assisted Development</span></p><p class="resumo" data-en="I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.">Projeto produtos digitais e experiências escaláveis, conectando necessidades dos usuários, objetivos de negócio, Design Systems e tecnologia.</p><div class="go"><a class="btn" href="#ux"><span data-en="See my work">Ver projetos</span></a><a class="btn ghost" href="#contato"><span data-en="Contact me">Falar comigo</span></a></div></div>
+  <div class="t t1"><h1><span class="nome">Julianne Holanda<span class="oculto">, </span></span><span class="cargo" lang="en">Senior UX/UI Designer</span></h1><p class="what" lang="en"><span>Product Design</span><i> · </i><span>Design Systems</span><i> · </i><span>AI-assisted Development</span></p><p class="resumo" data-en="I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.">Projeto produtos digitais e experiências escaláveis, conectando necessidades dos usuários, objetivos de negócio, Design Systems e tecnologia.</p><div class="go"><a class="btn" href="#ux"><span data-en="See my work">Ver projetos</span></a><a class="btn ghost" href="#contato"><span data-en="Contact me">Falar comigo</span></a></div></div>
   <div class="t t3"><h2 data-en="Selected work">Projetos em destaque</h2></div>
   <div class="rig"></div><div class="duos"></div>
   <div class="hint"><span data-en="Scroll down">Role a página</span><i></i></div>
