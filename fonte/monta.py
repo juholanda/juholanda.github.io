@@ -16,7 +16,7 @@ h=r('index.html').replace('/*CSS*/',c,1).replace('/*JS*/',a.replace('/*DADOS*/',
 P=json.loads(subprocess.run(['node','-e',"const I=()=>0,BE='';eval(require('fs').readFileSync(process.argv[1],'utf8').replace('const W=','globalThis.W='));console.log(JSON.stringify(W.map(w=>[w.g,w.n,w.d,w.id,w.sub||['','']])))",os.environ.get('SRC','src')+'/dados.js'],capture_output=True,text=True,check=True).stdout)
 E=1 if os.environ.get('EN') else 0
 for q,g in (('deck','ux'),('brands','logo')):
-    assert h.count(f'<div class="{q}"></div>')==1;h=h.replace(f'<div class="{q}"></div>',f'<div class="{q}">'+''.join(f'<article><h3>{n}{": "+s[E] if s[E] else ""}</h3><p>{t[E]}</p></article>' for k,n,t,_,s in P if k==g)+'</div>')
+    assert h.count(f'<div class="{q}"></div>')==1;h=h.replace(f'<div class="{q}"></div>',f'<div class="{q}">'+''.join(f'<article><h3>{n}{": "+s[E] if s[E] else ""}</h3><p>{t[E]}</p><p><a href="{("/en/" if E else "/pt/")+i+"/" if os.environ.get("PUB") else "#"+i}">{("Read case study" if g=="ux" else "View project") if E else ("Ler estudo de caso" if g=="ux" else "Ver projeto")}</a></p></article>' for k,n,t,i,s in P if k==g)+'</div>')
 if os.environ.get('PUB'):
     h=re.sub(r'<meta name="claude:search"[^>]*>\n','',h)
     U='https://juholanda.github.io/'
@@ -47,4 +47,9 @@ if os.environ.get('PUB'):
 <meta property="og:type" content="{"article" if K else "website"}"><meta property="og:url" content="{U}"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}"><meta property="og:image" content="https://juholanda.github.io/{Q}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{A}"><meta property="og:locale" content="{C}"><meta property="og:site_name" content="Julianne Holanda"><meta name="twitter:card" content="summary_large_image">
 </head>'''
     h=h.replace('</head>',M,1)
+# o case inteiro tambem fica gravado na pagina dele, para quem le sem rodar o codigo (est/ e feito por estatico.mjs). O codigo troca pelo case montado
+K=os.environ.get('CASO','') if os.environ.get('PUB') else ''
+if K:
+    x=r(f'est/{K}-{"en" if E else "pt"}.html');V='<main id="caso" hidden></main>';assert h.count(V)==1 and h.count('<main id="home">')==1
+    h=h.replace(V,'',1).replace('<main id="home">',f'<main id="caso"><div class="estatico">{x}</div></main>\n<main id="home">',1).replace('<meta charset="utf-8">','<meta charset="utf-8"><script>document.documentElement.classList.add("js")</script>',1)
 o=os.environ.get('OUT','site/index.html'); open(o,'w').write(h); print(o,len(h))

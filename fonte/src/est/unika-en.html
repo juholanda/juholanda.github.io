@@ -1,0 +1,135 @@
+<p>Demo, 2026</p>
+<h1>ÚNIKA: Real Estate Digital Experience</h1>
+<p>A real estate experience that connects property search to sales support.</p>
+<p>Product Design UX/UI Design Systems AI-assisted Development</p>
+<p>Problem:</p>
+<p>People looking for a property and the sales team need different things, and a request from one side has to reach the other.</p>
+<p>Key decision:</p>
+<p>A connected portal and panel: a visit requested on the portal enters the panel in the right stage, with its day and time.</p>
+<p>Outcome:</p>
+<p>Both work as a demo version, with sample properties. There is no usage data yet.</p>
+<p>My role:</p>
+<p>UX, UI and design system. I set the scope, chose the visual direction and reviewed the screens on phone and desktop.</p>
+<p>Where I used AI:</p>
+<p>AI gathered references, drafted documents, generated the screens and wrote the code, following my written direction. The decisions and the review are mine.</p>
+<p>Tools and code:</p>
+<p>Claude Code, Next.js, Tailwind CSS, Supabase, Git, GitHub</p>
+<p>Timeline:</p>
+<p>December 2026, in progress</p>
+<h2>Overview</h2>
+<p>ÚNIKA is a real estate agency in Fortaleza, Brazil. It sells everything from homes in Minha Casa Minha Vida, the federal housing program, to luxury properties. Buyers use the portal. The sales team uses the dashboard.</p>
+<h3>Property Portal</h3>
+<p>An experience for discovering and searching for properties.</p>
+<p>Image: ÚNIKA portal home page, with property search.</p>
+<h3>Management Dashboard</h3>
+<p>Internal space to organize contacts and follow sales opportunities. Made-up leads.</p>
+<p>Image: Today page in the panel, with a to-do list.</p>
+<p>A visit request made on the portal becomes a lead in the panel.</p>
+<h2>The challenge</h2>
+<p>The challenge was to create an experience for two audiences with different needs: people looking for a home and the team responsible for sales support.</p>
+<h3>People looking for a home</h3>
+<p>Find options that match their search.</p>
+<p>Compare one property with another.</p>
+<p>Talk to someone when they are interested.</p>
+<h3>Sales team</h3>
+<p>Know who came in.</p>
+<p>Know who answers.</p>
+<p>Know what comes next.</p>
+<p>There was one more point: each developer brings its own branding. The portal had to put the agency’s brand first and lead people to a conversation with an agent.</p>
+<h2>Two connected experiences</h2>
+<p>Whatever happens on one side has to show up on the other.</p>
+<p>From the first filter to the offer</p>
+<p>Portal</p>
+<p>Search and filters</p>
+<p>Property page</p>
+<p>Requests a visit or leaves their details</p>
+<p>A visit request arrives with the day and time. People who message on WhatsApp are added with the “Novo contato” (new lead) button.</p>
+<p>Panel</p>
+<p>The lead enters the right stage</p>
+<p>Goes to the agent</p>
+<p>Moves on to the offer</p>
+<p>Put together for this case, from how the portal and the panel work.</p>
+<h3>Property Portal</h3>
+<p>Search, filters, listings, details and contact</p>
+<p>The path of someone looking for a home, from the first filter to the visit request. These are screens from the current version, with sample listings.</p>
+<h4>Compare in the list</h4>
+<p>Image: Homes for sale page, with filters on the left and four cards.</p>
+<p>The filter shows in the results: The line says how many homes came up and which filter is on. Baymard: applied filters in view</p>
+<p>The choice stays filled in: People see what they picked and don’t have to remember it. NN/g: recognition over recall</p>
+<p>The buttons never disappear: While reviewing, I noticed that “Aplicar filtros” (apply filters) disappeared in short windows. It now stays fixed at the end of the panel.</p>
+<p>Every card in the same order: Code, name, neighborhood, size and price are always in the same place, so homes are easy to compare. NN/g: consistency and standards</p>
+<h4>Decide on the property page</h4>
+<p>Image: Sample property page, with features, price and form.</p>
+<p>Price and contact together: Price, WhatsApp, visit and form share the same box.</p>
+<p>Two ways to get in touch: People who want to talk right away use WhatsApp. Those who would rather wait leave their details in the form.</p>
+<p>Property code in view: The code identifies the home when talking to an agent and also works in search.</p>
+<p>Terms explained in place: “Crédito associativo”, a type of construction loan, comes with a short explanation in plain language.</p>
+<h4>The same path on mobile</h4>
+<p>Image: Region list open in the mobile search.</p>
+<p>Pick a region</p>
+<p>Each region shows its best-known neighborhoods and how many homes it has.</p>
+<p>Image: Property page on mobile.</p>
+<p>See the property</p>
+<p>Price, visit and WhatsApp stay at the bottom of the screen while scrolling.</p>
+<p>Image: Book a visit dialog, with day, time and contact details.</p>
+<p>Request a visit</p>
+<p>Three steps: day, time and details. Times open only after a day is chosen.</p>
+<p>(opens in a new tab)</p>
+<h4>Buyers with very different searches</h4>
+<p>A first-time buyer looks for very different information than someone shopping at the high end. That is why each category has its own page.</p>
+<p>Image: Minha Casa Minha Vida page, with a button to estimate the payment.</p>
+<p>Minha Casa Minha Vida: explains the program and leads to the payment estimate.</p>
+<p>Image: ÚNIKA Black page, for luxury homes.</p>
+<p>ÚNIKA Black: leads to the homes and to an agent.</p>
+<h4>An estimate in plain language</h4>
+<p>People enter the property price, down payment, income, date of birth and whether they are buying with someone else. The result shows the monthly payment, plus the term, the interest rate and the highest payment for that income.</p>
+<p>Image: Simulation result with sample values.</p>
+<p>The payment appears next to the limit for that income. Sample values.</p>
+<h3>Management Dashboard</h3>
+<p>Leads, information, status and follow-up</p>
+<p>The team’s journey, from a new lead to the offer. All names are made up.</p>
+<h4>See every lead in its stage</h4>
+<p>One column for each stage of the sale. Each card shows the property, the next step and the agent.</p>
+<p>Image: Lead board in the panel, with one column for each stage of the sale.</p>
+<h4>The lead page</h4>
+<p>Image: Lead page with the stages of the sale, the next step and contact details.</p>
+<p>Where the sale stands: Finished, current and upcoming stages share one line, each with its name written out. NN/g: visibility of system status</p>
+<p>The next step before anything else: The page says what to do and when, above the tabs.</p>
+<p>Details stay on the side: Phone, property and lead source stay in view when switching tabs.</p>
+<p>Service history: Notes, visits and stage changes are recorded in order.</p>
+<h4>Each stage asks its own question</h4>
+<p>When a lead moves to the visit stage, the panel asks for a day and time. At the offer stage, it asks for the amount, down payment and payment method. The team never has to fill in one long form.</p>
+<p>Image: “Como é a proposta?” dialog with property, amount, down payment and payment method.</p>
+<p>Offer stage, with sample values.</p>
+<h2>UX and product decisions</h2>
+<p>Before deciding, I listened to the client’s requests, studied the website of Lopes, a Brazilian real estate company, and compared five industry systems. AI helped gather the references, and I chose what went in: direct search, filters and the property code. Financing banners and random lead distribution stayed out.</p>
+<p>What the client asked for: Keep new developments, Minha Casa Minha Vida and luxury homes apart: What I decided: Three areas of equal size on the home page, so luxury doesn’t crowd out the others. Each one has its own page, and high-end homes got their own name, ÚNIKA Black.</p>
+<p>What the client asked for: Search by region: What I decided: Search uses the city’s 12 official regions, but each one shows its best-known neighborhoods. People pick a whole region or just some neighborhoods. NN/g: information architecture</p>
+<p>What the client asked for: Estimate a mortgage from income, age and spouse: What I decided: I found no public service from Caixa, the state bank, to connect to, so the website works out an approximate payment. To avoid confusion with the official figure, the text says so and links to Caixa’s simulator.</p>
+<p>What the client asked for: Organize who handles each lead: What I decided: Someone who has already talked to the agency goes back to the same agent. A new lead goes to the agent for that property, and a manager assigns the rest. Agents see only their own leads.</p>
+<p>What the client asked for: Track the sale up to the credit check: What I decided: The panel splits the sale into stages, and each stage asks only for the data it needs.</p>
+<h3>Search by region</h3>
+<p>Image: Region picker open, with neighborhoods and number of homes.</p>
+<p>Names people know: Regions appear by their best-known neighborhoods instead of the official number.</p>
+<p>How many homes in each one: People see the total before picking a region.</p>
+<p>A whole region or just some neighborhoods: “Escolher os bairros” (pick neighborhoods) opens the full list for that region.</p>
+<h2>Visual system</h2>
+<p>A single file holds colors, type, spacing, corners, shadows and motion. Components use those values, and screens use the components. Changing a value in that file updates every component that uses it.</p>
+<h3>From token to screen</h3>
+<p>See the full design system</p>
+<h2>Implementation</h2>
+<p>I directed each round in writing, Claude Code wrote the code and I reviewed the result on phone and desktop. The product direction, the UX and UI decisions and the validation were mine.</p>
+<h3>Me</h3>
+<p>Defined the problem, the audiences and the scope.</p>
+<p>Gathered the client’s requests.</p>
+<p>Chose the visual direction and directed the screens through written prompts.</p>
+<p>Reviewed the screens on phone and desktop.</p>
+<h3>AI</h3>
+<p>Gathered references and drafted documents.</p>
+<p>Generated the screens and wrote the code for the portal and the panel.</p>
+<p>Set up the database and the access rules.</p>
+<p>Checked the code and tested the flows in the browser.</p>
+<p>The changes I asked for include the mobile menu, which didn’t open, the “Aplicar filtros” (apply filters) button always in view and blue-gray instead of beige. GitHub keeps a record of what changed and what was tested in each round.</p>
+<h3>Where the product stands today</h3>
+<p>The portal and the panel already work as a demo, with sample listings and leads. There is no usage data yet, and no testing with buyers.</p>
+<p>The next steps are to add real listings, switch on leads from ads, which is already built, and find out how to connect the credit check system.</p>
