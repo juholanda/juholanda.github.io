@@ -20,13 +20,13 @@ for q,g in (('deck','ux'),('brands','logo')):
 if os.environ.get('PUB'):
     h=re.sub(r'<meta name="claude:search"[^>]*>\n','',h)
     U='https://juholanda.github.io/'
-    T='Julianne Holanda, Senior UX/UI Designer';D='Projeto produtos digitais e experiências escaláveis, conectando necessidades dos usuários, objetivos de negócio, Design Systems e tecnologia.'
+    T='Julianne Holanda, Senior UX/UI Designer';D='Transformo necessidades de usuários e objetivos de negócio em produtos digitais claros, funcionais e escaláveis, conectando UX, Design Systems e tecnologia.'
     I,Q,A,C='','capa.jpg','Julianne Holanda, Senior UX/UI Designer, ao lado de três celulares com telas dos projetos ÚNIKA e FB Online App','pt_BR'
     if os.environ.get('EN'):
         U+='en/';I,Q,C='../','capa-en.jpg','en_US'
-        T='Julianne Holanda, Senior UX/UI Designer';D='I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.';A='Julianne Holanda, Senior UX/UI Designer, next to three phones showing screens from the ÚNIKA and FB Online App projects'
+        T='Julianne Holanda, Senior UX/UI Designer';D='I turn user needs and business goals into clear, functional and scalable digital products, connecting UX, Design Systems and technology.';A='Julianne Holanda, Senior UX/UI Designer, next to three phones showing screens from the ÚNIKA and FB Online App projects'
         h=ingles(h).replace('<html lang="pt-BR">','<html lang="en" data-l="en">',1)
-        h=re.sub(r'<title>[^<]*</title>',f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Senior UX/UI Designer. I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.">',h,count=1)
+        h=re.sub(r'<title>[^<]*</title>',f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Senior UX/UI Designer. I turn user needs and business goals into clear, functional and scalable digital products, connecting UX, Design Systems and technology.">',h,count=1)
         h=re.sub(r'''(["'])img/''',r'\1../img/',h)
     if os.environ.get('PT'):
         U+='pt/';I='../';h=h.replace('<html lang="pt-BR">','<html lang="pt-BR" data-l="pt">',1);h=re.sub(r'''(["'])img/''',r'\1../img/',h)

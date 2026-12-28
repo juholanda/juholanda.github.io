@@ -60,7 +60,7 @@
 
 /* medidas */
 #caso .ds .ben{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;
-&>div{display:flex;flex-direction:column;gap:24px;padding:clamp(20px,2.2vw,32px);border-radius:var(--r-l);background:#f7f9fc;color:#18212f;min-width:0;overflow:hidden}& h4{font-size:var(--fs-4);font-weight:500;letter-spacing:-.02em;line-height:1.2;margin:0}& p{font-size:var(--fs-2);line-height:1.5;margin:auto 0 0;color:#3a362f;max-width:32em}
+&>div{display:flex;flex-direction:column;gap:24px;padding:clamp(20px,2.2vw,32px);border-radius:var(--r-l);background:#f7f9fc;color:#18212f;min-width:0;overflow:hidden}& :is(h4,h5){font-size:var(--fs-4);font-weight:500;letter-spacing:-.02em;line-height:1.2;margin:0}& p{font-size:var(--fs-2);line-height:1.5;margin:auto 0 0;color:#3a362f;max-width:32em}
 & .b1{grid-column:span 7}& .b2{grid-column:span 5;background:#0e0d0b;color:#f7f9fc;box-shadow:inset 0 0 0 1px #ffffff1f}& :is(.b3,.b4,.b5){grid-column:span 4}& .b3{background:#14233a;color:#f7f9fc}& .b5{background:#7a5c24;color:#fff}}
 #caso .ds .ana{--k:2;position:relative;align-self:center;margin:44px 46px 40px 0;color:var(--gd);font:500 .875rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;
 & .abt{display:flex;align-items:center;height:96px;border-radius:16px;background:var(--gd);color:#fff;font:600 28px/1 Manrope,system-ui,sans-serif;letter-spacing:.06em;white-space:nowrap}& .abt i{align-self:stretch;background:repeating-linear-gradient(135deg,#d9c28fb3 0 2px,#d9c28f40 2px 7px)}& .pd{width:48px;border-radius:16px 0 0 16px}& .pd:last-child{border-radius:0 16px 16px 0}& .gp{width:16px}
@@ -107,7 +107,7 @@
 & code{font-size:.8125rem;overflow-wrap:anywhere;color:#18212f}& code+code{color:#566275}& .nb{margin:0;color:#566275;max-width:44em}}
 #caso .ds .tip .alf{display:flex;align-items:center;gap:clamp(20px,3vw,48px);margin-top:clamp(20px,2.4vw,36px);padding-top:clamp(20px,2.4vw,36px);box-shadow:inset 0 1px #ffffff26;
 & b{font:400 clamp(4rem,7vw,7.5rem)/.9 Manrope,system-ui,sans-serif;letter-spacing:-.05em;color:var(--ch)}& p{display:grid;gap:6px;margin:0;max-width:none;min-width:0;font:400 var(--fs-3)/1.4 Manrope,system-ui,sans-serif;color:#d8d2c6;letter-spacing:.02em}& span{overflow-wrap:anywhere}}
-#caso .ds .mesa.so>h4{margin:0 0 14px;font:600 14px/1.4 Manrope,system-ui,sans-serif;color:var(--ink)}#caso .ds .mesa.so>.rol+h4{margin-top:30px;padding-top:26px;box-shadow:inset 0 1px var(--stone)}
+#caso .ds .mesa.so>:is(h4,h5){margin:0 0 14px;font:600 14px/1.4 Manrope,system-ui,sans-serif;color:var(--ink)}#caso .ds .mesa.so>.rol+:is(h4,h5){margin-top:30px;padding-top:26px;box-shadow:inset 0 1px var(--stone)}
 #caso .ds .mesa .ub.xs{height:36px;padding:0 12px;letter-spacing:0}#caso .ds .mesa .ub.lg{height:56px;padding:0 32px}#caso .ds .mesa .tam th b{font-weight:600}
 #caso .ds .mesa .etq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;& .ucx{display:grid;gap:14px;align-content:start}& .ucx>b{font-size:14px;font-weight:600}& small{font-size:13px;color:var(--mu)}& .lg{grid-column:1/-1}& .lg .uet{display:flex;flex-wrap:wrap;gap:10px 26px}}
 #caso .ds .mesa .cmp.q4{grid-template-columns:repeat(4,minmax(0,1fr))}
