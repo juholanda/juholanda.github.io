@@ -84,7 +84,7 @@ const flow=()=>{const vh=innerHeight;const r=path.getBoundingClientRect();path.s
 cards.forEach((c,i)=>{const nx=cards[i+1];if(!nx)return;const a=c.getBoundingClientRect(),d=cl(1-(nx.getBoundingClientRect().top-a.top)/c.offsetHeight);if(d!==c._d){c._d=d;c.style.transform=calm?'':`scale(${1-.055*d})`;c.style.setProperty('--d',d*.2)}})};
 
 /* textos, idioma e desenho das listas */
-const tx=$$('[data-en]');tx.forEach(e=>e.dataset.pt=e.textContent);
+const tx=$$('[data-en]');tx.forEach(e=>e.dataset.pt??=e.textContent);
 const split=h=>{const s=h.textContent;h.setAttribute('aria-label',s);h.innerHTML=s.split(' ').map((w,i)=>`<span class="word" aria-hidden="true"><span style="--i:${i}">${w}</span></span>`).join(' ');h.classList.add('rise')};
 const seen=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('seen')),{threshold:.35});
 const text=()=>{root.lang=L?'en':'pt-BR';tx.forEach(e=>e.textContent=L?e.dataset.en:e.dataset.pt);$('.foto img').alt=T(['Julianne sorrindo, de cabelo comprido escuro e blusa azul','Julianne smiling, with long dark hair and a blue top']);$('.pill').setAttribute('aria-label',T(['Principal','Main']));$('.lang').setAttribute('aria-label',T(['Idioma','Language']));$$('.lang a').forEach((l,i)=>i===L?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));
@@ -92,7 +92,7 @@ $$('[data-rise]').forEach(h=>{split(h);seen.observe(h)});
 const G=g=>W.filter(w=>w.g===g);deck.innerHTML=G('ux').map((w,i)=>`<article class="work" data-id="${w.id}" style="--i:${i};--bg:${w.bg};--ink:${w.ink}">${inner(w,'h3')}</article>`).join('');
 brands.innerHTML=G('logo').map(w=>`<a class="brand" href="#${w.id}" data-id="${w.id}" style="--bg:${w.bg};--ink:${w.ink}"><div class="pic"><div class="viz" data-tilt>${viz(w.viz)}</div></div><h3>${w.n}</h3><p>${T(w.d)}</p><span class="see"><span>${T(['Ver projeto','View project'])}</span></span></a>`).join('');
 duos.forEach((d,i)=>{d.children[1].textContent=T(DU[i][1]);$('.see>span',d).textContent=T(['Ler estudo de caso','Read case study'])});cards=$$('.work',deck);clock();if(open)draw(open);tilt();pillAt();ttl()};
-const ttl=()=>document.title=open?W.find(w=>w.id===open).n+' | Julianne Holanda':T(['Julianne Holanda, designer de UX/UI sênior','Julianne Holanda, Senior UX/UI Designer']);
+const ttl=()=>document.title=open?W.find(w=>w.id===open).n+' | Julianne Holanda':'Julianne Holanda, Senior UX/UI Designer';
 const clock=()=>$$('[data-z]').forEach(e=>e.textContent=new Date().toLocaleTimeString('pt-BR',{timeZone:e.dataset.z,hour:'2-digit',minute:'2-digit'}));setInterval(clock,5000);
 const caso=$('#caso'),home=$('#home'),big=document.createElement('dialog');big.id='big';document.body.append(big);
 let thumb=null;const photo=(a,fn,to)=>{if(calm||!document.startViewTransition){fn();return}let b=null;a.style.viewTransitionName='foto';const v=document.startViewTransition(()=>{a.style.viewTransitionName='';fn();b=to();b.style.viewTransitionName='foto'});v.ready.catch(()=>{});v.finished.catch(()=>{}).then(()=>{b&&(b.style.viewTransitionName='')})};
@@ -100,13 +100,20 @@ caso.addEventListener('click',e=>{const b=e.target.closest('.zoom button');if(!b
 const draw=id=>{const w=W.find(w=>w.id===id),g=W.filter(x=>x.g===w.g),n=g[(g.indexOf(w)+1)%g.length],ux=w.g==='ux';
 caso.innerHTML=`<a class="back" href="#${ux?'ux':'marcas'}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>${T(ux?['Voltar para os estudos de caso','Back to case studies']:['Voltar para os logos','Back to logos'])}</a><header class="work top" style="--bg:${w.bg};--ink:${w.ink}">${inner(w,'h1')}</header><div class="c"><div class="sum"><p class="lead">${T(w.l)}</p><dl class="sheet">${w.sheet.map(m=>`<div${m[2]||m[1].c?' class="w"':''}><dt>${T(m[0])}</dt><dd>${m[1].c?`<ul class="chips">${tags(m[1].c,'li')}</ul>`:T(m[1])}</dd></div>`).join('')}</dl></div>
 <div class="case${ux?'':' solo'}">${ux?`<nav class="idx" aria-label="${T(['Partes do estudo de caso','Case study sections'])}">${w.s.map((s,i)=>`<button type="button" data-go="${i}">${T(s.n)}</button>`).join('')}</nav>`:''}<div class="parts">${w.s.map(s=>`<section${s.id?` id="p-${s.id}"`:''}><h2 tabindex="-1">${T(s.t)}</h2>${s.b.map(b=>B[b.k](b)).join('')}</section>`).join('')}</div></div></div><a class="next" href="#${n.id}" style="--bg:${n.bg};--ink:${n.ink}"><span>${T(ux?['Próximo estudo de caso','Next case study']:['Próximo projeto','Next project'])}</span><b>${n.n}</b><span class="seta" aria-hidden="true">${SETA}${SETA}</span></a><nav class="end" aria-label="${T(['Fim da página','End of page'])}"><a class="btn" href="#contato"><span>${T(['Falar comigo','Contact me'])}</span></a><a class="btn ghost" href="#${ux?'ux':'marcas'}"><span>${T(ux?['Todos os estudos de caso','All case studies']:['Todos os logos','All logos'])}</span></a></nav>`;
-parts=$$('.parts>section',caso);ibs=$$('.idx button',caso);at=-1;ibs.forEach((b,i)=>b.addEventListener('click',()=>{parts[i].scrollIntoView({behavior:calm?'instant':'smooth'});$('h2',parts[i]).focus({preventScroll:true})}));gold();dsUp();tilt();spy();const nx=$('.next',caso);new IntersectionObserver(([e])=>nx.classList.toggle('on',e.isIntersecting),{threshold:.35}).observe(nx)};
+parts=$$('.parts>section',caso);ibs=$$('.idx button',caso);at=-1;ibs.forEach((b,i)=>b.addEventListener('click',()=>{suave(parts[i],$('.parts',caso));marca(i);$('h2',parts[i]).focus({preventScroll:true})}));gold();dsUp();tilt();spy();const nx=$('.next',caso);new IntersectionObserver(([e])=>nx.classList.toggle('on',e.isIntersecting),{threshold:.35}).observe(nx)};
 let parts=[],ibs=[],at=-1;
-const spy=()=>{if(!ibs.length)return;let k=0;parts.forEach((p,i)=>{if(p.getBoundingClientRect().top<innerHeight*.42)k=i});if(k===at)return;at=k;ibs.forEach((b,i)=>{b.classList.toggle('on',i===k);i===k?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current')});const n=$('.idx',caso);if(n.scrollWidth>n.clientWidth)n.scrollTo({left:ibs[k].offsetLeft-20,behavior:calm?'instant':'smooth'})};
+const spy=()=>{if(!ibs.length||performance.now()<trava)return;let k=0;parts.forEach((p,i)=>{if(p.getBoundingClientRect().top<innerHeight*.42)k=i});marca(k)};
+const marca=k=>{if(k===at)return;at=k;ibs.forEach((b,i)=>{b.classList.toggle('on',i===k);i===k?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current')});const n=$('.idx',caso);if(n.scrollWidth>n.clientWidth)n.scrollTo({left:ibs[k].offsetLeft-20,behavior:calm?'instant':'smooth'})};
 
 const SETA='<svg viewBox="0 0 100 72" fill="none" stroke="currentColor" stroke-width="10"><path d="M0 36H92M61 4l32 32-32 32"/></svg>';
 /* caminho entre paginas */
 const jump=y=>scrollTo({top:y,behavior:'instant'});
+let ida=0,trava=0;const ondeFica=e=>e.id==='palco'?0:Math.max(0,e.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(e).scrollMarginTop)||0));
+const suave=(el,caixa)=>{const n=++ida,o=getComputedStyle(caixa).opacity;caixa.getAnimations().forEach(a=>a.id==='suave'&&a.cancel());
+const y=ondeFica(el),d=y-scrollY,s=d>0?1:-1,vai=(k,t)=>caixa.animate(k,{id:'suave',fill:'none',...t});if(calm||document.hidden){jump(y);return}trava=performance.now()+700;
+if(Math.abs(d)<innerHeight*.9&&o>.99){scrollTo({top:y,behavior:'smooth'});return}
+const sai=vai([{opacity:o,transform:'none'},{opacity:0,transform:`translateY(${-12*s}px)`}],{duration:160*o+1,easing:'ease-in',fill:'forwards'});
+sai.finished.then(()=>{sai.cancel();if(n!==ida)return;jump(ondeFica(el));vai([{opacity:0,transform:`translateY(${20*s}px)`},{opacity:1,transform:'none'}],{duration:460,easing:'cubic-bezier(.2,.8,.2,1)'})}).catch(()=>{})};
 history.scrollRestoration='manual';
 const inView=e=>{if(!e)return false;const r=e.getBoundingClientRect();return r.height>0&&r.bottom>120&&r.top<innerHeight-60};
 const vtName=(e,s)=>{if(!e)return;(e.matches('.brand')?$('.pic',e):e).style.viewTransitionName=s?'obra':'';const t=$('h1,h3,b',e);if(t)t.style.viewTransitionName=s?'obra-t':'';const m=$('.mark,.mul.grid',e);if(m){m.style.viewTransitionName=s?'obra-v':'';if(s)root.classList.toggle('vt-mul',m.matches('.mul'))}};
@@ -115,11 +122,10 @@ let b=null;root.classList.add('vt');const a=inView(from)?from:null;vtName(a,1);
 const v=document.startViewTransition(()=>{vtName(a,0);go();b=to();b=inView(b)?b:null;vtName(b,1);snap=1;step(clk/1000);snap=0});
 v.ready.catch(()=>{});v.finished.catch(()=>{}).then(()=>{vtName(b,0);root.classList.remove('vt')})};
 let from=null;
-const goTo=el=>{const y=el.id==='palco'?0:el.getBoundingClientRect().top+scrollY,d=Math.abs(y-scrollY),t=$('h1,h2',el);
-if(d<innerHeight*1.6||calm||!document.startViewTransition)scrollTo({top:y,behavior:calm?'instant':'smooth'});else morph(null,()=>jump(y),()=>null);
+const goTo=el=>{const t=$('h1,h2',el);suave(el,home);
 if(t){t.tabIndex=-1;t.focus({preventScroll:true})}};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.matches('.skip')||e.metaKey||e.ctrlKey||e.shiftKey)return;from=a;if(open)return;const el=document.getElementById(a.hash.slice(1));if(!el)return;e.preventDefault();if(location.hash!==a.hash)history.pushState(null,'',a.hash);goTo(el)});
-const naParte=(p,ja)=>{const s=document.getElementById('p-'+p);if(!s)return false;s.scrollIntoView({behavior:ja||calm?'instant':'smooth'});$('h2',s).focus({preventScroll:true});return true};
+const naParte=(p,ja)=>{const s=document.getElementById('p-'+p);if(!s)return false;ja?s.scrollIntoView({behavior:'instant'}):suave(s,$('.parts',caso));$('h2',s).focus({preventScroll:true});return true};
 const route=ini=>{ini=ini===true;const [h,parte]=location.hash.slice(1).split('/'),w=W.find(w=>w.id===h),was=open,src=from;from=null;
 if(w){if(open===h){if(parte)naParte(parte);return}const card=was?$('.next',caso):$(`[data-id="${h}"]`,home),go=()=>{open=h;home.hidden=true;caso.hidden=false;draw(h);ttl();jump(0);if(parte&&naParte(parte,1))return;const t=$('h1',caso);t.tabIndex=-1;t.style.outline='none';t.focus({preventScroll:true})};
 if(ini)go();else morph(was?(src&&src.matches('.next')?card:null):(parte||src&&src.matches('.hit,.duo')?null:card),go,()=>parte?null:$('.work.top',caso));return}

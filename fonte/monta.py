@@ -1,21 +1,32 @@
 # monta o site. python3 monta.py = versao da pagina do Claude; PUB=1 = versao para a internet; PUB=1 EN=1 e PUB=1 PT=1 = as mesmas, em /en e /pt, com o idioma fixo (a raiz segue o idioma do navegador)
-import json,os,re
+import json,os,re,subprocess
+# textos fixos de /en/ ja saem em ingles no arquivo (sem depender do codigo); o portugues fica guardado para a troca de idioma
+def ingles(h):
+    h=re.sub(r'<(\w+)([^<>]*?) data-en="([^"]*)"([^<>]*)>([^<]*)</\1>',lambda m:f'<{m[1]}{m[2]} data-en="{m[3]}" data-pt="{m[5]}"{m[4]}>{m[3]}</{m[1]}>',h)
+    for a,b in (('aria-label="Principal"','aria-label="Main"'),('aria-label="Idioma"','aria-label="Language"'),('alt="Julianne sorrindo, de cabelo comprido escuro e blusa azul"','alt="Julianne smiling, with long dark hair and a blue top"')):
+        assert h.count(a)==1,a;h=h.replace(a,b)
+    return h
 r=lambda f:open(os.environ.get('SRC','src')+'/'+f).read()
 c,a,d=r('style.css')+r('ds.css'),r('app.js').replace('/*DS*/',r('ds.js'),1),r('dados.js')
 if os.environ.get('PUB'):
     lim=lambda t:re.sub(r'^[ \t]*/\*[^*]*\*/[ \t]*\n','',t,flags=re.M)
     c,d=lim(c),lim(d);a=a.replace('/*DADOS*/','@@DADOS@@');a=lim(a).replace('@@DADOS@@','/*DADOS*/')
 h=r('index.html').replace('/*CSS*/',c,1).replace('/*JS*/',a.replace('/*DADOS*/',d,1),1)
+# nome e resumo de cada projeto tambem ficam no arquivo, no idioma da pagina, para quem le sem rodar o codigo (o codigo troca pelos cartoes)
+P=json.loads(subprocess.run(['node','-e',"const I=()=>0,BE='';eval(require('fs').readFileSync(process.argv[1],'utf8').replace('const W=','globalThis.W='));console.log(JSON.stringify(W.map(w=>[w.g,w.n,w.d])))",os.environ.get('SRC','src')+'/dados.js'],capture_output=True,text=True,check=True).stdout)
+E=1 if os.environ.get('EN') else 0
+for q,g in (('deck','ux'),('brands','logo')):
+    assert h.count(f'<div class="{q}"></div>')==1;h=h.replace(f'<div class="{q}"></div>',f'<div class="{q}">'+''.join(f'<article><h3>{n}</h3><p>{t[E]}</p></article>' for k,n,t in P if k==g)+'</div>')
 if os.environ.get('PUB'):
     h=re.sub(r'<meta name="claude:search"[^>]*>\n','',h)
     U='https://juholanda.github.io/'
-    T='Julianne Holanda, designer de UX/UI sênior';D='Produtos digitais e design systems. Estudos de caso e trajetória, em português e inglês.'
-    I,Q,A,C='','capa.jpg','Nome da Julianne Holanda ao lado de três celulares com telas dos projetos NaVeg e ÚNIKA','pt_BR'
+    T='Julianne Holanda, Senior UX/UI Designer';D='Projeto produtos digitais e experiências escaláveis, conectando necessidades dos usuários, objetivos de negócio, Design Systems e tecnologia.'
+    I,Q,A,C='','capa.jpg','Julianne Holanda, Senior UX/UI Designer, ao lado de três celulares com telas dos projetos NaVeg e ÚNIKA','pt_BR'
     if os.environ.get('EN'):
         U+='en/';I,Q,C='../','capa-en.jpg','en_US'
-        T='Julianne Holanda, Senior UX/UI Designer';D='Digital products and design systems. Case studies and experience.';A='Julianne Holanda’s name next to three phones showing screens from the NaVeg and ÚNIKA projects'
-        h=h.replace('<html lang="pt-BR">','<html lang="en" data-l="en">',1)
-        h=re.sub(r'<title>[^<]*</title>',f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Senior UX/UI Designer for digital products and design systems. At Axians Portugal since 2021, working remotely from Brazil. Case studies and experience.">',h,count=1)
+        T='Julianne Holanda, Senior UX/UI Designer';D='I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.';A='Julianne Holanda, Senior UX/UI Designer, next to three phones showing screens from the NaVeg and ÚNIKA projects'
+        h=ingles(h).replace('<html lang="pt-BR">','<html lang="en" data-l="en">',1)
+        h=re.sub(r'<title>[^<]*</title>',f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Senior UX/UI Designer. I design digital products and scalable experiences, connecting user needs, business goals, design systems and technology.">',h,count=1)
         h=re.sub(r'''(["'])img/''',r'\1../img/',h)
     if os.environ.get('PT'):
         U+='pt/';I='../';h=h.replace('<html lang="pt-BR">','<html lang="pt-BR" data-l="pt">',1);h=re.sub(r'''(["'])img/''',r'\1../img/',h)
