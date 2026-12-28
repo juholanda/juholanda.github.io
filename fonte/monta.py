@@ -13,10 +13,10 @@ if os.environ.get('PUB'):
     c,d=lim(c),lim(d);a=a.replace('/*DADOS*/','@@DADOS@@');a=lim(a).replace('@@DADOS@@','/*DADOS*/')
 h=r('index.html').replace('/*CSS*/',c,1).replace('/*JS*/',a.replace('/*DADOS*/',d,1),1)
 # nome e resumo de cada projeto tambem ficam no arquivo, no idioma da pagina, para quem le sem rodar o codigo (o codigo troca pelos cartoes)
-P=json.loads(subprocess.run(['node','-e',"const I=()=>0,BE='';eval(require('fs').readFileSync(process.argv[1],'utf8').replace('const W=','globalThis.W='));console.log(JSON.stringify(W.map(w=>[w.g,w.n,w.d,w.id,w.sub||''])))",os.environ.get('SRC','src')+'/dados.js'],capture_output=True,text=True,check=True).stdout)
+P=json.loads(subprocess.run(['node','-e',"const I=()=>0,BE='';eval(require('fs').readFileSync(process.argv[1],'utf8').replace('const W=','globalThis.W='));console.log(JSON.stringify(W.map(w=>[w.g,w.n,w.d,w.id,w.sub||['','']])))",os.environ.get('SRC','src')+'/dados.js'],capture_output=True,text=True,check=True).stdout)
 E=1 if os.environ.get('EN') else 0
 for q,g in (('deck','ux'),('brands','logo')):
-    assert h.count(f'<div class="{q}"></div>')==1;h=h.replace(f'<div class="{q}"></div>',f'<div class="{q}">'+''.join(f'<article><h3>{n}{": "+s if s else ""}</h3><p>{t[E]}</p></article>' for k,n,t,_,s in P if k==g)+'</div>')
+    assert h.count(f'<div class="{q}"></div>')==1;h=h.replace(f'<div class="{q}"></div>',f'<div class="{q}">'+''.join(f'<article><h3>{n}{": "+s[E] if s[E] else ""}</h3><p>{t[E]}</p></article>' for k,n,t,_,s in P if k==g)+'</div>')
 if os.environ.get('PUB'):
     h=re.sub(r'<meta name="claude:search"[^>]*>\n','',h)
     U='https://juholanda.github.io/'
@@ -34,8 +34,8 @@ if os.environ.get('PUB'):
     h=h.replace('href="?lang=pt"','href="/pt/"').replace('href="?lang=en"','href="/en/"');h=re.sub(r'<html ','<html data-pub="1" ',h,count=1)
     R='https://juholanda.github.io/';K=os.environ.get('CASO','');V=K+'/' if K else ''
     if K:
-        _,N,D,_,S=next(p for p in P if p[3]==K);D=D[E]
-        T=(f'{N}: {S}' if S else N+(', visual identity' if E else ', identidade visual'))+' | Julianne Holanda'
+        _,N,D,_,S=next(p for p in P if p[3]==K);D=D[E];S=S[E]
+        T=((S if S.startswith(N) else f'{N}: {S}') if S else N+(', visual identity' if E else ', identidade visual'))+' | Julianne Holanda'
         if not S:D=('Visual identity by Julianne Holanda. ' if E else 'Identidade visual criada por Julianne Holanda. ')+D+'.'
         U+=V;I='../../';h=h.replace('../img/','../../img/').replace('href="/pt/"',f'href="/pt/{V}"',1).replace('href="/en/"',f'href="/en/{V}"',1)
         h=re.sub(r'<title>[^<]*</title>',lambda _:f'<title>{T}</title>',h,count=1);h=re.sub(r'<meta name="description" content="[^"]*">',lambda _:f'<meta name="description" content="{D}">',h,count=1)
